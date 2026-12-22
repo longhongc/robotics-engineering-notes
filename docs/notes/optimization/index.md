@@ -11,4 +11,6 @@ Notes on formulating and solving optimization problems that appear in estimation
 - [Weighted least squares and normal equations](weighted-least-squares-normal-equations.md)
 - [Nonnegative matrix factorization](nmf_linear_algebra_and_optimization_notes.md)
 - [Convexity basics: sets, functions, and optimization](convexity-basics-sets-functions-and-optimization.md)
+- [Lagrangian duality and KKT conditions: a geometric understanding](lagrangian-duality-and-kkt.md)
 - [Positive definiteness and local optimization](positive-definite-and-local-optimization.md)
+
