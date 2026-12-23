@@ -318,3 +318,11 @@ taking more iterations.
 - A condition number close to one does not mean every arbitrary objective is
   easy; this conclusion is for the quadratic model under discussion.
 
+## Related material
+
+- [Positive definiteness and local optimization](positive-definite-and-local-optimization.md)
+- [Convexity basics: sets, functions, and optimization](convexity-basics-sets-functions-and-optimization.md)
+- [Newton's method: root finding vs. optimization](newtons-method-root-finding-vs-optimization.md)
+- [Sensitivity of linear systems and condition numbers](../control/sensitivity-linear-systems-condition-number.md)
+- [Dominant eigenvalues and qualitative behavior of linear systems](../control/dominant-eigenvalues-qualitative-behavior-linear-systems.md)
+
