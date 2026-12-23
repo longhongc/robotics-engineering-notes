@@ -10,6 +10,7 @@ on:
       - "verify_generated_assets.py"
       - "requirements.txt"
       - "docs/**"
+      - "theme/**"
   workflow_dispatch:
 
 permissions:

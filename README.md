@@ -14,6 +14,7 @@ Personal notes for learning the mathematical foundations and engineering practic
 - `docs/notes/`: generated MkDocs-compatible notes (mainly for LaTeX syntax).
 - `format_raw_to_docs.py`: script that converts `raws/` into `docs/notes/`.
 - `mkdocs.yml`: MkDocs configuration.
+- `theme/`: site design on top of the MkDocs `readthedocs` theme (layout, fonts, dark mode, hideable menu). `theme/breadcrumbs.html` is a copy of the MkDocs 1.6.1 file with the page contents added; recheck it when upgrading MkDocs. Dark mode inverts diagrams; list photos in the exception in `theme/css/dark.css`.
 
 ## Resources
 ### Linear algebra

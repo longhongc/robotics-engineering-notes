@@ -1,0 +1,52 @@
+/* Dark mode: notes.js sets data-theme on <html>. Printing stays light. */
+.theme-switch{top:43px;display:block;right:12px}
+.theme-switch .moon,[data-theme=dark] .theme-switch .sun{display:block}
+.theme-switch .sun,[data-theme=dark] .theme-switch .moon{display:none}
+@media (min-width:769px){html:not(.toc-column) .theme-switch{top:9px}}
+@media (max-width:768px){.theme-switch{position:absolute;top:10px;color:#fff;opacity:.85}}
+@media print{.theme-switch{display:none!important}}
+
+@media screen{
+[data-theme=dark]{color-scheme:dark;
+  --page:#1a1c1f;--text:#d3d7db;--strong:#eceef0;--link:#6db6ea;--line:#363c43;--raised:#23272c;
+  --menu-bg:#20272e;--menu-text:#c3ccd4;--menu-accent:#7fc0ee;--menu-hover:#2b353f;--menu-current:#1a1c1f;--menu-line:#323c46}
+[data-theme=dark] :is(body.wy-body-for-nav,.wy-nav-content-wrap,.wy-nav-content){background:var(--page);color:var(--text)}
+[data-theme=dark] .rst-content :is(h1,h2,h3,h4,h5,h6,strong,thead,caption){color:var(--strong)}
+[data-theme=dark] .rst-content a{color:var(--link)}
+[data-theme=dark] .rst-content .section a:visited{color:#c3a3e0}
+[data-theme=dark] .rst-content a:hover{color:#9bd0f5}
+[data-theme=dark] :is(.wy-side-nav-search,.wy-nav-top){background:#1d567d}
+[data-theme=dark] .wy-side-nav-search input[type=text]{background:#15191d;border-color:#3b6f93;color:var(--strong);box-shadow:none}
+[data-theme=dark] .wy-side-nav-search input[type=text]::placeholder{color:#9fabb5}
+[data-theme=dark] .rst-content hr,[data-theme=dark] footer hr{border-color:var(--line)}
+[data-theme=dark] .rst-content blockquote{border-left-color:var(--line)}
+[data-theme=dark] footer{color:#9aa3ab}
+[data-theme=dark] .rst-content .btn{background:var(--raised)!important;color:var(--text)!important;border-color:var(--line);box-shadow:none}
+/* tables */
+[data-theme=dark] .rst-content table.docutils,[data-theme=dark] .rst-content table.docutils :is(th,td){border-color:var(--line)!important}
+[data-theme=dark] .rst-content table.docutils tr td,[data-theme=dark] .rst-content table.docutils thead th{background:none}
+[data-theme=dark] .rst-content table.docutils :is(thead,caption){color:var(--strong)}
+[data-theme=dark] .rst-content table.docutils:not(.field-list) tr:nth-child(2n-1) td{background:var(--raised)}
+/* code */
+[data-theme=dark] .rst-content :is(code,pre,.highlight){background:var(--raised);border-color:var(--line);color:#e2b98f}
+[data-theme=dark] .rst-content pre,[data-theme=dark] .rst-content pre code{color:var(--text)}
+[data-theme=dark] .rst-content pre code{background:none;border:0}
+[data-theme=dark] .rst-content .highlight{border:0}
+[data-theme=dark] :is(.hljs-comment,.hljs-quote){color:#93a0ab}
+[data-theme=dark] :is(.hljs-keyword,.hljs-literal,.hljs-type,.hljs-meta){color:#e39bb0}
+[data-theme=dark] :is(.hljs-string,.hljs-regexp){color:#a5cf9f}
+[data-theme=dark] :is(.hljs-number,.hljs-built_in,.hljs-title,.hljs-attr,.hljs-params,.hljs-variable,.hljs-operator,[class*=hljs-selector]){color:#8cc4ee}
+/* contents */
+[data-theme=dark] .page-toc{background:var(--raised);border-color:var(--line)}
+[data-theme=dark].toc-column .page-toc{background:none}
+[data-theme=dark] .rst-content .page-toc a{color:#adb5bc;border-left-color:var(--line)}
+[data-theme=dark] .rst-content .page-toc a:is(:hover,[aria-current]){color:var(--link)}
+[data-theme=dark] .rst-content .page-toc a[aria-current]{border-left-color:var(--link)}
+/* corner icons */
+[data-theme=dark] .pane-tab{color:#c6ccd1}
+[data-theme=dark] .pane-tab:hover{background:#fff2}
+/* Diagrams are drawn on white: invert lightness, keep hues. Heat maps and photos
+   would change meaning, so they only dim; add their file names to the second rule. */
+[data-theme=dark] .rst-content .section img{background:#fff;filter:invert(.9) hue-rotate(180deg);border-radius:4px}
+[data-theme=dark] .rst-content .section img:is([src*=photo],[src*=bayesian-slicing]){filter:brightness(.85)}
+}
