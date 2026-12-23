@@ -278,3 +278,32 @@ Such matrices are:
 - **Unitary** over \(\mathbb{C}\)
 
 ### Geometric meaning
+- Lengths and angles are preserved.
+- No stretching, collapsing, or shearing occurs.
+- Transformations are rigid motions: rotations and reflections.
+
+Inner-product preservation is **independent of diagonalizability**.
+
+---
+
+## 6. Conceptual Summary
+
+- **Diagonalizable**: independent directions, no coupling.
+- **Non-diagonalizable**: Jordan blocks, shear-type directional coupling.
+- **Complex eigenvalues**: rotation or spiral behavior.
+- **Real \(2 \times 2\) blocks**: rotation expressed in real coordinates.
+- **Jordan blocks**: algebraic entanglement, not rotation.
+- **Orthogonal / unitary matrices**: preserve inner products, but may or may not be diagonalizable over \(\mathbb{R}\).
+
+---
+
+## 7. One-Sentence Insight
+
+Diagonalization means complete decoupling of directions, Jordan blocks encode unavoidable shear-type coupling, and rotation arises from complex eigenvalues rather than from Jordan defectiveness.
+
+## Related material
+
+- [Matrix exponential properties](../control/matrix-exponential-properties.md)
+- [Solutions of linear difference and differential equations](../control/solutions-of-linear-difference-and-differential-equations.md)
+- [Second-order frequencies and resonance](../control/second-order-system-frequencies-and-resonance.md)
+- [Learning issue #15](https://github.com/longhongc/robotics-engineering-notes/issues/15)
