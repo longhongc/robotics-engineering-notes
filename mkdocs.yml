@@ -1,5 +1,10 @@
 site_name: Robotics Engineering Notes
-theme: readthedocs
+site_url: https://longhongc.github.io/robotics-engineering-notes/
+theme:
+  name: readthedocs
+  custom_dir: theme
+  titles_only: true
+  sticky_navigation: false
 
 markdown_extensions:
   - admonition
@@ -10,5 +15,10 @@ markdown_extensions:
   - toc:
       permalink: true
 
+extra_css:
+  - https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css
+
 extra_javascript:
-  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+  - https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js
+  - https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/contrib/auto-render.min.js
+  - js/katex-init.js

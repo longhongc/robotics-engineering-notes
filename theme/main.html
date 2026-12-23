@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+<link rel="preload" href="{{ 'fonts/source-sans-3-latin-400-normal.woff2'|url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ 'css/fonts.css'|url }}">
+<link rel="stylesheet" href="{{ 'css/notes.css'|url }}">
+<link rel="stylesheet" href="{{ 'css/dark.css'|url }}">
+<script src="{{ 'js/notes.js'|url }}"></script>
+{% endblock %}
+
+{# Article list: one collapsible group per subject, only the current one open.
+   Everything under docs/notes/ is lifted one level so subjects come first. #}
+{% block site_nav %}
+{%- set navlevel = 1 %}
+{%- for top in nav if top.is_section %}
+  {%- for nav_item in top.children %}
+  {%- if nav_item.is_section %}
+  <details class="nav-group"{% if nav_item.active %} open{% endif %}>
+    <summary>{{ nav_item.title }}</summary>
+    <ul{% if nav_item.active %} class="current"{% endif %}>
+      {%- for nav_item in nav_item.children %}
+      <li class="toctree-l{{ navlevel }}{% if nav_item.active %} current{% endif %}">{% include 'nav.html' %}</li>
+      {%- endfor %}
+    </ul>
+  </details>
+  {%- elif not nav_item.is_index %}{# docs/notes/index.md repeats the home page #}
+  <ul><li class="toctree-l{{ navlevel }}{% if nav_item.active %} current{% endif %}">{% include 'nav.html' %}</li></ul>
+  {%- endif %}
+  {%- endfor %}
+{%- endfor %}
+{%- for nav_item in nav if not nav_item.is_section and nav_item != nav.homepage %}
+  <ul><li class="toctree-l{{ navlevel }}{% if nav_item.active %} current{% endif %}">{% include 'nav.html' %}</li></ul>
+{%- endfor %}
+{% endblock %}

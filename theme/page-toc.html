@@ -1,0 +1,17 @@
+{%- set top = page.toc.items[0] if page and page.toc.items else None %}
+{%- if top and top.children %}
+<nav class="page-toc" aria-label="On this page">
+  <details>
+    <summary>On this page</summary>
+    <ul>
+      {%- for item in top.children %}
+      <li><a href="{{ item.url }}">{{ item.title }}</a>
+        {%- if item.children %}
+        <ul>{% for sub in item.children %}<li><a href="{{ sub.url }}">{{ sub.title }}</a></li>{% endfor %}</ul>
+        {%- endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+  </details>
+</nav>
+{%- endif %}
