@@ -12,5 +12,6 @@ Notes on formulating and solving optimization problems that appear in estimation
 - [Nonnegative matrix factorization](nmf_linear_algebra_and_optimization_notes.md)
 - [Convexity basics: sets, functions, and optimization](convexity-basics-sets-functions-and-optimization.md)
 - [Lagrangian duality and KKT conditions: a geometric understanding](lagrangian-duality-and-kkt.md)
+- [Solving optimization problems with KKT conditions: worked examples](kkt-worked-examples.md)
 - [Positive definiteness and local optimization](positive-definite-and-local-optimization.md)
 
