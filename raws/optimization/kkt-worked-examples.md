@@ -1,6 +1,6 @@
 # Solving Optimization Problems with KKT Conditions: Worked Examples
 
-This note is a companion to *Lagrangian Duality and KKT Conditions: A Geometric Understanding*. The goal is to understand how to actually solve a constrained optimization problem using KKT, not just memorize the four conditions.
+This note is a companion to [Lagrangian Duality and KKT Conditions: A Geometric Understanding](lagrangian-duality-and-kkt.md). The goal is to understand how to actually solve a constrained optimization problem using KKT, not just memorize the four conditions.
 
 ## The solving process
 
@@ -371,3 +371,10 @@ The main idea is to identify what we can skip:
 - **Affine equality constraints with convex objective:** solve stationarity and primal feasibility only.
 
 In both examples, the same inequality certificate justifies the solution. The conditions are not four unrelated tests; they work together to make the unconstrained Lagrangian minimum a valid global optimum of the original problem.
+
+## Related material
+
+- [Lagrangian duality and KKT conditions: a geometric understanding](lagrangian-duality-and-kkt.md)
+- [Convexity basics: sets, functions, and optimization](convexity-basics-sets-functions-and-optimization.md)
+- [Linear programming duality](linear-programming-duality-linear-algebra.md)
+- [Interior-point methods, barriers, and Newton steps](interior-point-method-barrier-and-newton.md)

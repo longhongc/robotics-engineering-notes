@@ -14,4 +14,3 @@ Notes on formulating and solving optimization problems that appear in estimation
 - [Lagrangian duality and KKT conditions: a geometric understanding](lagrangian-duality-and-kkt.md)
 - [Solving optimization problems with KKT conditions: worked examples](kkt-worked-examples.md)
 - [Positive definiteness and local optimization](positive-definite-and-local-optimization.md)
-

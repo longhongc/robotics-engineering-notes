@@ -281,3 +281,9 @@ f(\hat x)=\mathcal L(\hat x,\lambda^*)
 
 The key distinction is between **verifying that a point is globally optimal** and **guaranteeing that a multiplier exists that allows us to verify it**. The central inequality answers the first question. Strong duality and Slater's condition address the second; convexity makes the middle step of the inequality straightforward.
 
+## Related material
+
+- [Solving optimization problems with KKT conditions: worked examples](kkt-worked-examples.md)
+- [Convexity basics: sets, functions, and optimization](convexity-basics-sets-functions-and-optimization.md)
+- [Linear programming duality](linear-programming-duality-linear-algebra.md)
+- [Interior-point methods, barriers, and Newton steps](interior-point-method-barrier-and-newton.md)
