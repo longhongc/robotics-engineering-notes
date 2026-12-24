@@ -301,11 +301,3 @@ This removes exactly one independent variance direction.
 Total variance decreases from $n\sigma^2$ to $(n-1)\sigma^2$.
 
 Variance is preserved only in directions orthogonal to the mean direction.
-
----
-
-# Suggested filename
-
-```
-centering-covariance-trace-n-minus-1.md
-```
