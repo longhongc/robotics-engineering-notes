@@ -8,13 +8,13 @@ As a result, fundamental spectral properties—such as eigenvalues and their mul
 ---
 
 ## Similarity Transformation
-Two \( n \times n \) matrices \( A \) and \( B \) are **similar** if
+Two $n \times n$ matrices $A$ and $B$ are **similar** if
 
 $$
 B = P^{-1} A P
 $$
 
-for some invertible matrix \( P \).
+for some invertible matrix $P$.
 
 Similarity corresponds to rewriting a linear map in a different basis.
 
@@ -35,14 +35,15 @@ $$
 $$
 
 Therefore:
-- \( A \) and \( B \) have the **same eigenvalues**
+
+- $A$ and $B$ have the **same eigenvalues**
 - with the **same algebraic multiplicities**
 
 ---
 
 ## Algebraic Multiplicity
 **Definition:**  
-The algebraic multiplicity of an eigenvalue \( \lambda \) is its multiplicity as a root of the characteristic polynomial.
+The algebraic multiplicity of an eigenvalue $\lambda$ is its multiplicity as a root of the characteristic polynomial.
 
 **Invariance under similarity:**
 Since the characteristic polynomial is unchanged, algebraic multiplicity is preserved.
@@ -51,20 +52,21 @@ Since the characteristic polynomial is unchanged, algebraic multiplicity is pres
 
 ## Geometric Multiplicity
 **Definition:**  
-The geometric multiplicity of an eigenvalue \( \lambda \) is
+The geometric multiplicity of an eigenvalue $\lambda$ is
 
 $$
 \dim \ker(A - \lambda I)
 $$
 
 **Why it is preserved:**
-If \( B = P^{-1} A P \), then
+If $B = P^{-1} A P$, then
 
 $$
 \ker(B - \lambda I) = P^{-1} \ker(A - \lambda I)
 $$
 
 Thus:
+
 - The eigenspaces are isomorphic
 - Their dimensions are equal
 
@@ -82,5 +84,6 @@ $$
 $$
 
 Since both multiplicities are similarity invariants:
+
 - Either **all** similar matrices are diagonalizable
 - Or **none**

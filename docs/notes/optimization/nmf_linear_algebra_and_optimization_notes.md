@@ -10,10 +10,10 @@ $$
 
 where:
 
-* \( V \in \mathbb{R}^{m \times n}, ; V \ge 0 \) — original data matrix
-* \( W \in \mathbb{R}^{m \times k}, ; W \ge 0 \) — basis matrix
-* \( H \in \mathbb{R}^{k \times n}, ; H \ge 0 \) — coefficient matrix
-* \( k \ll m, n \) — reduced dimension
+* $V \in \mathbb{R}^{m \times n}, ; V \ge 0$ — original data matrix
+* $W \in \mathbb{R}^{m \times k}, ; W \ge 0$ — basis matrix
+* $H \in \mathbb{R}^{k \times n}, ; H \ge 0$ — coefficient matrix
+* $k \ll m, n$ — reduced dimension
 
 This is a **low-rank approximation with non-negativity constraints**.
 

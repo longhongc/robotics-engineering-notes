@@ -107,12 +107,12 @@ surface does not rotate when we switch from probability to likelihood. We
 change the slice:
 
 - Fix $\theta=\theta_0$ and vary $x$. The slice
-  $p(x\mid\theta_0)$ is a probability density over possible observations and
-  integrates to one over $x$.
+    $p(x\mid\theta_0)$ is a probability density over possible observations and
+    integrates to one over $x$.
 - Fix $x=x_{\mathrm{obs}}$ and vary $\theta$. The slice
-  $p(x_{\mathrm{obs}}\mid\theta)$ is the likelihood. It is a compatibility
-  curve over candidate parameters and is not generally normalized over
-  $\theta$.
+    $p(x_{\mathrm{obs}}\mid\theta)$ is the likelihood. It is a compatibility
+    curve over candidate parameters and is not generally normalized over
+    $\theta$.
 
 This distinction prevents a common mistake: seeing a bell-shaped likelihood
 and treating it as though it were already a posterior distribution. A prior
@@ -272,9 +272,9 @@ $$
 - $p(x_{\mathrm{obs}}\mid\theta)$ scores each parameter against fixed data;
 - $p(x_{\mathrm{obs}})$ normalizes the update and supports model comparison;
 - $p(\theta\mid x_{\mathrm{obs}})$ is the normalized post-observation
-  uncertainty; and
+    uncertainty; and
 - fixing different variables in $p(x\mid\theta)$ changes the interpretation
-  without changing the underlying conditional model.
+    without changing the underlying conditional model.
 
 ## Related material
 

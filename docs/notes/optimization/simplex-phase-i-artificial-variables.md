@@ -72,8 +72,8 @@ objective $c^T x$ and solves
 
 $$
 \begin{aligned}
-\min_{x,r,s}\quad & \mathbf{1}^T r\\\\
-\text{s.t.}\quad & \text{converted constraints with artificial variables},\\\\
+\min_{x,r,s}\quad & \mathbf{1}^T r\\
+\text{s.t.}\quad & \text{converted constraints with artificial variables},\\
 &x,s,r\ge0.
 \end{aligned}
 $$
@@ -93,10 +93,10 @@ objective.
 Let $z_{\mathrm{I}}^\star$ be the optimal Phase I objective.
 
 - If $z_{\mathrm{I}}^\star>0$, at least one artificial variable must remain
-  positive. The original constraints are infeasible.
+    positive. The original constraints are infeasible.
 - If $z_{\mathrm{I}}^\star=0$, all artificial variables can be zero, so the
-  original constraints have a feasible solution. The resulting feasible basis
-  is passed to Phase II.
+    original constraints have a feasible solution. The resulting feasible basis
+    is passed to Phase II.
 
 The argument assumes exact arithmetic. In numerical implementations, a
 tolerance is used to distinguish a genuinely positive Phase I residual from a
@@ -107,7 +107,7 @@ small floating-point value.
 When Phase I reaches zero:
 
 1. Remove the artificial variables from the model and restore the original
-   objective $c^T x$.
+    objective $c^T x$.
 2. Keep the non-artificial basic variables and their feasible values.
 3. Recompute the reduced costs for the original objective.
 4. Continue with the ordinary simplex entering-variable choice and ratio test.
@@ -143,15 +143,15 @@ note](simplex-reduced-costs-degeneracy-cycling.md).
 ## Common pitfalls
 
 - Adding artificial variables to every constraint instead of only the rows
-  that lack a suitable initial basis.
+    that lack a suitable initial basis.
 - Calling artificial variables slack variables. Slack variables represent
-  unused inequality capacity; artificial variables are temporary basis
-  scaffolding.
+    unused inequality capacity; artificial variables are temporary basis
+    scaffolding.
 - Treating a zero Phase I objective as optimization of the original objective.
 - Declaring feasibility from a merely small residual without choosing a
-  numerical tolerance and checking the original constraints.
+    numerical tolerance and checking the original constraints.
 - Deleting an artificial variable that is still basic without handling its
-  zero-valued degenerate row.
+    zero-valued degenerate row.
 
 ## Robotics perspective
 

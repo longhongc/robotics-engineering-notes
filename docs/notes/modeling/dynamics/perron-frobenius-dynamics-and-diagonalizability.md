@@ -169,8 +169,8 @@ example,
 $$
 A=
 \begin{bmatrix}
-1&1&0\\\\
-0&1&0\\\\
+1&1&0\\
+0&1&0\\
 0&0&0
 \end{bmatrix}
 $$
@@ -181,8 +181,8 @@ spectral circle. However, the eigenvalue $1$ is defective, and
 $$
 A^k=
 \begin{bmatrix}
-1&k&0\\\\
-0&1&0\\\\
+1&k&0\\
+0&1&0\\
 0&0&0
 \end{bmatrix}.
 $$
@@ -198,17 +198,17 @@ simple.
 The distinction matters in discrete-time systems. Consider the irreducible nonnegative matrix
 
 $$
-A=\begin{bmatrix}0&1\\\\1&0\end{bmatrix}.
+A=\begin{bmatrix}0&1\\1&0\end{bmatrix}.
 $$
 
 It has eigenvalues $1$ and $-1$, so both have modulus one. Starting from $x_0=(1,0)^T$, the sequence alternates:
 
 $$
-x_0=\begin{bmatrix}1\\\\0\end{bmatrix},
+x_0=\begin{bmatrix}1\\0\end{bmatrix},
 \quad
-x_1=\begin{bmatrix}0\\\\1\end{bmatrix},
+x_1=\begin{bmatrix}0\\1\end{bmatrix},
 \quad
-x_2=\begin{bmatrix}1\\\\0\end{bmatrix},\ldots
+x_2=\begin{bmatrix}1\\0\end{bmatrix},\ldots
 $$
 
 The matrix is irreducible but periodic, not primitive. Its states do not converge to one direction, even though Perron–Frobenius still supplies a positive eigenvector for $r=1$.

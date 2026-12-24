@@ -39,6 +39,7 @@ where $e_j$ is the $j$-th standard basis vector in $\mathbb{R}^n$.
 - This decomposition always exists.
 
 **Remarks**
+
 - Simple and constructive.
 - Not minimal.
 - No orthogonality or optimality.
@@ -70,6 +71,7 @@ A = \sum_{k=1}^r u_k v_k^T
 $$
 
 **Remarks**
+
 - Uses the minimal possible number of rank-1 terms.
 - Not unique.
 - No orthogonality structure.
@@ -85,6 +87,7 @@ A = U \Sigma V^T
 $$
 
 where:
+
 - $U = [u_1, \dots, u_r]$ has orthonormal columns,
 - $V = [v_1, \dots, v_r]$ has orthonormal columns,
 - $\Sigma = \operatorname{diag}(\sigma_1, \dots, \sigma_r)$,
@@ -98,6 +101,7 @@ A = \sum_{k=1}^r \sigma_k u_k v_k^T
 $$
 
 **Remarks**
+
 - Canonical rank-1 decomposition.
 - Rank-1 terms are orthogonal in Frobenius inner product.
 - Provides best low-rank approximations (Eckart–Young theorem).
@@ -114,6 +118,7 @@ A = Q \Lambda Q^T
 $$
 
 where:
+
 - $Q = [q_1, \dots, q_n]$ is orthogonal,
 - $\Lambda = \operatorname{diag}(\lambda_1, \dots, \lambda_n)$.
 
@@ -124,6 +129,7 @@ A = \sum_{k=1}^n \lambda_k q_k q_k^T
 $$
 
 **Remarks**
+
 - Each term is rank 1 or zero.
 - Special case of SVD for symmetric matrices.
 - Closely tied to quadratic forms and energy decomposition.
@@ -139,6 +145,7 @@ A = \sum_{i=1}^m \sum_{j=1}^n A_{ij} e_i e_j^T
 $$
 
 **Remarks**
+
 - Always valid.
 - Uses $mn$ rank-1 matrices.
 - Conceptually simple but inefficient.

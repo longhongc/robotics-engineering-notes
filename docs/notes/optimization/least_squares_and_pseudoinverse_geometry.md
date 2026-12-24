@@ -126,7 +126,7 @@ where:
 $$
 \Sigma^+ =
 \begin{cases}
-1/\sigma_i & \text{if } \sigma_i > 0 \\\\
+1/\sigma_i & \text{if } \sigma_i > 0 \\
 0 & \text{if } \sigma_i = 0
 \end{cases}
 $$
@@ -184,8 +184,10 @@ For ANY matrix $A$:
 
 $$
 \boxed{
-A^+ b =
-\text{minimum-norm vector whose image under A is the projection of b onto Col(A)}
+\begin{aligned}
+A^+ b = {}& \text{minimum-norm vector whose image under } A \\
+&\text{is the projection of } b \text{ onto } \mathrm{Col}(A)
+\end{aligned}
 }
 $$
 

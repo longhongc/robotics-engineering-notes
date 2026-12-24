@@ -1,7 +1,7 @@
-# Properties of the Matrix Exponential \( e^{At} \)
+# Properties of the Matrix Exponential $e^{At}$
 
-Let \( A \in \mathbb{R}^{n \times n} \) (or \( \mathbb{C}^{n \times n} \)) and \( t \in \mathbb{R} \).
-The matrix exponential \( e^{At} \) generalizes the scalar exponential and is fundamental in linear differential equations and dynamical systems.
+Let $A \in \mathbb{R}^{n \times n}$ (or $\mathbb{C}^{n \times n}$) and $t \in \mathbb{R}$.
+The matrix exponential $e^{At}$ generalizes the scalar exponential and is fundamental in linear differential equations and dynamical systems.
 
 ---
 
@@ -16,7 +16,8 @@ I + At + \frac{(At)^2}{2!} + \frac{(At)^3}{3!} + \cdots
 $$
 
 **Key facts**
-- The series converges for every square matrix \( A \).
+
+- The series converges for every square matrix $A$.
 - No diagonalization assumption is required.
 - This definition is the foundation of all properties below.
 
@@ -36,7 +37,7 @@ $$
 e^{A} e^{B} = e^{A+B}.
 $$
 
-In particular, for the same matrix \( A \),
+In particular, for the same matrix $A$,
 
 $$
 e^{At_1} e^{At_2} = e^{A(t_1 + t_2)}.
@@ -69,13 +70,13 @@ $$
 
 ## 4. Diagonalization Formula
 
-If \( A \) is diagonalizable,
+If $A$ is diagonalizable,
 
 $$
 A = V \Lambda V^{-1},
 $$
 
-where \( \Lambda = \mathrm{diag}(\lambda_1, \dots, \lambda_n) \), then
+where $\Lambda = \mathrm{diag}(\lambda_1, \dots, \lambda_n)$, then
 
 $$
 e^{At} = V e^{\Lambda t} V^{-1},
@@ -90,9 +91,10 @@ e^{\Lambda t}
 $$
 
 **Consequences**
-- Eigenvalues of \( e^{At} \) are \( e^{\lambda_i t} \).
+
+- Eigenvalues of $e^{At}$ are $e^{\lambda_i t}$.
 - Computation reduces to scalar exponentials.
-- If \( A \) is not diagonalizable, Jordan form introduces polynomial factors in \( t \).
+- If $A$ is not diagonalizable, Jordan form introduces polynomial factors in $t$.
 
 ---
 
@@ -104,7 +106,7 @@ $$
 \frac{d}{dt} e^{At} = A e^{At} = e^{At} A.
 $$
 
-This works because \( A \) commutes with all its powers.
+This works because $A$ commutes with all its powers.
 
 ---
 
@@ -116,24 +118,24 @@ $$
 \dot{x}(t) = A x(t),
 $$
 
-the unique solution with initial condition \( x(0) \) is
+the unique solution with initial condition $x(0)$ is
 
 $$
 x(t) = e^{At} x(0).
 $$
 
-Thus, \( e^{At} \) acts as the **state transition matrix**, describing how the system evolves over time.
+Thus, $e^{At}$ acts as the **state transition matrix**, describing how the system evolves over time.
 
 ---
 
 ## 7. Key Takeaways
 
-- \( e^{At} \) is defined by a convergent power series.
+- $e^{At}$ is defined by a convergent power series.
 - It behaves like the scalar exponential **when matrices commute**.
 - It is always invertible.
 - Diagonalization simplifies computation and reveals system behavior.
 - Differentiation mirrors the scalar exponential.
-- Stability and long-term behavior are governed by eigenvalues of \( A \).
+- Stability and long-term behavior are governed by eigenvalues of $A$.
 
 ---
 

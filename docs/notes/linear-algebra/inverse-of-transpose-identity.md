@@ -38,6 +38,7 @@ $$
 $$
 
 Using standard transpose properties:
+
 - $(BC)^T = C^T B^T$
 - $I^T = I$
 
@@ -72,7 +73,7 @@ Let
 $$
 A =
 \begin{pmatrix}
-1 & 2 \\\\
+1 & 2 \\
 3 & 4
 \end{pmatrix}
 $$
@@ -82,7 +83,7 @@ The inverse of $A$ is:
 $$
 A^{-1} =
 \begin{pmatrix}
--2 & 1 \\\\
+-2 & 1 \\
 \frac{3}{2} & -\frac{1}{2}
 \end{pmatrix}
 $$
@@ -92,7 +93,7 @@ Taking its transpose:
 $$
 (A^{-1})^T =
 \begin{pmatrix}
--2 & \frac{3}{2} \\\\
+-2 & \frac{3}{2} \\
 1 & -\frac{1}{2}
 \end{pmatrix}
 $$
@@ -102,7 +103,7 @@ Now transpose first:
 $$
 A^T =
 \begin{pmatrix}
-1 & 3 \\\\
+1 & 3 \\
 2 & 4
 \end{pmatrix}
 $$
@@ -112,7 +113,7 @@ and invert:
 $$
 (A^T)^{-1} =
 \begin{pmatrix}
--2 & \frac{3}{2} \\\\
+-2 & \frac{3}{2} \\
 1 & -\frac{1}{2}
 \end{pmatrix}
 $$
@@ -130,6 +131,7 @@ For invertible matrices $A$ and $B$:
 - $(A^T)^T = A$
 
 Special case:
+
 - If $A$ is **orthogonal**, then $A^{-1} = A^T$
 
 ---

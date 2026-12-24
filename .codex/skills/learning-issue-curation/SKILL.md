@@ -86,10 +86,10 @@ Only after the user authorizes processing:
 
 1. Check existing branches, pull requests, issue comments, and issue references for prior curation. Resume compatible work; do not create competing changes.
 2. Start from the current default branch and create a stable branch such as `learning/<issue-number>-<slug>`.
-3. Edit canonical Markdown under `raws/`; do not paste the issue body directly into a note.
-4. Regenerate `docs/notes/` with the repository generator and update indexes/navigation only when its conventions require it.
+3. Edit the notes under `docs/notes/`, following the formatting rules in `README.md`; do not paste the issue body directly into a note.
+4. Update the subject index when adding a note.
 5. Run relevant checks, inspect the diff and rendered result when practical, and avoid unrelated cleanup.
-6. Open a draft pull request. Reference the issue with `Relates to #<number>` and list the strategy, source/generated files, related issues, deferred material, uncertainties, and validation.
+6. Open a draft pull request. Reference the issue with `Relates to #<number>` and list the strategy, changed files, related issues, deferred material, uncertainties, and validation.
 7. Add one curation comment to the issue after the draft PR exists. Include the decision, draft PR URL, files, related issues, deferred material, and human-review questions. Do not add processing-status labels and do not close the issue.
 
 The final textbook content must stand alone, preserve assumptions and conditions, explain reasoning and intuition, use useful examples or failure modes, and remain consistent with repository terminology. Do not fabricate citations or sources.

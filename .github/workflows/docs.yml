@@ -4,13 +4,20 @@ on:
   push:
     branches: [ "main" ]
     paths:
-      - "raws/**"
-      - "mkdocs.yml"
-      - "format_raw_to_docs.py"
-      - "verify_generated_assets.py"
-      - "requirements.txt"
       - "docs/**"
       - "theme/**"
+      - "mkdocs.yml"
+      - "requirements.txt"
+      - "check_formulas.mjs"
+      - ".github/workflows/docs.yml"
+  pull_request:
+    paths:
+      - "docs/**"
+      - "theme/**"
+      - "mkdocs.yml"
+      - "requirements.txt"
+      - "check_formulas.mjs"
+      - ".github/workflows/docs.yml"
   workflow_dispatch:
 
 permissions:
@@ -19,7 +26,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "pages"
+  group: pages-${{ github.event_name == 'pull_request' && github.ref || 'deploy' }}
   cancel-in-progress: true
 
 jobs:
@@ -39,22 +46,21 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Transform raws -> docs
-        run: |
-          python format_raw_to_docs.py --clean
-
-      - name: Verify generated asset paths
-        run: |
-          python verify_generated_assets.py
-
       - name: Build site
         run: |
           mkdocs build --strict --site-dir site
 
+      - name: Check formulas
+        run: |
+          npm install --no-save katex@0.16.22
+          node check_formulas.mjs site
+
       - name: Configure Pages
+        if: github.event_name != 'pull_request'
         uses: actions/configure-pages@v5
 
       - name: Upload artifact
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: site
@@ -62,6 +68,7 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     needs: build
+    if: github.event_name != 'pull_request'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

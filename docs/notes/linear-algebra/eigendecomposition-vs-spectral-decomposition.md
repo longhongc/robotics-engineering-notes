@@ -6,23 +6,24 @@ This note clarifies the relationship between **eigendecomposition** and **spectr
 
 ## Eigendecomposition
 
-Let \( A \in \mathbb{C}^{n \times n} \) be a square matrix.
+Let $A \in \mathbb{C}^{n \times n}$ be a square matrix.
 
-If \( A \) is **diagonalizable**, then it admits an eigendecomposition of the form
+If $A$ is **diagonalizable**, then it admits an eigendecomposition of the form
 
 $$
 A = V \Lambda V^{-1}
 $$
 
 where:
-- \( \Lambda \) is a diagonal matrix whose entries are the eigenvalues of \( A \)
-- \( V \) is a matrix whose columns are the corresponding eigenvectors
+
+- $\Lambda$ is a diagonal matrix whose entries are the eigenvalues of $A$
+- $V$ is a matrix whose columns are the corresponding eigenvectors
 
 ### Properties
 
 - Eigenvalues may be **real or complex**
 - Eigenvectors need **not** be orthogonal
-- \( V \) is only required to be **invertible**
+- $V$ is only required to be **invertible**
 - Applies to any diagonalizable matrix (not necessarily symmetric or normal)
 
 ---
@@ -33,28 +34,30 @@ Spectral decomposition is a **specialized form of eigendecomposition** that appl
 
 ### Real symmetric matrices
 
-If \( A \in \mathbb{R}^{n \times n} \) is **symmetric**, then by the spectral theorem:
+If $A \in \mathbb{R}^{n \times n}$ is **symmetric**, then by the spectral theorem:
 
 $$
 A = Q \Lambda Q^T
 $$
 
 where:
-- \( Q \) is an **orthogonal matrix**
-- \( Q^T Q = I \)
-- Columns of \( Q \) form an **orthonormal basis** of eigenvectors
-- \( \Lambda \) contains **real eigenvalues**
+
+- $Q$ is an **orthogonal matrix**
+- $Q^T Q = I$
+- Columns of $Q$ form an **orthonormal basis** of eigenvectors
+- $\Lambda$ contains **real eigenvalues**
 
 ### Complex Hermitian matrices
 
-If \( A \in \mathbb{C}^{n \times n} \) is **Hermitian**, then:
+If $A \in \mathbb{C}^{n \times n}$ is **Hermitian**, then:
 
 $$
 A = U \Lambda U^*
 $$
 
 where:
-- \( U \) is **unitary**
+
+- $U$ is **unitary**
 - Eigenvalues are **real**
 - Eigenvectors are **orthonormal**
 
@@ -76,7 +79,7 @@ In linear algebra, the term *spectral decomposition* usually refers specifically
 | Applicability | Any diagonalizable matrix | Symmetric / Hermitian / normal matrices |
 | Eigenvalues | Real or complex | Real (symmetric / Hermitian case) |
 | Eigenvectors | Linearly independent | Orthonormal |
-| Decomposition form | \( A = V \Lambda V^{-1} \) | \( A = Q \Lambda Q^T \) or \( A = U \Lambda U^* \) |
+| Decomposition form | $A = V \Lambda V^{-1}$ | $A = Q \Lambda Q^T$ or $A = U \Lambda U^*$ |
 
 ---
 

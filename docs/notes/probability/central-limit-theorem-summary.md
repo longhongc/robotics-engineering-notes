@@ -118,12 +118,10 @@ Normal distribution is the natural "stable shape" under addition.
 Height can be modeled as:
 
 $$
-Height =
-Genetics +
-Nutrition +
-Hormones +
-Environment +
-Biological randomness
+\begin{aligned}
+\text{Height} = {}& \text{Genetics} + \text{Nutrition} + \text{Hormones} \\
+&+ \text{Environment} + \text{Biological randomness}
+\end{aligned}
 $$
 
 Each factor is a random variable.

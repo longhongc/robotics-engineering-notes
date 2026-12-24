@@ -2,7 +2,7 @@
 
 ## Statement
 
-Let \( Q \in \mathbb{R}^{n \times n} \) be a square matrix.
+Let $Q \in \mathbb{R}^{n \times n}$ be a square matrix.
 
 If the **columns of $Q$** are orthonormal, then:
 
@@ -45,6 +45,7 @@ Q e_1, \dots, Q e_n
 $$
 
 If the columns are orthonormal, then:
+
 - lengths are preserved
 - angles are preserved
 
@@ -71,6 +72,7 @@ $$
 the transpose represents the **inverse rigid motion**.
 
 Rigid motions have rigid inverses:
+
 - the inverse also preserves lengths
 - the inverse also preserves angles
 
@@ -81,10 +83,12 @@ Therefore, the columns of $Q^T$ (i.e. the rows of $Q$) must form an orthonormal 
 ## Why This Is Inevitable
 
 A rigid motion must preserve inner products in *both* directions:
+
 - forward transformation: $Q^T Q = I$
 - backward transformation: $Q Q^T = I$
 
 This forces:
+
 - columns orthonormal
 - rows orthonormal
 
@@ -95,6 +99,7 @@ There is no freedom for one without the other in the square case.
 ## Low-Dimensional Intuition
 
 In 2D or 3D:
+
 - columns show where the coordinate axes move after a rotation/reflection
 - rows describe how to project back onto the original axes
 
@@ -111,6 +116,7 @@ A square matrix with orthonormal columns represents a rigid motion of space, and
 ## Important Limitation
 
 This result relies crucially on:
+
 - the matrix being **square**
 
 For rectangular matrices, orthonormal columns do **not** imply orthonormal rows.

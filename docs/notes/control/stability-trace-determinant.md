@@ -29,7 +29,7 @@ Let
 $$
 A =
 \begin{pmatrix}
-a & b \\\\
+a & b \\
 c & d
 \end{pmatrix}.
 $$
@@ -37,7 +37,7 @@ $$
 Definitions:
 
 $$
-\operatorname{tr}(A) = a + d, 
+\operatorname{tr}(A) = a + d,
 \qquad
 \det(A) = ad - bc
 $$
@@ -55,6 +55,7 @@ $$
 $$
 
 Thus:
+
 - **Trace** controls the *sum* (average growth/decay rate)
 - **Determinant** controls whether eigenvalues have the *same sign* or *opposite signs*
 
@@ -99,6 +100,7 @@ $$
 - **Negative determinant**: eigenvalues have opposite signs → one expanding direction
 
 Thus:
+
 - Stability requires **both** contraction (negative trace) **and** no expanding direction (positive determinant).
 
 ---
@@ -107,9 +109,9 @@ Thus:
 
 - The trace–determinant method is **complete only for 2 × 2 systems**
 - For higher dimensions:
-  - Trace and determinant alone are insufficient
-  - Stability depends on the full eigenvalue spectrum
-  - Other tools include eigenvalue analysis, Gershgorin disks, and Lyapunov methods
+    - Trace and determinant alone are insufficient
+    - Stability depends on the full eigenvalue spectrum
+    - Other tools include eigenvalue analysis, Gershgorin disks, and Lyapunov methods
 
 ---
 

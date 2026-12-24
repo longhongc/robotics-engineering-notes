@@ -15,7 +15,7 @@ Symmetry is part of the definition (or can be assumed without loss of generality
 For a real symmetric matrix $A$:
 
 - $A$ is **positive definite** if and only if  
-  all eigenvalues of $A$ are **strictly positive**.
+    all eigenvalues of $A$ are **strictly positive**.
 
 This equivalence follows from the spectral theorem.
 
@@ -29,10 +29,12 @@ A = P D P^\top
 $$
 
 where:
+
 - $P$ is an orthogonal matrix $(P^\top P = I)$
 - $D$ is a diagonal matrix
 
 If $A$ is positive definite:
+
 - All diagonal entries of $D$ are positive
 - We can write:
 
@@ -70,17 +72,18 @@ A = S + K
 $$
 
 where:
+
 - Symmetric part:
 
-$$
-  S = \tfrac12 (A + A^\top)
-$$
+    $$
+    S = \tfrac12 (A + A^\top)
+    $$
 
 - Skew-symmetric part:
 
-$$
-  K = \tfrac12 (A - A^\top)
-$$
+    $$
+    K = \tfrac12 (A - A^\top)
+    $$
 
 ---
 
@@ -151,20 +154,21 @@ for that distinction.
 ---
 
 ## Final Summary
+
 - Positive definite matrices are **real symmetric matrices**
 - They satisfy:
 
-$$
-  x^\top A x > 0 \quad \forall x \neq 0
-$$
+    $$
+    x^\top A x > 0 \quad \forall x \neq 0
+    $$
 
 - All eigenvalues are **strictly positive**
 - They factor naturally as:
 
-$$
-  A = R^\top R
-$$
+    $$
+    A = R^\top R
+    $$
 
 - Only the **symmetric part** of a matrix affects $x^\top A x$
 - Congruence preserves the inertia of a real symmetric matrix, while similarity
-  preserves its exact eigenvalues
+    preserves its exact eigenvalues

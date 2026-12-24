@@ -6,15 +6,16 @@ This note explains how solutions of linear **difference equations** and **differ
 
 ## 1. Problem setup
 
-Let \( A \in \mathbb{C}^{n \times n} \) be a constant matrix, and assume it is **diagonalizable**:
+Let $A \in \mathbb{C}^{n \times n}$ be a constant matrix, and assume it is **diagonalizable**:
 
 $$
 A = S \Lambda S^{-1},
 $$
 
 where
-- \( S \) is the matrix of eigenvectors,
-- \( \Lambda = \mathrm{diag}(\lambda_1,\dots,\lambda_n) \) is the diagonal matrix of eigenvalues.
+
+- $S$ is the matrix of eigenvectors,
+- $\Lambda = \mathrm{diag}(\lambda_1,\dots,\lambda_n)$ is the diagonal matrix of eigenvalues.
 
 ---
 
@@ -46,8 +47,9 @@ u_k = S \Lambda^k S^{-1} u_0.
 $$
 
 ### Interpretation
-- Each eigenvalue contributes a factor \( \lambda_i^k \).
-- Modes with \( |\lambda_i| < 1 \) decay; modes with \( |\lambda_i| > 1 \) grow.
+
+- Each eigenvalue contributes a factor $\lambda_i^k$.
+- Modes with $|\lambda_i| < 1$ decay; modes with $|\lambda_i| > 1$ grow.
 - Diagonalization decouples the system into independent modes.
 
 ---
@@ -76,13 +78,13 @@ $$
 \frac{dv}{dt} = S^{-1} \frac{du}{dt}.
 $$
 
-Substitute \( \frac{du}{dt} = A u \) and \( u = S v \):
+Substitute $\frac{du}{dt} = A u$ and $u = S v$:
 
 $$
 \frac{dv}{dt} = S^{-1} A S v.
 $$
 
-Since \( A = S \Lambda S^{-1} \),
+Since $A = S \Lambda S^{-1}$,
 
 $$
 S^{-1} A S = \Lambda.
@@ -98,7 +100,7 @@ $$
 
 ## 5. Solving the diagonal system
 
-Because \( \Lambda \) is diagonal, the system decouples:
+Because $\Lambda$ is diagonal, the system decouples:
 
 $$
 \frac{dv_i}{dt} = \lambda_i v_i.
@@ -121,8 +123,8 @@ where
 $$
 e^{\Lambda t} =
 \begin{pmatrix}
-e^{\lambda_1 t} & & \\\\
-& \ddots & \\\\
+e^{\lambda_1 t} & & \\
+& \ddots & \\
 & & e^{\lambda_n t}
 \end{pmatrix}.
 $$
@@ -131,13 +133,13 @@ $$
 
 ## 6. Transforming back to the original variables
 
-Since \( u(t) = S v(t) \),
+Since $u(t) = S v(t)$,
 
 $$
 u(t) = S e^{\Lambda t} v(0).
 $$
 
-Using \( v(0) = S^{-1} u(0) \), we obtain
+Using $v(0) = S^{-1} u(0)$, we obtain
 
 $$
 u(t) = S e^{\Lambda t} S^{-1} u(0).
@@ -153,7 +155,7 @@ $$
 e^{At} = \sum_{k=0}^{\infty} \frac{(At)^k}{k!}.
 $$
 
-If \( A = S \Lambda S^{-1} \), then
+If $A = S \Lambda S^{-1}$, then
 
 $$
 e^{At} = S e^{\Lambda t} S^{-1}.
@@ -183,16 +185,16 @@ $$
 
 - Eigenvectors define invariant directions of the dynamics.
 - Along each eigenvector, the system behaves like a scalar equation:
-  - \( x_{k+1} = \lambda x_k \) (discrete),
-  - \( \dot{x} = \lambda x \) (continuous).
-- The matrices \( S \) and \( S^{-1} \) simply change coordinates between physical space and eigenmode space.
+    - $x_{k+1} = \lambda x_k$ (discrete),
+    - $\dot{x} = \lambda x$ (continuous).
+- The matrices $S$ and $S^{-1}$ simply change coordinates between physical space and eigenmode space.
 
 ---
 
 ## 10. Common pitfalls
 
-- If \( A \) is **not diagonalizable**, Jordan blocks appear and extra polynomial factors multiply \( e^{\lambda t} \).
+- If $A$ is **not diagonalizable**, Jordan blocks appear and extra polynomial factors multiply $e^{\lambda t}$.
 - Stability criteria differ:
-  - Discrete time: \( |\lambda_i| < 1 \),
-  - Continuous time: \( \mathrm{Re}(\lambda_i) < 0 \).
+    - Discrete time: $|\lambda_i| < 1$,
+    - Continuous time: $\mathrm{Re}(\lambda_i) < 0$.
 

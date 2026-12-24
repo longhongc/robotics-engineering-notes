@@ -143,6 +143,7 @@ Because the column space is one-dimensional:
 - Hence every column points in the direction of the eigenvector for $\lambda_1$
 
 Symmetrically:
+
 - Columns of $A - \lambda_1 I$ point in the direction of the eigenvector for $\lambda_2$
 
 ---
@@ -166,6 +167,7 @@ This phenomenon relies on:
 - One-dimensional eigenspaces
 
 In higher dimensions:
+
 - Nullspaces can have dimension greater than 1
 - Columns need not align
 - The clean “eigenvector swap” property fails

@@ -5,16 +5,10 @@ Personal notes for learning the mathematical foundations and engineering practic
 The notes are organized by subject so that mathematical foundations and robotics applications can grow together.
 
 ## Repo structure
-- `raws/`: source notes, organized by subject.
-- `raws/linear-algebra/`: linear algebra foundations.
-- `raws/optimization/`: numerical and mathematical optimization.
-- `raws/control/`: dynamical systems and control foundations.
-- `raws/planning/`: graph theory, game theory, and reinforcement learning.
-- `raws/probability/`: probability, statistics, and estimation.
-- `raws/modeling/`: robot modeling, including dynamics and system identification.
-- `docs/`: MkDocs site root (`index.md` lives here).
-- `docs/notes/`: generated MkDocs-compatible notes.
-- `format_raw_to_docs.py`: script that converts `raws/` into `docs/notes/`.
+- `docs/notes/`: the notes, one folder per subject, with images in an `assets/` folder beside them.
+- `docs/index.md`: the site's home page.
+- `examples/`: scripts that generate figures.
+- `check_formulas.mjs`: checks that every formula in the built site renders.
 - `mkdocs.yml`: MkDocs configuration.
 
 ## Notes
@@ -50,8 +44,6 @@ The notes are organized by subject so that mathematical foundations and robotics
 
 - Mark W. Spong, Seth Hutchinson, and M. Vidyasagar, [*Robot Modeling and Control, 2nd Edition*](https://www.wiley-vch.de/en/?isbn=978-1-119-52399-4&option=com_eshop&view=product).
 - Kevin M. Lynch and Frank C. Park, [*Modern Robotics: Mechanics, Planning, and Control*](https://www.cambridge.org/core/books/modern-robotics/57C3BB1C6D5CB40320FA96E5FA3BCEC6).
-
-Update content in `raws/` and run `python format_raw_to_docs.py --clean` to regenerate `docs/notes/`.
 
 ## Learning issues
 

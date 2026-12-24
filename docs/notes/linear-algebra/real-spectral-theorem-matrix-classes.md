@@ -6,17 +6,18 @@ This note summarizes which real matrices satisfy the **real spectral theorem**, 
 
 ## 1. The Real Spectral Theorem
 
-A real matrix \( A \in \mathbb{R}^{n \times n} \) satisfies the **real spectral theorem** if there exists a **real orthogonal matrix** \( Q \) such that
+A real matrix $A \in \mathbb{R}^{n \times n}$ satisfies the **real spectral theorem** if there exists a **real orthogonal matrix** $Q$ such that
 
 $$
 Q^T A Q = \Lambda,
 $$
 
-where \( \Lambda \) is a **real diagonal matrix**.
+where $\Lambda$ is a **real diagonal matrix**.
 
 Equivalently:
-- All eigenvalues of \( A \) are real.
-- There exists an orthonormal basis of eigenvectors in \( \mathbb{R}^n \).
+
+- All eigenvalues of $A$ are real.
+- There exists an orthonormal basis of eigenvectors in $\mathbb{R}^n$.
 
 ---
 
@@ -29,6 +30,7 @@ A^T = A.
 $$
 
 ### Properties
+
 - All eigenvalues are real.
 - Eigenvectors corresponding to distinct eigenvalues are orthogonal.
 - There exists an orthonormal eigenbasis.
@@ -39,7 +41,7 @@ $$
 A = Q \Lambda Q^T
 $$
 
-with \( Q \) orthogonal and \( \Lambda \) real diagonal.
+with $Q$ orthogonal and $\Lambda$ real diagonal.
 
 **This is the only class of real matrices that always satisfies the real spectral theorem.**
 
@@ -54,22 +56,24 @@ A^T = -A.
 $$
 
 ### Eigenvalues
+
 - Eigenvalues are purely imaginary or zero.
-- Nonzero eigenvalues occur in conjugate pairs \( \pm i\lambda \).
+- Nonzero eigenvalues occur in conjugate pairs $\pm i\lambda$.
 
 ### Consequences
-- Cannot be diagonalized over \( \mathbb{R} \) unless \( A = 0 \).
+
+- Cannot be diagonalized over $\mathbb{R}$ unless $A = 0$.
 - No real eigenbasis in general.
 
 ### What still holds
-There exists an orthogonal matrix \( Q \) such that
+There exists an orthogonal matrix $Q$ such that
 
 $$
 Q^T A Q =
 \begin{bmatrix}
-0 & -\lambda_1 & & \\\\
-\lambda_1 & 0 & & \\\\
-& & \ddots & \\\\
+0 & -\lambda_1 & & \\
+\lambda_1 & 0 & & \\
+& & \ddots & \\
 & & & 0
 \end{bmatrix},
 $$
@@ -77,8 +81,9 @@ $$
 a block-diagonal form with $2 \times 2$ rotation blocks.
 
 ### Conclusion
+
 - Orthogonally **block-diagonalizable**
-- **Not** orthogonally diagonalizable over \( \mathbb{R} \)
+- **Not** orthogonally diagonalizable over $\mathbb{R}$
 
 ---
 
@@ -91,14 +96,16 @@ Q^T Q = I.
 $$
 
 ### Eigenvalues
-- All eigenvalues satisfy \( |\lambda| = 1 \).
+
+- All eigenvalues satisfy $|\lambda| = 1$.
 - Possible eigenvalues:
-  - \( \pm 1 \) (real)
-  - \( e^{\pm i\theta} \) (complex conjugate pairs)
+    - $\pm 1$ (real)
+    - $e^{\pm i\theta}$ (complex conjugate pairs)
 
 ### Consequences
+
 - May have no real eigenvectors.
-- Cannot, in general, be diagonalized over \( \mathbb{R} \).
+- Cannot, in general, be diagonalized over $\mathbb{R}$.
 
 ### Special case
 If a real orthogonal matrix is also symmetric, then:
@@ -107,9 +114,10 @@ $$
 Q^T = Q \quad \Rightarrow \quad Q^2 = I,
 $$
 
-and it *is* orthogonally diagonalizable with eigenvalues \( \pm 1 \).
+and it *is* orthogonally diagonalizable with eigenvalues $\pm 1$.
 
 ### Conclusion
+
 - Orthogonal matrices do **not** generally satisfy the real spectral theorem.
 - Only the symmetric orthogonal ones do.
 
@@ -130,7 +138,7 @@ and it *is* orthogonally diagonalizable with eigenvalues \( \pm 1 \).
 
 > Over the real numbers, **symmetry** — not normality — is the exact condition that guarantees the spectral theorem.
 
-Normality guarantees diagonalization only over \( \mathbb{C} \); symmetry is required for diagonalization over \( \mathbb{R} \).
+Normality guarantees diagonalization only over $\mathbb{C}$; symmetry is required for diagonalization over $\mathbb{R}$.
 
 ---
 

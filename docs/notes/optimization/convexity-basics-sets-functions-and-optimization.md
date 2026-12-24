@@ -145,14 +145,14 @@ of functions.
 - Every affine function is both convex and concave.
 - Every norm is convex. The triangle inequality and positive homogeneity give
 
-$$
-  \|\alpha x+(1-\alpha)y\|
-  \le
-  \alpha\|x\|+(1-\alpha)\|y\|.
-$$
+    $$
+    \|\alpha x+(1-\alpha)y\|
+    \le
+    \alpha\|x\|+(1-\alpha)\|y\|.
+    $$
 
 - A quadratic function $f(x)=x^TQx$ is convex when $Q$ is positive
-  semidefinite.
+    semidefinite.
 - The pointwise maximum of convex functions is convex.
 - A nonnegative weighted sum of convex functions is convex.
 
@@ -294,8 +294,8 @@ A standard convex optimization problem has the form
 
 $$
 \begin{aligned}
-\min_x\quad & f_0(x)\\\\
-\text{s.t.}\quad & f_i(x)\le0,\qquad i=1,\ldots,m,\\\\
+\min_x\quad & f_0(x)\\
+\text{s.t.}\quad & f_i(x)\le0,\qquad i=1,\ldots,m,\\
 & Ax=b,
 \end{aligned}
 $$
@@ -353,20 +353,20 @@ uniqueness under appropriate conditions.
 ## 7. Common mistakes
 
 - **“The constraints are convex.”** More precisely, inequality constraints
-  define convex sublevel sets, and the feasible set is their intersection
-  together with the equality-constraint set.
+    define convex sublevel sets, and the feasible set is their intersection
+    together with the equality-constraint set.
 - **“Positive semidefinite means a unique minimum.”** PSD curvature permits
-  flat directions. It proves convexity, not uniqueness.
+    flat directions. It proves convexity, not uniqueness.
 - **“Every composition of convex functions is convex.”** Composition depends
-  on monotonicity and on whether the inner function is convex or concave.
+    on monotonicity and on whether the inner function is convex or concave.
 - **“A PSD Hessian proof is just a truncated Taylor expansion.”** The exact
-  argument follows the line segment and integrates the directional curvature;
-  a truncated approximation alone is not a proof.
+    argument follows the line segment and integrates the directional curvature;
+    a truncated approximation alone is not a proof.
 - **“Gaussian-looking or familiar nonlinearities are convex.”** Sigmoid and
-  $\tanh$ each change curvature across their domains, so neither is globally
-  convex.
+    $\tanh$ each change curvature across their domains, so neither is globally
+    convex.
 - **“Convex optimization means the answer is unique.”** Convexity gives global
-  optimality of local minima, but multiple global optima can still exist.
+    optimality of local minima, but multiple global optima can still exist.
 
 ## 8. Robotics perspective
 
@@ -375,9 +375,9 @@ Convexity appears throughout robotics:
 - least-squares calibration and estimation use convex quadratic objectives;
 - norm penalties and bounds model effort, regularization, and actuator limits;
 - trajectory optimization can use convex constraints for simplified dynamics,
-  collision-free corridors, or linearized operating regions;
+    collision-free corridors, or linearized operating regions;
 - linear and quadratic programs provide efficiently solvable planning and
-  control subproblems.
+    control subproblems.
 
 Many full robotics problems are not convex. Collision avoidance, contact
 switching, nonlinear dynamics, and orientation constraints can create

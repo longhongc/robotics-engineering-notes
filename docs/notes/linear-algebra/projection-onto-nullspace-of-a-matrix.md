@@ -7,6 +7,7 @@ This note explains how to orthogonally project a vector onto the nullspace of a 
 ## Problem Setup
 
 Let
+
 - $A \in \mathbb{R}^{m \times n}$ be a matrix,
 - $v \in \mathbb{R}^n$ be a vector.
 
@@ -31,17 +32,18 @@ $$
 where $\mathcal{R}(A^\top)$ is the row space of $A$.
 
 This means:
+
 - Every vector $v$ can be uniquely written as
 
-$$
-  v = v_{\mathcal N} + v_{\mathcal R},
-$$
+    $$
+    v = v_{\mathcal N} + v_{\mathcal R},
+    $$
 
-  with
+    with
 
-$$
-  v_{\mathcal N} \in \mathcal{N}(A), \quad v_{\mathcal R} \in \mathcal{R}(A^\top).
-$$
+    $$
+    v_{\mathcal N} \in \mathcal{N}(A), \quad v_{\mathcal R} \in \mathcal{R}(A^\top).
+    $$
 
 - Projecting onto the nullspace is equivalent to **subtracting the projection onto the row space**.
 
@@ -125,6 +127,7 @@ $$
 where the columns of $V_0$ correspond to zero singular values.
 
 Then:
+
 - The columns of $V_0$ form an orthonormal basis of $\mathcal{N}(A)$,
 - The projection is
 
@@ -141,17 +144,18 @@ This perspective is especially useful for understanding rank and numerical stabi
 ## Least-Squares Characterization
 
 Another characterization avoids explicit projectors:
+
 1. Solve
 
-$$
-   y^* = \arg\min_y \|A^\top y - v\|_2.
-$$
+    $$
+    y^* = \arg\min_y \|A^\top y - v\|_2.
+    $$
 
 2. Then
 
-$$
-   v_{\mathcal N} = v - A^\top y^*.
-$$
+    $$
+    v_{\mathcal N} = v - A^\top y^*.
+    $$
 
 This works because $A^\top y^*$ is the orthogonal projection of $v$ onto $\mathcal{R}(A^\top)$.
 

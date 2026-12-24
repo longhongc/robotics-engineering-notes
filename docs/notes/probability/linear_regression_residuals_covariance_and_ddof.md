@@ -241,7 +241,7 @@ Choose orthonormal basis aligned with projection:
 $$
 M =
 \begin{bmatrix}
-0 & \\\\
+0 & \\
 & I_{n-k}
 \end{bmatrix}
 $$
@@ -259,8 +259,8 @@ If:
 $$
 \Sigma =
 \begin{bmatrix}
-\sigma_1^2 & & \\\\
-& \sigma_2^2 & \\\\
+\sigma_1^2 & & \\
+& \sigma_2^2 & \\
 & & \ddots
 \end{bmatrix}
 $$

@@ -18,7 +18,7 @@ $$
 
 ## Derivative Formula
 
-The derivative with respect to \( t \) follows the same rule as in the real case:
+The derivative with respect to $t$ follows the same rule as in the real case:
 
 $$
 \frac{d}{dt} e^{a t} = a\, e^{a t}.
@@ -41,19 +41,20 @@ e^{(\alpha + i\beta)t} = e^{\alpha t}(\cos \beta t + i \sin \beta t).
 $$
 
 This naturally separates the behavior into:
-- **Magnitude (radius)**: \( r(t) = e^{\alpha t} \)
-- **Phase (angle)**: \( \theta(t) = \beta t \)
+
+- **Magnitude (radius)**: $r(t) = e^{\alpha t}$
+- **Phase (angle)**: $\theta(t) = \beta t$
 
 ---
 
 ## Geometric Interpretation in the Complex Plane
 
-The signal \( x(t) \) can be viewed as a vector in the complex plane:
+The signal $x(t)$ can be viewed as a vector in the complex plane:
 
-- The vector **rotates** with angle \( \theta(t) = \beta t \)
-- The vector’s **length changes** according to \( r(t) = e^{\alpha t} \)
+- The vector **rotates** with angle $\theta(t) = \beta t$
+- The vector’s **length changes** according to $r(t) = e^{\alpha t}$
 
-Thus, \( x(t) \) traces a spiral (or circle) in the complex plane.
+Thus, $x(t)$ traces a spiral (or circle) in the complex plane.
 
 ---
 
@@ -67,21 +68,21 @@ $$
 
 This splits into two orthogonal components:
 
-### 1. Radial (Magnitude) Velocity — \( \alpha \)
+### 1. Radial (Magnitude) Velocity — $\alpha$
 
 $$
 \frac{d}{dt}|x(t)| = \alpha e^{\alpha t}.
 $$
 
-- \( \alpha < 0 \): exponential decay (stable)
-- \( \alpha = 0 \): constant magnitude
-- \( \alpha > 0 \): exponential growth (unstable)
+- $\alpha < 0$: exponential decay (stable)
+- $\alpha = 0$: constant magnitude
+- $\alpha > 0$: exponential growth (unstable)
 
 This controls the **envelope** of the motion.
 
 ---
 
-### 2. Tangential (Oscillatory) Velocity — \( i\beta \)
+### 2. Tangential (Oscillatory) Velocity — $i\beta$
 
 The phase evolves as
 
@@ -89,9 +90,9 @@ $$
 \dot{\theta}(t) = \beta.
 $$
 
-- \( \beta \) is the **angular velocity**
-- Multiplication by \( i \) corresponds to a \( 90^\circ \) rotation
-- \( i\beta x(t) \) gives velocity **perpendicular** to the radius
+- $\beta$ is the **angular velocity**
+- Multiplication by $i$ corresponds to a $90^\circ$ rotation
+- $i\beta x(t)$ gives velocity **perpendicular** to the radius
 
 The tangential speed magnitude is
 
@@ -99,23 +100,23 @@ $$
 v_{\text{tan}} = r(t)\beta = \beta e^{\alpha t},
 $$
 
-analogous to circular motion \( v = r\omega \).
+analogous to circular motion $v = r\omega$.
 
 ---
 
 ## Physical Interpretation
 
-- **\( \alpha \)** controls growth or decay → stability
-- **\( \beta \)** controls oscillation frequency
+- **$\alpha$** controls growth or decay → stability
+- **$\beta$** controls oscillation frequency
 
 Common cases:
 
-| \( \alpha \) | \( \beta \) | Behavior |
+| $\alpha$ | $\beta$ | Behavior |
 |-------------|-------------|----------|
-| \( < 0 \) | \( = 0 \) | Pure exponential decay |
-| \( = 0 \) | \( \neq 0 \) | Undamped oscillation |
-| \( < 0 \) | \( \neq 0 \) | Damped oscillation (inward spiral) |
-| \( > 0 \) | \( \neq 0 \) | Growing oscillation (outward spiral) |
+| $< 0$ | $= 0$ | Pure exponential decay |
+| $= 0$ | $\neq 0$ | Undamped oscillation |
+| $< 0$ | $\neq 0$ | Damped oscillation (inward spiral) |
+| $> 0$ | $\neq 0$ | Growing oscillation (outward spiral) |
 
 ---
 
@@ -127,14 +128,15 @@ $$
 \Re\{e^{(\alpha+i\beta)t}\} = e^{\alpha t}\cos(\beta t).
 $$
 
-- \( \beta \): oscillation frequency
-- \( \alpha \): exponential envelope
+- $\beta$: oscillation frequency
+- $\alpha$: exponential envelope
 
 ---
 
 ## Key Intuition
 
 A complex exponential represents a **rotating vector whose length changes exponentially**:
-- \( \alpha \): radial (magnitude) velocity
-- \( \beta \): angular (oscillatory) velocity
+
+- $\alpha$: radial (magnitude) velocity
+- $\beta$: angular (oscillatory) velocity
 

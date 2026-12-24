@@ -22,8 +22,9 @@ $$
 ---
 
 ## 2. Motivation for Weighted Least Squares
-In many applications, different components of the data vector \( b \) have different levels of reliability.  
-To reflect this, we introduce a **weighting matrix** \( W \), typically:
+In many applications, different components of the data vector $b$ have different levels of reliability.  
+To reflect this, we introduce a **weighting matrix** $W$, typically:
+
 - square,
 - diagonal,
 - positive definite.
@@ -45,18 +46,18 @@ $$
 WAx = Wb.
 $$
 
-The least-squares solution of this system is denoted by \( x_{bW} \).
+The least-squares solution of this system is denoted by $x_{bW}$.
 
 ---
 
 ## 4. Derivation of the Weighted Normal Equations
-Applying OLS to \( WAx = Wb \), we obtain:
+Applying OLS to $WAx = Wb$, we obtain:
 
 $$
 (WA)^T (WA) x_{bW} = (WA)^T (Wb).
 $$
 
-Using \( (WA)^T = A^T W^T \), this becomes:
+Using $(WA)^T = A^T W^T$, this becomes:
 
 $$
 \boxed{
@@ -69,8 +70,9 @@ These are called the **weighted normal equations**.
 ---
 
 ## 5. Structure and Interpretation
-- The matrix \( W^T W \) appears on both sides of the equations.
-- If \( W = I \), the weighted normal equations reduce to the ordinary normal equations.
+
+- The matrix $W^T W$ appears on both sides of the equations.
+- If $W = I$, the weighted normal equations reduce to the ordinary normal equations.
 - Larger weights increase the influence of the corresponding equations in the solution.
 
 A common statistical choice is:
@@ -79,12 +81,12 @@ $$
 W = \Sigma^{-1/2},
 $$
 
-where \( \Sigma \) is the covariance matrix of the measurement errors.
+where $\Sigma$ is the covariance matrix of the measurement errors.
 
 ---
 
 ## 6. Explicit Solution
-If the matrix \( A^T W^T W A \) is invertible, the weighted least-squares solution is:
+If the matrix $A^T W^T W A$ is invertible, the weighted least-squares solution is:
 
 $$
 \boxed{
@@ -95,8 +97,9 @@ $$
 ---
 
 ## 7. Summary
-- Weighted least squares modifies OLS by scaling the system with a weight matrix \( W \).
-- The original system \( Ax = b \) is replaced by \( WAx = Wb \).
-- The solution changes from \( x_b \) to \( x_{bW} \).
-- The key result is the weighted normal equations involving \( A^T W^T W A \).
+
+- Weighted least squares modifies OLS by scaling the system with a weight matrix $W$.
+- The original system $Ax = b$ is replaced by $WAx = Wb$.
+- The solution changes from $x_b$ to $x_{bW}$.
+- The key result is the weighted normal equations involving $A^T W^T W A$.
 

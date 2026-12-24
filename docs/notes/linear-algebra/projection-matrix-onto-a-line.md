@@ -1,7 +1,7 @@
 # Projection Matrix onto a Line
 
 ## Goal
-Given a nonzero vector \( u \in \mathbb{R}^n \), construct and understand the matrix that gives the **orthogonal projection** of any vector \( x \) onto the line
+Given a nonzero vector $u \in \mathbb{R}^n$, construct and understand the matrix that gives the **orthogonal projection** of any vector $x$ onto the line
 
 $$
 L = \operatorname{span}\{u\}.
@@ -10,9 +10,10 @@ $$
 ---
 
 ## Key Idea (Geometric)
-The orthogonal projection of \( x \) onto the line spanned by \( u \) is the unique vector \( Px \) such that:
-1. \( Px \) lies on the line \( \operatorname{span}\{u\} \)
-2. The error \( x - Px \) is orthogonal to the line
+The orthogonal projection of $x$ onto the line spanned by $u$ is the unique vector $Px$ such that:
+
+1. $Px$ lies on the line $\operatorname{span}\{u\}$
+2. The error $x - Px$ is orthogonal to the line
 
 ---
 
@@ -25,7 +26,7 @@ $$
 Px = \alpha u
 $$
 
-for some scalar \( \alpha \) depending on \( x \).
+for some scalar $\alpha$ depending on $x$.
 
 ### Step 2: Orthogonality condition
 Orthogonality of the error gives
@@ -34,7 +35,7 @@ $$
 u^T(x - Px) = 0.
 $$
 
-Substitute \( Px = \alpha u \):
+Substitute $Px = \alpha u$:
 
 $$
 u^T x - \alpha\, u^T u = 0.
@@ -61,7 +62,7 @@ $$
 Px = \frac{u u^T}{u^T u}\, x.
 $$
 
-Since this holds for all \( x \), the projection matrix is
+Since this holds for all $x$, the projection matrix is
 
 $$
 \boxed{
@@ -71,7 +72,7 @@ $$
 
 ---
 
-## Role of the Condition \( Pu = u \)
+## Role of the Condition $Pu = u$
 The condition
 
 $$
@@ -92,17 +93,17 @@ $$
 P = \frac{u u^T}{u^T u}:
 $$
 
-- **Idempotent:** \( P^2 = P \)
-- **Symmetric:** \( P^T = P \)
-- **Eigenvalues:** only \( 0 \) and \( 1 \)
-  - Eigenvalue \( 1 \): direction of \( u \)
-  - Eigenvalue \( 0 \): directions orthogonal to \( u \)
-- **Rank:** \( 1 \)
+- **Idempotent:** $P^2 = P$
+- **Symmetric:** $P^T = P$
+- **Eigenvalues:** only $0$ and $1$
+    - Eigenvalue $1$: direction of $u$
+    - Eigenvalue $0$: directions orthogonal to $u$
+- **Rank:** $1$
 
 ---
 
 ## Special Case: Unit Vector
-If \( u \) is normalized so that \( u^T u = 1 \), then
+If $u$ is normalized so that $u^T u = 1$, then
 
 $$
 P = u u^T.
@@ -111,14 +112,16 @@ $$
 ---
 
 ## Common Pitfalls
-- Assuming \( Pu = u \) alone defines the projection matrix
-- Forgetting to divide by \( u^T u \) when \( u \) is not a unit vector
+
+- Assuming $Pu = u$ alone defines the projection matrix
+- Forgetting to divide by $u^T u$ when $u$ is not a unit vector
 - Confusing orthogonal projection with general (oblique) projections
 
 ---
 
 ## Takeaway
 The projection matrix onto a line is derived by enforcing:
+
 - alignment with the line, and
 - orthogonality of the projection error.
 

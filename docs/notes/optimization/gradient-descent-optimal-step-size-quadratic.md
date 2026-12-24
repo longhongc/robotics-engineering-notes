@@ -222,11 +222,11 @@ $$
 This explains the effect of conditioning:
 
 - If $\kappa=1$, all curvature directions are identical and
-  $\rho^\star=0$; the method reaches the minimizer in one step.
+    $\rho^\star=0$; the method reaches the minimizer in one step.
 - If $\kappa$ is large, $\rho^\star$ is close to $1$, so many iterations
-  are required even with the best constant step size.
+    are required even with the best constant step size.
 - Ill-conditioning means that the quadratic has both shallow and steep
-  directions. A single step size must compromise between them.
+    directions. A single step size must compromise between them.
 
 For a target error reduction, the iteration count therefore grows with the
 condition number. This is the spectral reason that preconditioning can improve
@@ -239,7 +239,7 @@ Let
 $$
 A=
 \begin{bmatrix}
-1&0\\\\
+1&0\\
 0&9
 \end{bmatrix},
 \qquad
@@ -308,15 +308,15 @@ taking more iterations.
 ## Common pitfalls
 
 - Balancing $\lambda_{\min}$ and $\lambda_{\max}$ directly is wrong. The
-  balanced quantities are the iteration eigenvalues
-  $1-\gamma\lambda_{\min}$ and $1-\gamma\lambda_{\max}$.
+    balanced quantities are the iteration eigenvalues
+    $1-\gamma\lambda_{\min}$ and $1-\gamma\lambda_{\max}$.
 - The formula $2/(\lambda_{\min}+\lambda_{\max})$ is not the same as the
-  stability-limit step $2/\lambda_{\max}$.
+    stability-limit step $2/\lambda_{\max}$.
 - The result assumes a constant step size and an SPD Hessian.
 - The spectral contraction factor applies to the error norm; the quadratic
-  objective gap has the corresponding squared factor.
+    objective gap has the corresponding squared factor.
 - A condition number close to one does not mean every arbitrary objective is
-  easy; this conclusion is for the quadratic model under discussion.
+    easy; this conclusion is for the quadratic model under discussion.
 
 ## Related material
 

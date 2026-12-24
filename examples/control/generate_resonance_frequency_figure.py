@@ -10,7 +10,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 
-DEFAULT_OUTPUT = Path("raws/control/assets/resonance-frequency-response.svg")
+DEFAULT_OUTPUT = Path("docs/notes/control/assets/resonance-frequency-response.svg")
 
 
 def displacement_gain(ratio: np.ndarray, damping_ratio: float) -> np.ndarray:

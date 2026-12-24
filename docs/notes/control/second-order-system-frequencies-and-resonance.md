@@ -210,11 +210,11 @@ the transient has decayed and oscillates at the input frequency $\omega$.
 Consequently:
 
 - a Bode magnitude plot describes the steady-state response as $\omega$
-  varies;
+    varies;
 - a step or impulse response shows transient ringing governed by
-  $\omega_d$; and
+    $\omega_d$; and
 - a large Bode peak near $\omega_r$ does not mean that the transient itself
-  oscillates at $\omega_r$.
+    oscillates at $\omega_r$.
 
 ## 6. Why exact undamped resonance grows
 
@@ -298,13 +298,13 @@ with
 $$
 A=
 \begin{bmatrix}
-0&1\\\\
+0&1\\
 -\omega_n^2&0
 \end{bmatrix},
 \qquad
 B=
 \begin{bmatrix}
-0\\\\
+0\\
 1/m
 \end{bmatrix}.
 $$
@@ -323,7 +323,7 @@ $$
 e^{At}
 =
 \begin{bmatrix}
-\cos(\omega_nt)&\frac{1}{\omega_n}\sin(\omega_nt)\\\\
+\cos(\omega_nt)&\frac{1}{\omega_n}\sin(\omega_nt)\\
 -\omega_n\sin(\omega_nt)&\cos(\omega_nt)
 \end{bmatrix}.
 $$
@@ -389,9 +389,9 @@ where
 $$
 A_{\mathrm{aug}}=
 \begin{bmatrix}
-0&1&0&0\\\\
--\omega_n^2&0&F_0/m&0\\\\
-0&0&0&-\omega\\\\
+0&1&0&0\\
+-\omega_n^2&0&F_0/m&0\\
+0&0&0&-\omega\\
 0&0&\omega&0
 \end{bmatrix}.
 $$
@@ -424,14 +424,14 @@ For a $2\times2$ Jordan block
 $$
 J=
 \begin{bmatrix}
-\lambda&1\\\\
+\lambda&1\\
 0&\lambda
 \end{bmatrix},
 \qquad
 e^{Jt}
 =e^{\lambda t}
 \begin{bmatrix}
-1&t\\\\
+1&t\\
 0&1
 \end{bmatrix}.
 $$
@@ -521,11 +521,11 @@ Use the source of the observation to choose the relevant frequency:
 Three cautions prevent the most common mistakes:
 
 - The transient pole frequency is $\omega_d$ when damping is present; the
-  undamped reference value is $\omega_0$.
+    undamped reference value is $\omega_0$.
 - A step response primarily reveals $\omega_d$, not directly $\omega_r$.
 - The formula for $\omega_r$ assumes the standard displacement transfer
-  function. Changing the output or adding zeros changes the frequency at which
-  the magnitude peaks.
+    function. Changing the output or adding zeros changes the frequency at which
+    the magnitude peaks.
 
 Positive damping makes the ideal steady-state sinusoidal gain finite. A lightly
 damped system can still have a large finite peak and require careful excitation

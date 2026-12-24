@@ -34,11 +34,13 @@ x_{k+1} = x_k - \frac{f(x_k)}{f'(x_k)}
 $$
 
 ### Interpretation
+
 - Approximates $f$ locally by a line
 - Moves to where that line crosses the $x$-axis
 - Requires only first derivatives
 
 ### Convergence
+
 - Quadratic convergence near a simple root
 - Very fast when the initial guess is good
 
@@ -54,6 +56,7 @@ $$
 $$
 
 This includes:
+
 - local minima
 - local maxima
 - saddle points
@@ -108,7 +111,7 @@ $$
 Thus:
 
 - First-order Taylor of the gradient  
-  **≡**
+    **≡**
 - Second-order Taylor of the function
 
 ---
@@ -129,20 +132,20 @@ The Hessian $H = \nabla^2 f(x)$ determines the local geometry near a stationary 
 ### Effect on Newton’s optimization method
 
 - **Positive definite Hessian**  
-  - Quadratic model is a bowl  
-  - Newton step is well-defined  
-  - Fast, stable convergence to a local minimum
+    - Quadratic model is a bowl  
+    - Newton step is well-defined  
+    - Fast, stable convergence to a local minimum
 
 - **Indefinite Hessian**  
-  - Saddle-shaped quadratic model  
-  - Newton step may increase the function value
+    - Saddle-shaped quadratic model  
+    - Newton step may increase the function value
 
 - **Negative definite Hessian**  
-  - Newton step moves toward a local maximum
+    - Newton step moves toward a local maximum
 
 - **Singular (semidefinite) Hessian**  
-  - Hessian not invertible  
-  - Newton equation may have no unique solution
+    - Hessian not invertible  
+    - Newton equation may have no unique solution
 
 ---
 
@@ -157,11 +160,13 @@ $$
 where $(\cdot)^+$ denotes the Moore–Penrose pseudoinverse.
 
 ### Interpretation
+
 - Produces the minimum-norm solution
 - Updates only along directions where the Hessian has nonzero curvature
 - Ignores flat directions
 
 ### Limitations
+
 - Can stall in flat valleys
 - Does not fix saddle-point issues
 - Rarely used in practical optimization algorithms

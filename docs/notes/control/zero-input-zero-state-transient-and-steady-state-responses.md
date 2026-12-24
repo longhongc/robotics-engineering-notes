@@ -82,9 +82,9 @@ The transient/steady-state distinction asks how the response behaves as time
 passes:
 
 - The **transient response** is the part that decays or otherwise represents
-  the short-term adjustment after an initial condition or input change.
+    the short-term adjustment after an initial condition or input change.
 - The **steady-state response** is the long-term behavior that remains after
-  transients have decayed, when such a limit or repeating pattern exists.
+    transients have decayed, when such a limit or repeating pattern exists.
 
 The two classifications are independent:
 
@@ -181,12 +181,12 @@ convolution in the zero-state response.
 The distinction helps answer different engineering questions:
 
 - Initial-condition response reveals natural modes, stability, and stored
-  energy.
+    energy.
 - Zero-state response reveals how commands, disturbances, and sensor inputs
-  are filtered by the system.
+    are filtered by the system.
 - Transient behavior determines settling, overshoot, ringing, and recovery.
 - Steady-state behavior determines tracking error, disturbance rejection, and
-  frequency-response gain.
+    frequency-response gain.
 
 For robotics, a rapid trajectory change may excite a transient even when the
 command is not periodic. A periodic command may instead produce a large
@@ -198,11 +198,11 @@ require both transient and steady-state analysis.
 - Zero-state response means zero initial state, not zero transient.
 - Zero-input response means zero external input, not zero output.
 - The convolution term is the input-driven response; it is not automatically
-  the steady-state response.
+    the steady-state response.
 - A Bode plot describes steady-state sinusoidal gain, while a step response
-  primarily exposes transient behavior.
+    primarily exposes transient behavior.
 - The existence of a steady-state response depends on system stability and
-  input behavior.
+    input behavior.
 
 ## Related material
 

@@ -17,6 +17,7 @@ $$
 where $D$ is diagonal and the columns of $P$ are eigenvectors.
 
 ### Geometric interpretation
+
 - The vector space can be decomposed into $n$ independent directions.
 - Each direction evolves **by itself**:
 
@@ -44,14 +45,15 @@ $$
 A non-diagonalizable matrix has at least one **Jordan block** of size $\ge 2$:
 
 $$
-J = 
+J =
 \begin{bmatrix}
-\lambda & 1 \\\\
+\lambda & 1 \\
 0 & \lambda
 \end{bmatrix}
 $$
 
 ### Geometric interpretation
+
 - Directions are **algebraically coupled**.
 - One direction is dragged along by another.
 - This coupling produces **shear-type behavior**.
@@ -68,7 +70,7 @@ $$
 \dot{x}=Jx,\qquad
 J=
 \begin{bmatrix}
-\lambda & 1\\\\
+\lambda & 1\\
 0 & \lambda
 \end{bmatrix}.
 $$
@@ -173,13 +175,13 @@ For a size-2 block,
 $$
 N=
 \begin{bmatrix}
-0 & 1\\\\
+0 & 1\\
 0 & 0
 \end{bmatrix},
 \qquad
 e^{Nt}=I+tN=
 \begin{bmatrix}
-1 & t\\\\
+1 & t\\
 0 & 1
 \end{bmatrix}.
 $$
@@ -190,8 +192,8 @@ term:
 $$
 e^{Nt}=I+tN+\frac{t^2}{2!}N^2=
 \begin{bmatrix}
-1 & t & \frac{t^2}{2!}\\\\
-0 & 1 & t\\\\
+1 & t & \frac{t^2}{2!}\\
+0 & 1 & t\\
 0 & 0 & 1
 \end{bmatrix}.
 $$
@@ -245,6 +247,7 @@ $$
 $$
 
 ### Interpretation
+
 - Complex eigenvalues correspond to **rotation or spiral motion**.
 - If $|\lambda| = 1$, the motion is pure rotation.
 - If $|\lambda| \ne 1$, the motion is a spiral (rotation + scaling).
@@ -260,12 +263,13 @@ Instead, each conjugate pair becomes a real $2 \times 2$ block:
 
 $$
 \begin{bmatrix}
-a & -b \\\\
+a & -b \\
 b & a
 \end{bmatrix}
 $$
 
 ### Important distinction
+
 - This is **not a Jordan block**.
 - It represents rotation (and possibly scaling), not shear.
 - The matrix is still diagonalizable over $\mathbb{C}$, but not over $\mathbb{R}$.
@@ -283,10 +287,12 @@ $$
 $$
 
 Such matrices are:
+
 - **Orthogonal** over $\mathbb{R}$
 - **Unitary** over $\mathbb{C}$
 
 ### Geometric meaning
+
 - Lengths and angles are preserved.
 - No stretching, collapsing, or shearing occurs.
 - Transformations are rigid motions: rotations and reflections.

@@ -27,7 +27,7 @@ From the repository root:
     MPLCONFIGDIR=/tmp/robotics-engineering-notes-mpl \
         ./.venv/bin/python examples/trajectory-generation/generate_path_timing_figure.py \
         --path sine \
-        --output raws/trajectory-generation/assets/path-timing-retiming-sine.svg
+        --output docs/notes/trajectory-generation/assets/path-timing-retiming-sine.svg
 """
 
 from __future__ import annotations
@@ -286,12 +286,12 @@ def main() -> None:
     parser.add_argument(
         "--output",
         type=Path,
-        help="Output path; defaults to an SVG under raws/trajectory-generation/assets/",
+        help="Output path; defaults to an SVG under docs/notes/trajectory-generation/assets/",
     )
     args = parser.parse_args()
     path_mode: PathMode = args.path
     output = args.output or Path(
-        f"raws/trajectory-generation/assets/path-timing-retiming-{path_mode}.svg"
+        f"docs/notes/trajectory-generation/assets/path-timing-retiming-{path_mode}.svg"
     )
 
     data = simulate(path_mode)
