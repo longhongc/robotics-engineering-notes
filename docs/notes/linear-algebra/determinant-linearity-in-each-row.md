@@ -2,7 +2,7 @@
 
 ## Statement
 
-Let \( A \) be an \( n \times n \) matrix with rows \( R_1, R_2, \dots, R_n \).
+Let $A$ be an $n \times n$ matrix with rows $R_1, R_2, \dots, R_n$.
 
 The determinant is **linear in each row when all other rows are fixed**.  
 This property is called **multilinearity**.
@@ -11,16 +11,16 @@ This property is called **multilinearity**.
 
 ## Meaning of Linearity in One Row
 
-Fix all rows except the \( i \)-th row.
+Fix all rows except the $i$-th row.
 
 ### Additivity
 
 $$
+\begin{aligned}
 \det(R_1, \dots, R_i + S_i, \dots, R_n)
-=
-\det(R_1, \dots, R_i, \dots, R_n)
-+
-\det(R_1, \dots, S_i, \dots, R_n)
+= {}& \det(R_1, \dots, R_i, \dots, R_n) \\
+&+ \det(R_1, \dots, S_i, \dots, R_n)
+\end{aligned}
 $$
 
 ### Homogeneity
@@ -55,8 +55,8 @@ The determinant is the unique function satisfying:
 
 1. Multilinearity in rows  
 2. Alternating property  
-   - If two rows are equal, the determinant is zero  
-   - Swapping two rows changes the sign  
+    - If two rows are equal, the determinant is zero  
+    - Swapping two rows changes the sign  
 3. Normalization  
 
 $$

@@ -9,6 +9,7 @@ $$
 $$
 
 where:
+
 - $\mathbf{x}(t) \in \mathbb{R}^n$ is the state vector,
 - $A \in \mathbb{R}^{n \times n}$ is a constant matrix.
 
@@ -30,6 +31,7 @@ A\mathbf{v} = \lambda \mathbf{v}.
 $$
 
 Along such a direction:
+
 - $A$ only scales the vector,
 - the direction of motion is preserved.
 
@@ -119,6 +121,7 @@ $$
 $$
 
 Thus:
+
 - eigenvectors are precisely the nonzero vectors in the nullspace of $A - \lambda I$,
 - nontrivial nullspaces occur exactly when $\lambda$ is an eigenvalue.
 
@@ -127,11 +130,13 @@ Thus:
 ### Connection to homogeneous systems
 
 The system $\dot{\mathbf{x}} = A\mathbf{x}$ is **homogeneous**:
+
 - there is no forcing term,
 - the zero solution always exists,
 - the set of solutions forms a vector space.
 
 Because of homogeneity and linearity:
+
 - solutions can be added and scaled,
 - the nullspace structure determines the fundamental solution directions.
 

@@ -36,6 +36,7 @@ $$
 > **Eigenvalues with the largest real part dominate long-term behavior.**
 
 Consequences:
+
 - If $\max \operatorname{Re}(\lambda) < 0$: the system is asymptotically stable.
 - If $\max \operatorname{Re}(\lambda) > 0$: solutions grow exponentially.
 - If $\max \operatorname{Re}(\lambda) = 0$: marginal behavior (oscillation or slow growth).
@@ -47,11 +48,13 @@ Thus, for **qualitative analysis**, not all eigenvalues are equally important.
 ## 3. Complete Solutions vs Qualitative Analysis
 
 ### Complete (Closed-Form) Solution
+
 - Requires **all $n$ eigenvalues** (counting algebraic multiplicity).
 - Requires eigenvectors or generalized eigenvectors.
 - Needed to represent arbitrary initial conditions.
 
 ### Qualitative / Asymptotic Behavior
+
 - Often depends only on eigenvalues with **largest real part**.
 - Lower modes decay exponentially faster and become negligible.
 
@@ -63,11 +66,11 @@ For certain structured matrices (e.g. nonnegative, irreducible):
 
 - There exists a **dominant real eigenvalue**
 
-$$
-  \lambda_{\mathrm{PF}} = \rho(A),
-$$
+    $$
+    \lambda_{\mathrm{PF}} = \rho(A),
+    $$
 
-  larger in real part than all others.
+    larger in real part than all others.
 - The corresponding eigenvector is strictly positive.
 - Long-term behavior aligns with this single mode.
 
@@ -91,9 +94,9 @@ Perron–Frobenius adds **positivity, uniqueness, and order structure** to the g
 ## 6. Continuous vs Discrete Time
 
 - **Continuous time (ODE)**:
-  - Dominance determined by largest **real part** of eigenvalues of $A$.
+    - Dominance determined by largest **real part** of eigenvalues of $A$.
 - **Discrete time ($\mathbf{x}_{k+1} = A\mathbf{x}_k$)**:
-  - Dominance determined by largest **modulus** eigenvalue.
+    - Dominance determined by largest **modulus** eigenvalue.
 
 Both rely on the same spectral growth principle.
 

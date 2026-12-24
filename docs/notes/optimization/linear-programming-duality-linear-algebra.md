@@ -30,13 +30,14 @@ A standard linear programming (LP) minimization problem is written as:
 
 $$
 \begin{aligned}
-\text{Minimize} \quad & c^T x \\\\
-\text{subject to} \quad & Ax \ge b, \\\\
+\text{Minimize} \quad & c^T x \\
+\text{subject to} \quad & Ax \ge b, \\
 & x \ge 0,
 \end{aligned}
 $$
 
 where:
+
 - $x \in \mathbb{R}^n$ is the decision vector,
 - $c \in \mathbb{R}^n$ is the cost vector,
 - $A \in \mathbb{R}^{m \times n}$ is the constraint matrix,
@@ -73,6 +74,7 @@ Each move corresponds to a **change of basis** in a linear system.
 The **Tableau Method** is a matrix-based implementation of the simplex method. It organizes constraints, variables, and the objective into a structured augmented matrix.
 
 From the tableau, the **reduced costs** $r_j$ of free variables are visible. For a minimization problem:
+
 - If all $r_j \ge 0$, no variable can reduce the cost further.
 - This condition signals optimality and termination of the algorithm.
 
@@ -171,6 +173,7 @@ same sign convention derived from the Lagrangian below.
 ## 7. Complementary Slackness
 
 At an optimal solution:
+
 - Some constraints are **tight** (equalities),
 - Others are **slack** (strict inequalities).
 
@@ -213,6 +216,7 @@ For primal- and dual-feasible points, every term on the right is
 nonnegative. At zero gap, each term must vanish.
 
 Thus:
+
 - If a primal constraint is slack, its corresponding dual variable is zero.
 - If a dual constraint is slack, its corresponding primal variable is zero.
 
@@ -239,8 +243,8 @@ A pair $(x^*, y^*)$ is optimal if and only if all three conditions hold:
 1. **Primal feasibility:** $Ax^* \ge b$, $x^* \ge 0$.
 2. **Dual feasibility:** $A^T y^* \le c$, $y^* \ge 0$.
 3. **Complementary slackness:**
-   $y_i^*(Ax^* - b)_i=0$ and
-   $x_j^*(c-A^T y^*)_j=0$.
+    $y_i^*(Ax^* - b)_i=0$ and
+    $x_j^*(c-A^T y^*)_j=0$.
 
 These conditions parallel the KKT conditions in convex optimization.
 

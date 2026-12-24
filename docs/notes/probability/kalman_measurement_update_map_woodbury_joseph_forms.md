@@ -5,9 +5,9 @@ then rewritten into the familiar innovation form. Two matrix identities make
 the connection useful in practice:
 
 - information-form quantities add directly when a prior and measurement are
-  fused;
+    fused;
 - the Woodbury matrix identity moves the expensive inverse from state space to
-  measurement space.
+    measurement space.
 
 The covariance update can also be derived directly from the posterior error.
 That derivation produces the Joseph form, which is often preferable in finite-
@@ -164,7 +164,7 @@ Substitute this into the MAP mean and group the terms multiplying $x^-$:
 $$
 \begin{aligned}
 x^+
-&=Ky+(I-KH)x^-\\\\
+&=Ky+(I-KH)x^-\\
 &=x^-+K(y-Hx^-).
 \end{aligned}
 $$
@@ -200,8 +200,8 @@ Using $y=Hx+v$ and the innovation-form update,
 $$
 \begin{aligned}
 e^+
-&=x-x^+\\\\
-&=x-x^- -K(y-Hx^-)\\\\
+&=x-x^+\\
+&=x-x^- -K(y-Hx^-)\\
 &=(I-KH)e^- -Kv.
 \end{aligned}
 $$

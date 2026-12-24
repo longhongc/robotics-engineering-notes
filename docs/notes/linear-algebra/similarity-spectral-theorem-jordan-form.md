@@ -28,6 +28,7 @@ $$
 where $D$ is diagonal with eigenvalues on the diagonal.
 
 Interpretation:
+
 - Each eigenvector defines an invariant one-dimensional subspace.
 - The action of $A$ is completely decoupled along these directions.
 
@@ -44,10 +45,12 @@ A = Q \Lambda Q^*
 $$
 
 where:
+
 - $Q$ is orthogonal (or unitary),
 - $\Lambda$ is a real diagonal matrix.
 
 Key point:
+
 - This is still a **similarity transformation**, but with the added constraint that the change-of-basis matrix preserves inner products.
 
 Thus, the spectral theorem can be viewed as:
@@ -72,14 +75,15 @@ where $J$ is block diagonal, with each block of the form
 $$
 J_k(\lambda) =
 \begin{pmatrix}
-\lambda & 1 & & \\\\
-& \lambda & 1 & \\\\
-& & \ddots & 1 \\\\
+\lambda & 1 & & \\
+& \lambda & 1 & \\
+& & \ddots & 1 \\
 & & & \lambda
 \end{pmatrix}.
 $$
 
 Jordan form reveals:
+
 - Eigenvalues (via diagonal entries),
 - Lack of diagonalizability (via superdiagonal 1s),
 - The structure of generalized eigenvectors.
@@ -98,6 +102,7 @@ The spectral theorem and Jordan form are not competing results; they describe **
 | Jordan form | Most general canonical form under similarity |
 
 Key relationships:
+
 - Every diagonal matrix is a special case of a Jordan matrix.
 - A matrix satisfies the spectral theorem **if and only if** all Jordan blocks have size 1 and the eigenbasis can be chosen orthonormally.
 - Jordan form measures how far a matrix deviates from being diagonalizable.

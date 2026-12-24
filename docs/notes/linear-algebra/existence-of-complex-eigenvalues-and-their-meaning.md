@@ -5,16 +5,17 @@
 ### Square matrices
 Eigenvalues are defined only for **square matrices**.
 
-For any \( n \times n \) matrix \( A \) (real or complex), when we work over the **complex numbers**:
+For any $n \times n$ matrix $A$ (real or complex), when we work over the **complex numbers**:
 
 - **Eigenvalues always exist**
-- In fact, there are **exactly \( n \) complex eigenvalues**, counted with algebraic multiplicity
+- In fact, there are **exactly $n$ complex eigenvalues**, counted with algebraic multiplicity
 
 This is guaranteed by the **Fundamental Theorem of Algebra**.
 
 ### Real vs complex
-- Over \( \mathbb{R} \): eigenvalues may fail to exist
-- Over \( \mathbb{C} \): eigenvalues always exist
+
+- Over $\mathbb{R}$: eigenvalues may fail to exist
+- Over $\mathbb{C}$: eigenvalues always exist
 
 ---
 
@@ -28,12 +29,13 @@ p(\lambda) = \det(A - \lambda I)
 $$
 
 Facts:
-- \( p(\lambda) \) is a polynomial of degree \( n \)
+
+- $p(\lambda)$ is a polynomial of degree $n$
 - Its coefficients are real or complex
 - It is not the zero polynomial
 
 ### Fundamental Theorem of Algebra
-Every degree-\( n \) polynomial with complex coefficients has **exactly \( n \) complex roots**, counting multiplicity.
+Every degree-$n$ polynomial with complex coefficients has **exactly $n$ complex roots**, counting multiplicity.
 
 Therefore:
 
@@ -41,7 +43,7 @@ $$
 p(\lambda) = (\lambda - \lambda_1)(\lambda - \lambda_2)\cdots(\lambda - \lambda_n)
 $$
 
-and each \( \lambda_i \in \mathbb{C} \) is an eigenvalue of \( A \).
+and each $\lambda_i \in \mathbb{C}$ is an eigenvalue of $A$.
 
 ---
 
@@ -54,25 +56,26 @@ Example:
 $$
 A =
 \begin{pmatrix}
-1 & 1 \\\\
+1 & 1 \\
 0 & 1
 \end{pmatrix}
 $$
 
-- Characteristic polynomial: \( (\lambda - 1)^2 \)
+- Characteristic polynomial: $(\lambda - 1)^2$
 - One distinct eigenvalue, but **two eigenvalues counted with multiplicity**
 
 So:
-- Distinct eigenvalues \( \le n \)
-- Total eigenvalues (with multiplicity) \( = n \)
+
+- Distinct eigenvalues $\le n$
+- Total eigenvalues (with multiplicity) $= n$
 
 ---
 
 ## 4. Eigenvalues vs eigenvectors
 
-Having \( n \) eigenvalues does **not** mean having \( n \) independent eigenvectors.
+Having $n$ eigenvalues does **not** mean having $n$ independent eigenvectors.
 
-- Diagonalizable matrix: \( n \) independent eigenvectors
+- Diagonalizable matrix: $n$ independent eigenvectors
 - Defective matrix: fewer eigenvectors than eigenvalues
 
 This distinction is crucial in applications.
@@ -81,7 +84,7 @@ This distinction is crucial in applications.
 
 ## 5. Real matrices and complex conjugate pairs
 
-If \( A \in \mathbb{R}^{n \times n} \):
+If $A \in \mathbb{R}^{n \times n}$:
 
 - Complex eigenvalues occur in **conjugate pairs**
 
@@ -96,6 +99,7 @@ $$
 ## 6. Eigenvectors for complex eigenvalues
 
 For a **real matrix**:
+
 - Complex eigenvalues have **complex eigenvectors**
 - No real eigenvector corresponds to a complex eigenvalue
 
@@ -105,7 +109,7 @@ $$
 A v = \lambda v
 $$
 
-If \( A \) and \( v \) are real but \( \lambda \) is complex, the equation is impossible.
+If $A$ and $v$ are real but $\lambda$ is complex, the equation is impossible.
 
 ---
 
@@ -118,6 +122,7 @@ $$
 $$
 
 ### Always solvable
+
 - Solutions always exist and are unique
 - Even if no real eigenvalues exist
 
@@ -135,10 +140,11 @@ e^{\alpha t}(\cos \beta t, \sin \beta t)
 $$
 
 Interpretation:
-- \( \beta \neq 0 \): oscillation / rotation
-- \( \alpha < 0 \): decaying spiral (stable)
-- \( \alpha = 0 \): pure oscillation (center)
-- \( \alpha > 0 \): growing spiral (unstable)
+
+- $\beta \neq 0$: oscillation / rotation
+- $\alpha < 0$: decaying spiral (stable)
+- $\alpha = 0$: pure oscillation (center)
+- $\alpha > 0$: growing spiral (unstable)
 
 ---
 
@@ -152,7 +158,7 @@ Interpretation:
 
 ## Key takeaways
 
-- Every \( n \times n \) matrix has **exactly \( n \) complex eigenvalues**, counting multiplicity
+- Every $n \times n$ matrix has **exactly $n$ complex eigenvalues**, counting multiplicity
 - Real eigenvalues are not guaranteed, complex ones are
 - Complex eigenvalues correspond to oscillatory dynamics
 - Eigenvalues existing does not imply diagonalizability

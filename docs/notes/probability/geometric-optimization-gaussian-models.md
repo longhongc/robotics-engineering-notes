@@ -134,7 +134,14 @@ underlying Gaussian log-density is quadratic.
 ??? note "Derivation: why the quadratic terms cancel"
     Bayes' rule cancels the common marginal density in the odds:
 
-    $$\log\frac{p(1\mid x)}{p(0\mid x)}=\log\frac{\pi_1}{\pi_0}-\tfrac12[(x-\mu_1)^T\Sigma^{-1}(x-\mu_1)-(x-\mu_0)^T\Sigma^{-1}(x-\mu_0)].$$
+    $$
+    \begin{aligned}
+    \log\frac{p(1\mid x)}{p(0\mid x)}
+    = {}& \log\frac{\pi_1}{\pi_0}
+    -\tfrac12\big[(x-\mu_1)^T\Sigma^{-1}(x-\mu_1) \\
+    &-(x-\mu_0)^T\Sigma^{-1}(x-\mu_0)\big].
+    \end{aligned}
+    $$
 
     The log determinant cancels because the covariance is shared.
     Expanding each squared distance cancels the term

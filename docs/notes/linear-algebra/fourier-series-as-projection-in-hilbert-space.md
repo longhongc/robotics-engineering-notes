@@ -105,10 +105,12 @@ Important distinctions:
 ## 6. Relation to Fourier Transform
 
 Fourier series:
+
 - Domain: finite interval / periodic functions
 - Basis: countable set of orthogonal functions
 
 Fourier transform:
+
 - Domain: $\mathbb{R}$
 - Basis: uncountable family $e^{i\xi x}$
 - Still a unitary operator on $L^2(\mathbb{R})$

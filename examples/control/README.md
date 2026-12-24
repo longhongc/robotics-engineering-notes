@@ -20,5 +20,5 @@ MPLCONFIGDIR=/tmp/robotics-engineering-notes-mpl \
 \`\`\`
 
 The default output is
-\`raws/control/assets/resonance-frequency-response.svg\`. Pass \`--output\` to
+\`docs/notes/control/assets/resonance-frequency-response.svg\`. Pass \`--output\` to
 write an alternate SVG or PNG for local inspection.

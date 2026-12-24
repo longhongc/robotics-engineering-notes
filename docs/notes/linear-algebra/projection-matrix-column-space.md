@@ -2,7 +2,7 @@
 
 ## Definition
 
-Let \( A \in \mathbb{R}^{m \times n} \) with **linearly independent columns**, so that \( A^T A \) is invertible.
+Let $A \in \mathbb{R}^{m \times n}$ with **linearly independent columns**, so that $A^T A$ is invertible.
 
 The **projection matrix onto the column space of $A$** is
 
@@ -10,29 +10,29 @@ $$
 P = A (A^T A)^{-1} A^T
 $$
 
-This matrix projects vectors in \( \mathbb{R}^m \) onto the column space of $A$.
+This matrix projects vectors in $\mathbb{R}^m$ onto the column space of $A$.
 
 ---
 
 ## Action on a Vector
 
-For any vector \( b \in \mathbb{R}^m \):
+For any vector $b \in \mathbb{R}^m$:
 
 - The vector
 
-$$
-  p = Pb
-$$
+    $$
+    p = Pb
+    $$
 
-  is the **orthogonal projection of $b$** onto the column space \( C(A) \).
+    is the **orthogonal projection of $b$** onto the column space $C(A)$.
 
 - The vector
 
-$$
-  e = b - Pb
-$$
+    $$
+    e = b - Pb
+    $$
 
-  is the **error (residual)**.
+    is the **error (residual)**.
 
 Thus,
 
@@ -46,8 +46,8 @@ $$
 
 This decomposition is **orthogonal**:
 
-- \( Pb \in C(A) \)
-- \( (I - P)b \in N(A^T) \)
+- $Pb \in C(A)$
+- $(I - P)b \in N(A^T)$
 
 The column space and the left nullspace satisfy
 
@@ -55,7 +55,7 @@ $$
 C(A) \perp N(A^T)
 $$
 
-So every vector \( b \) splits uniquely into two perpendicular components:
+So every vector $b$ splits uniquely into two perpendicular components:
 
 $$
 \text{(column space component)} + \text{(orthogonal complement)}
@@ -63,7 +63,7 @@ $$
 
 ---
 
-## The Matrix \( I - P \)
+## The Matrix $I - P$
 
 The matrix
 
@@ -73,8 +73,8 @@ $$
 
 is also a projection matrix:
 
-- It projects onto \( N(A^T) \), the orthogonal complement of \( C(A) \)
-- Its output is exactly the residual \( b - Pb \)
+- It projects onto $N(A^T)$, the orthogonal complement of $C(A)$
+- Its output is exactly the residual $b - Pb$
 
 ---
 
@@ -84,15 +84,15 @@ The projection matrix $P$ satisfies:
 
 - **Idempotence**
 
-$$
-  P^2 = P
-$$
+    $$
+    P^2 = P
+    $$
 
 - **Symmetry**
 
-$$
-  P^T = P
-$$
+    $$
+    P^T = P
+    $$
 
 These properties characterize orthogonal projection matrices.
 
@@ -100,8 +100,8 @@ These properties characterize orthogonal projection matrices.
 
 ## Geometric Interpretation
 
-- \( Pb \) is the **closest vector in \( C(A) \)** to \( b \)
-- The residual \( b - Pb \) is perpendicular to every column of $A$
+- $Pb$ is the **closest vector in $C(A)$** to $b$
+- The residual $b - Pb$ is perpendicular to every column of $A$
 - This construction underlies the **least squares method**
 
 ---
@@ -114,7 +114,8 @@ $$
 P = A (A^T A)^{-1} A^T
 $$
 
-provides a matrix formula for decomposing any vector \( b \in \mathbb{R}^m \) into two perpendicular components:
-- one in the column space \( C(A) \),
-- one in the left nullspace \( N(A^T) \).
+provides a matrix formula for decomposing any vector $b \in \mathbb{R}^m$ into two perpendicular components:
+
+- one in the column space $C(A)$,
+- one in the left nullspace $N(A^T)$.
 

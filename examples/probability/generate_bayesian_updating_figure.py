@@ -10,7 +10,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 
-DEFAULT_OUTPUT_DIR = Path("raws/probability/assets")
+DEFAULT_OUTPUT_DIR = Path("docs/notes/probability/assets")
 PRIOR_MEAN = 0.0
 PRIOR_STD = 1.4
 THETA_SLICE = PRIOR_MEAN

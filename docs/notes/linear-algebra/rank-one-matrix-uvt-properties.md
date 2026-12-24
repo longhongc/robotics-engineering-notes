@@ -1,4 +1,4 @@
-# Rank-1 Matrices of the Form \( A = u v^T \)
+# Rank-1 Matrices of the Form $A = u v^T$
 
 This note summarizes the key algebraic and geometric properties of rank-1 matrices of the form
 
@@ -36,6 +36,7 @@ Ax = u(v^T x)
 $$
 
 Interpretation:
+
 - First take the inner product $v^T x$ (a scalar),
 - then scale the vector $u$ by this scalar.
 
@@ -54,6 +55,7 @@ Au = u(v^T u) = (v^T u)\,u
 $$
 
 So:
+
 - $u$ is an eigenvector
 - The corresponding eigenvalue is
 
@@ -68,6 +70,7 @@ If $v^T u \neq 0$, this is the **unique nonzero eigenvalue** of $A$.
 ### Zero Eigenvalue
 
 Since $A$ has rank 1 in an $n$-dimensional space:
+
 - The eigenvalue $0$ has multiplicity $n-1$.
 
 The eigenspace corresponding to eigenvalue $0$ is:
@@ -105,6 +108,7 @@ This is an $(n-1)$-dimensional subspace.
 ## 5. Special Case: Projection Matrix
 
 If:
+
 - $v = u$
 - $u$ is a **unit vector**
 
@@ -117,11 +121,12 @@ $$
 This matrix is the **orthogonal projection** onto the line spanned by $u$.
 
 ### Properties
+
 - Symmetric: $A^T = A$
 - Idempotent: $A^2 = A$
 - Eigenvalues:
-  - $1$ with eigenvector $u$
-  - $0$ with eigenspace $u^\perp$
+    - $1$ with eigenvector $u$
+    - $0$ with eigenspace $u^\perp$
 
 In this case:
 

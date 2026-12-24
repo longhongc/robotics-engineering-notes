@@ -20,13 +20,14 @@ A triangular matrix is invertible **if and only if all diagonal entries are nonz
 ---
 
 ## Determinant
-For a triangular matrix \( A \in \mathbb{R}^{n \times n} \),
+For a triangular matrix $A \in \mathbb{R}^{n \times n}$,
 
 $$
 \det(A) = a_{11} a_{22} \cdots a_{nn}
 $$
 
 Consequences:
+
 - The determinant is zero if and only if at least one diagonal entry is zero.
 - Invertibility can be checked directly from the diagonal.
 
@@ -55,6 +56,7 @@ The rank of a triangular matrix equals the **number of nonzero diagonal entries*
 ---
 
 ## Product of Triangular Matrices
+
 - The product of two upper triangular matrices is upper triangular.
 - The product of two lower triangular matrices is lower triangular.
 - The diagonal entries of the product are the products of the diagonal entries.
@@ -62,7 +64,7 @@ The rank of a triangular matrix equals the **number of nonzero diagonal entries*
 ---
 
 ## Powers of Triangular Matrices
-If \( A \) is triangular, then \( A^k \) is also triangular for any positive integer \( k \).
+If $A$ is triangular, then $A^k$ is also triangular for any positive integer $k$.
 
 The diagonal entries satisfy
 
@@ -81,6 +83,7 @@ Diagonal matrices are a special case of triangular matrices.
 ---
 
 ## Summary
+
 - Triangular matrices are easy to analyze because key properties depend only on the diagonal.
 - A triangular matrix is invertible **if and only if** all diagonal entries are nonzero.
 - Determinant, eigenvalues, rank, and powers can be read directly from the diagonal.

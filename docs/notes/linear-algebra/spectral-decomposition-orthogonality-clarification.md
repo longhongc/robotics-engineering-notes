@@ -12,11 +12,12 @@ A = Q \Lambda Q^\top
 $$
 
 where:
+
 - $Q$ is **orthonormal**, meaning
 
-$$
-  Q^\top Q = QQ^\top = I
-$$
+    $$
+    Q^\top Q = QQ^\top = I
+    $$
 
 - The columns of $Q$ are **orthonormal eigenvectors** of $A$
 - $\Lambda$ is a **diagonal matrix** containing the real eigenvalues of $A$
@@ -27,15 +28,15 @@ $$
 
 - **Orthogonal vectors** satisfy
 
-$$
-  v_i^\top v_j = 0 \quad \text{for } i \neq j
-$$
+    $$
+    v_i^\top v_j = 0 \quad \text{for } i \neq j
+    $$
 
 - **Orthonormal vectors** satisfy
 
-$$
-  v_i^\top v_j = \delta_{ij}
-$$
+    $$
+    v_i^\top v_j = \delta_{ij}
+    $$
 
 Orthonormality is strictly stronger than orthogonality.
 
@@ -64,6 +65,7 @@ $$
 where $D$ is diagonal (e.g. an eigenvalue matrix).
 
 ### Effect on rows
+
 - Left-multiplication by $D$ scales rows
 - Row orthogonality is preserved
 
@@ -91,6 +93,7 @@ This implication holds **only** for orthonormal matrices such as $Q$.
 ## 6. Geometric intuition: diagonal scaling
 
 A diagonal matrix performs **anisotropic scaling**:
+
 - Different coordinate directions are scaled by different amounts
 - Vector lengths change non-uniformly
 - Angles are generally not preserved
@@ -108,6 +111,7 @@ $$
 ## 7. Why $Q \Lambda Q^\top$ is not diagonal
 
 Interpret the decomposition as:
+
 1. $Q^\top$: rotate into the eigenbasis
 2. $\Lambda$: scale along eigen-directions
 3. $Q$: rotate back to the original coordinates

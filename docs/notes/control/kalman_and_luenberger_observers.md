@@ -5,9 +5,9 @@ correct a model-based state estimate using an output error. They differ in
 what determines the correction gain.
 
 - A Luenberger observer chooses its gain to shape estimation-error dynamics,
-  often through pole placement.
+    often through pole placement.
 - A Kalman filter chooses its gain to minimize estimation-error covariance
-  under a model of process and measurement uncertainty.
+    under a model of process and measurement uncertainty.
 
 The Kalman filter is therefore observer-like, but its transient behavior is an
 outcome of an uncertainty optimization rather than a set of poles specified
@@ -134,9 +134,9 @@ the filter rely more strongly on the new measurement.
 For a dynamic system, the same intuition is mediated by the full matrices:
 
 - (Q) describes uncertainty injected by the process model and affects the
-  next predicted covariance;
+    next predicted covariance;
 - (R) describes measurement uncertainty and affects the innovation
-  covariance;
+    covariance;
 - (A) and (C) determine how uncertainty is propagated and observed.
 
 It is unsafe to interpret a (Q/R) ratio as a universal direct mapping to a
@@ -170,9 +170,9 @@ minimum-mean-square-error update without requiring Gaussian distributions.
 This separates two ideas that are often conflated:
 
 1. innovation feedback is the observer structure shared by Kalman and
-   Luenberger designs;
+    Luenberger designs;
 2. covariance minimization is the statistical criterion that selects the
-   Kalman gain.
+    Kalman gain.
 
 The detailed matrix derivation is in [Kalman measurement update from MAP:
 Woodbury and Joseph forms](../probability/kalman_measurement_update_map_woodbury_joseph_forms.md).

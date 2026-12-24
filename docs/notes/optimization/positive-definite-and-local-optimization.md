@@ -4,21 +4,21 @@
 
 To determine the nature of a point in multivariable functions:
 
-- **First-order condition**: A point \( \mathbf{x}_0 \) is a stationary point if
+- **First-order condition**: A point $\mathbf{x}_0$ is a stationary point if
 
-$$
-  \nabla f(\mathbf{x}_0) = 0
-$$
+    $$
+    \nabla f(\mathbf{x}_0) = 0
+    $$
 
 - **Second-order condition**: The behavior near a stationary point is determined by the second derivative (the Hessian matrix).
 
 ## Justifying the Use of Quadratic Approximation
 
-- The function \( F \) may have higher-order or nonlinear terms (e.g. trigonometric terms).
-- A simpler quadratic function \( f \) can be used to analyze local behavior because:
-  - **Lower-order terms vanish** at the stationary point.
-  - **Higher-order terms** do not affect the local behavior significantly.
-- Thus, the **quadratic part of the Taylor expansion** governs the local nature of \( F \) near the stationary point.
+- The function $F$ may have higher-order or nonlinear terms (e.g. trigonometric terms).
+- A simpler quadratic function $f$ can be used to analyze local behavior because:
+    - **Lower-order terms vanish** at the stationary point.
+    - **Higher-order terms** do not affect the local behavior significantly.
+- Thus, the **quadratic part of the Taylor expansion** governs the local nature of $F$ near the stationary point.
 
 ## General Quadratic Form in Two Variables
 
@@ -30,40 +30,40 @@ $$
 
 The conditions for local behavior are:
 
-- If \( a > 0 \) and \( ac - b^2 > 0 \): local **minimum**
-- If \( ac - b^2 = 0 \): **valley** (flat direction)
-- If \( ac - b^2 < 0 \): **saddle point**
+- If $a > 0$ and $ac - b^2 > 0$: local **minimum**
+- If $ac - b^2 = 0$: **valley** (flat direction)
+- If $ac - b^2 < 0$: **saddle point**
 
 ## Matrix Representation and Generalization
 
 The quadratic form can be written as:
 
 $$
-f(\mathbf{x}) = \mathbf{x}^T A \mathbf{x}, \quad A = \begin{bmatrix} a & b \\\\ b & c \end{bmatrix}
+f(\mathbf{x}) = \mathbf{x}^T A \mathbf{x}, \quad A = \begin{bmatrix} a & b \\ b & c \end{bmatrix}
 $$
 
 This approach generalizes to higher dimensions.
 
-- The matrix \( A \) is symmetric.
-- The definiteness of \( A \) determines the nature of the stationary point.
+- The matrix $A$ is symmetric.
+- The definiteness of $A$ determines the nature of the stationary point.
 
 ## Definiteness and Optimization
 
-- **Positive definite** \( \Rightarrow \) strict local **minimum**
-- **Negative definite** \( \Rightarrow \) strict local **maximum**
-- **Indefinite** \( \Rightarrow \) **saddle point**
-- **Semidefinite** \( \Rightarrow \) possibly a **valley**; further analysis needed
+- **Positive definite** $\Rightarrow$ strict local **minimum**
+- **Negative definite** $\Rightarrow$ strict local **maximum**
+- **Indefinite** $\Rightarrow$ **saddle point**
+- **Semidefinite** $\Rightarrow$ possibly a **valley**; further analysis needed
 
 ## Taylor Expansion in Matrix Form
 
-Second-order Taylor expansion at \( \mathbf{x}_0 \):
+Second-order Taylor expansion at $\mathbf{x}_0$:
 
 $$
 f(\mathbf{x}) \approx f(\mathbf{x}_0) + \nabla f(\mathbf{x}_0)^T (\mathbf{x} - \mathbf{x}_0) + \frac{1}{2} (\mathbf{x} - \mathbf{x}_0)^T H (\mathbf{x} - \mathbf{x}_0)
 $$
 
 - At stationary points, the gradient term vanishes.
-- The behavior is governed by the Hessian matrix \( H \).
+- The behavior is governed by the Hessian matrix $H$.
 
 ## Local Analysis at Arbitrary Points
 

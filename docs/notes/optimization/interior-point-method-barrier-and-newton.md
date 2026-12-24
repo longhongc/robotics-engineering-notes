@@ -32,9 +32,9 @@ The classical Karush–Kuhn–Tucker (KKT) conditions are:
 
 $$
 \begin{aligned}
-Ax &= b && \text{(primal feasibility)} \\\\
-A^T y + s &= c && \text{(dual feasibility)} \\\\
-x &\ge 0,\; s \ge 0 && \text{(nonnegativity)} \\\\
+Ax &= b && \text{(primal feasibility)} \\
+A^T y + s &= c && \text{(dual feasibility)} \\
+x &\ge 0,\; s \ge 0 && \text{(nonnegativity)} \\
 x_i s_i &= 0 && \text{(complementary slackness)}.
 \end{aligned}
 $$
@@ -56,6 +56,7 @@ Ax = b.
 $$
 
 Key properties of the log barrier:
+
 - As $x_i \to 0^+$, $-\ln(x_i) \to +\infty$.
 - Iterates remain strictly inside the feasible region.
 - The problem remains smooth for all $x > 0$.
@@ -75,6 +76,7 @@ $$
 $$
 
 Let:
+
 - $X = \operatorname{diag}(x_1,\dots,x_n)$,
 - $e = (1,\dots,1)^T$.
 
@@ -126,9 +128,9 @@ The optimality conditions of the barrier problem can be written as:
 
 $$
 \begin{cases}
-Ax = b, \\\\
-A^T y + s = c, \\\\
-X s = \mu e, \\\\
+Ax = b, \\
+A^T y + s = c, \\
+X s = \mu e, \\
 x > 0,\; s > 0.
 \end{cases}
 $$
@@ -149,16 +151,17 @@ Define a nonlinear function $F(x,y,s)$ collecting the residuals:
 $$
 F(x,y,s) =
 \begin{bmatrix}
-Ax - b \\\\
-A^T y + s - c \\\\
+Ax - b \\
+A^T y + s - c \\
 X s - \mu e
 \end{bmatrix}.
 $$
 
 At a current iterate $(x^k,y^k,s^k)$, Newton’s method:
+
 1. Linearizes $F$ around the current point.
 2. Solves the resulting linear system for a search direction
-   $(\Delta x, \Delta y, \Delta s)$.
+    $(\Delta x, \Delta y, \Delta s)$.
 3. Updates:
 
 $$
@@ -174,11 +177,13 @@ with step size $\alpha$ chosen to keep $x^{k+1} > 0$, $s^{k+1} > 0$.
 ## 7. Role of Second Derivatives
 
 For linear programs:
+
 - The objective and constraints are linear.
 - Curvature arises entirely from the barrier term.
 - This curvature appears in the Newton system through terms involving $X^{-1}$ and $X^{-2}$.
 
 For nonlinear programs (as in general interior-point solvers):
+
 - Newton’s method uses the **Hessian of the Lagrangian**.
 - This yields fast (often quadratic) local convergence when second derivatives are accurate.
 

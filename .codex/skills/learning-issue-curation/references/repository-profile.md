@@ -4,17 +4,16 @@ Reinspect this repository on every curation run. This is the setup-time baseline
 
 ## Authoring and rendering
 
-- Canonical source notes are Markdown under `raws/<subject>/`.
-- Generated MkDocs-compatible notes are under `docs/notes/`.
-- Run `python format_raw_to_docs.py --clean` after source changes; do not edit generated note files manually.
+- Notes are Markdown under `docs/notes/<subject>/`. There is one copy and no generated notes.
+- Follow the formatting rules in `README.md`: `$...$` and `$$` formulas, 4-space list content, a blank line before lists.
 - Notes use descriptive stable filenames, heading-first Markdown, lists, fenced code, and LaTeX. No front matter convention was found.
-- Subject indexes such as `raws/<subject>/index.md` are hand-maintained and copied into generated docs.
+- Subject indexes such as `docs/notes/<subject>/index.md` are hand-maintained.
 
 ## Site and CI
 
-- `mkdocs.yml` uses the ReadTheDocs theme, MathJax-compatible arithmatex, superfences, details, and a permalinked TOC. It has no explicit `nav` or `site_url`.
-- `.github/workflows/docs.yml` installs `requirements.txt`, regenerates docs, and runs `mkdocs build --strict --site-dir site` before GitHub Pages deployment on `main`.
-- Non-Markdown assets such as images are canonical under `raws/` beside the source note, commonly `raws/<subject>/assets/`. The formatter copies them to the identical relative path under `docs/notes/`; CI uses `--clean` and runs `verify_generated_assets.py` to prevent stale or missing generated assets.
+- `mkdocs.yml` uses the ReadTheDocs theme customized in `theme/`, arithmatex with KaTeX, superfences, details, and a permalinked TOC. It has no explicit `nav`.
+- `.github/workflows/docs.yml` runs the strict build and `check_formulas.mjs` on pull requests and on `main`, and deploys GitHub Pages from `main`.
+- Images live beside their note, commonly in `docs/notes/<subject>/assets/`.
 - No repository test directory, `AGENTS.md`, contributor guide, or existing Codex skill was present during setup.
 
 ## Validation
@@ -22,9 +21,9 @@ Reinspect this repository on every curation run. This is the setup-time baseline
 Run:
 
 ```bash
-python format_raw_to_docs.py --clean
-python verify_generated_assets.py
 mkdocs build --strict --site-dir site
+npm install --no-save katex@0.16.22
+node check_formulas.mjs site
 git diff --check
 ```
 

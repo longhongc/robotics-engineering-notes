@@ -19,6 +19,7 @@ Ax = b, \quad x \ge 0.
 $$
 
 Partition the variables into:
+
 - **Basic variables** $x_B$,
 - **Nonbasic variables** $x_N$.
 
@@ -55,8 +56,8 @@ Substitute the expression for $x_B$ into the objective:
 $$
 \begin{aligned}
 z
-&= c_B^T x_B + c_N^T x_N \\\\
-&= c_B^T(B^{-1}b - B^{-1}N x_N) + c_N^T x_N \\\\
+&= c_B^T x_B + c_N^T x_N \\
+&= c_B^T(B^{-1}b - B^{-1}N x_N) + c_N^T x_N \\
 &= c_B^T B^{-1}b + (c_N^T - c_B^T B^{-1}N)x_N.
 \end{aligned}
 $$
@@ -80,6 +81,7 @@ $$
 Each reduced cost $r_j$ represents the **net change in the objective value per unit increase of nonbasic variable $x_j$**, after accounting for all induced changes in the basic variables.
 
 Key point:
+
 - The effect of adjusting $x_B$ is already fully incorporated into $r_j$.
 
 ---
@@ -129,11 +131,13 @@ $$
 $$
 
 Consequences:
+
 - A reduced cost $r_j$ may be negative,
 - But feasibility forces $t_{\max} = 0$,
 - The entering variable cannot increase.
 
 A pivot may still occur, but:
+
 - The corner point does not change,
 - The objective value remains the same.
 
@@ -148,6 +152,7 @@ Because multiple bases can represent the same corner point, repeated degenerate 
 This phenomenon is called **cycling**.
 
 Important facts:
+
 - Cycling is possible in theory.
 - Explicit cycling examples exist.
 - Cycling is rare in practical computations.
@@ -157,13 +162,14 @@ Important facts:
 ## 9. Convergence Guarantees
 
 - **Simplex without safeguards**:
-  - No theoretical guarantee of termination.
-  - Cycling may occur.
+    - No theoretical guarantee of termination.
+    - Cycling may occur.
 
 - **Simplex with anti-cycling rules**:
-  - Guaranteed to terminate in finitely many steps.
+    - Guaranteed to terminate in finitely many steps.
 
 Examples of anti-cycling rules:
+
 - Bland’s rule (smallest-index entering and leaving variables),
 - Lexicographic (symbolic perturbation) rules.
 

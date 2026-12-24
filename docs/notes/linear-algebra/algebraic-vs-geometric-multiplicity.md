@@ -2,19 +2,19 @@
 
 ## 1. Eigenvalues and Eigenspaces
 
-For a square matrix \( A \in \mathbb{R}^{n \times n} \):
+For a square matrix $A \in \mathbb{R}^{n \times n}$:
 
-- An **eigenvalue** \( \lambda \) satisfies
+- An **eigenvalue** $\lambda$ satisfies
 
-$$
-  \det(A - \lambda I) = 0
-$$
+    $$
+    \det(A - \lambda I) = 0
+    $$
 
 - The corresponding **eigenspace** is
 
-$$
-  E_\lambda = \ker(A - \lambda I)
-$$
+    $$
+    E_\lambda = \ker(A - \lambda I)
+    $$
 
 ---
 
@@ -22,13 +22,14 @@ $$
 
 **Definition**
 
-The **algebraic multiplicity** of an eigenvalue \( \lambda \) is the number of times \( \lambda \) appears as a root of the characteristic polynomial:
+The **algebraic multiplicity** of an eigenvalue $\lambda$ is the number of times $\lambda$ appears as a root of the characteristic polynomial:
 
 $$
 \det(\lambda I - A)
 $$
 
 **Why “algebraic”?**
+
 - Defined purely by algebraic objects: determinants and polynomials
 - Ignores vector spaces and geometry
 
@@ -40,7 +41,7 @@ $$
 \det(\lambda I - A) = (\lambda - 2)^3(\lambda + 1),
 $$
 
-then the algebraic multiplicity of \( \lambda = 2 \) is **3**.
+then the algebraic multiplicity of $\lambda = 2$ is **3**.
 
 ---
 
@@ -48,15 +49,16 @@ then the algebraic multiplicity of \( \lambda = 2 \) is **3**.
 
 **Definition**
 
-The **geometric multiplicity** of an eigenvalue \( \lambda \) is:
+The **geometric multiplicity** of an eigenvalue $\lambda$ is:
 
 $$
 \dim \ker(A - \lambda I)
 $$
 
-i.e. the number of **linearly independent eigenvectors** associated with \( \lambda \).
+i.e. the number of **linearly independent eigenvectors** associated with $\lambda$.
 
 **Why “geometric”?**
+
 - Dimension measures the size of a vector space
 - Counts independent directions, not individual vectors
 
@@ -64,18 +66,19 @@ i.e. the number of **linearly independent eigenvectors** associated with \( \lam
 
 ## 4. Key Relationship
 
-For any eigenvalue \( \lambda \):
+For any eigenvalue $\lambda$:
 
 $$
 1 \le \text{geometric multiplicity} \le \text{algebraic multiplicity}
 $$
 
 ### Explanation
+
 - The lower bound comes from the definition of eigenvalue (at least one nonzero eigenvector exists).
 - The upper bound comes from the structure of linear operators:
-  - Algebraic multiplicity counts how many times \( \lambda \) appears in the characteristic polynomial.
-  - Geometric multiplicity counts how many independent directions are fixed by \( A \).
-  - A single direction cannot account for more geometric dimensions than allowed by the polynomial structure.
+    - Algebraic multiplicity counts how many times $\lambda$ appears in the characteristic polynomial.
+    - Geometric multiplicity counts how many independent directions are fixed by $A$.
+    - A single direction cannot account for more geometric dimensions than allowed by the polynomial structure.
 
 ---
 
@@ -86,26 +89,26 @@ A crucial distinction:
 - A vector space can contain **infinitely many vectors**
 - But still have **finite dimension**
 
-### Example: Identity Matrix \( I_3 \)
+### Example: Identity Matrix $I_3$
 
-- Eigenvalue: \( \lambda = 1 \)
+- Eigenvalue: $\lambda = 1$
 - Characteristic polynomial:
 
-$$
-  \det(\lambda I - I_3) = (\lambda - 1)^3
-$$
+    $$
+    \det(\lambda I - I_3) = (\lambda - 1)^3
+    $$
 
-  - Algebraic multiplicity = 3
+    - Algebraic multiplicity = 3
 
 - Eigenspace:
 
-$$
-  \ker(I_3 - I_3) = \mathbb{R}^3
-$$
+    $$
+    \ker(I_3 - I_3) = \mathbb{R}^3
+    $$
 
-  - Infinitely many eigenvectors
-  - Dimension = 3
-  - Geometric multiplicity = 3
+    - Infinitely many eigenvectors
+    - Dimension = 3
+    - Geometric multiplicity = 3
 
 **Key Insight**
 
@@ -116,7 +119,7 @@ It counts **independent directions**.
 
 ## 6. Diagonalizability Connection
 
-A matrix \( A \) is **diagonalizable** if and only if:
+A matrix $A$ is **diagonalizable** if and only if:
 
 $$
 \text{geometric multiplicity} = \text{algebraic multiplicity}
@@ -131,14 +134,14 @@ If geometric multiplicity is smaller for some eigenvalue, the matrix is **defect
 ## 7. Common Pitfalls
 
 - ❌ “Infinite eigenvectors implies infinite multiplicity”  
-  → False: multiplicity depends on **dimension**, not cardinality.
+    → False: multiplicity depends on **dimension**, not cardinality.
 
 - ❌ “Algebraic multiplicity means the maximum number of duplicates”  
-  → False: it is the **actual root multiplicity**.
+    → False: it is the **actual root multiplicity**.
 
 - ✔️ Always distinguish:
-  - **how many times a root appears**
-  - **how many independent eigen-directions exist**
+    - **how many times a root appears**
+    - **how many independent eigen-directions exist**
 
 ---
 

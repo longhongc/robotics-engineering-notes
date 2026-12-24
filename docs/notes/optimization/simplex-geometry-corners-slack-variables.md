@@ -17,9 +17,9 @@ For the geometric discussion, use the common inequality convention:
 - $n$ original variables: $x \in \mathbb{R}^n$
 - $m$ inequality constraints:
 
-$$
-  Ax \le b
-$$
+    $$
+    Ax \le b
+    $$
 
 Introduce **slack variables** $w \in \mathbb{R}^m$ to convert inequalities to equalities:
 
@@ -57,10 +57,11 @@ After adding slack variables:
 > directions.
 
 Examples:
+
 - 2D: 2 lines intersect at a point
 - 3D: 3 planes intersect at a point
 - $(n+m)$D: $n+m$ independent active constraints are needed in the lifted
-  ambient-space count
+    ambient-space count
 
 ---
 
@@ -70,11 +71,11 @@ In the simplex formulation:
 
 1. The $m$ **equality constraints**
 
-$$
-   Ax + w = b
-$$
+    $$
+    Ax + w = b
+    $$
 
-   are always active.
+    are always active.
 
 2. Assuming the $m$ equalities are independent, they reduce the lifted $n+m$-dimensional space to an $n$-dimensional affine space.
 

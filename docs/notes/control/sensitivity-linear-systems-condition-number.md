@@ -1,12 +1,12 @@
-# Sensitivity in Solving Linear Systems \( Ax = b \)
+# Sensitivity in Solving Linear Systems $Ax = b$
 
-This note covers how small changes in the right-hand side vector \( b \) affect the solution \( x \) in a linear system \( Ax = b \), and how this sensitivity is quantified using condition numbers and matrix norms.
+This note covers how small changes in the right-hand side vector $b$ affect the solution $x$ in a linear system $Ax = b$, and how this sensitivity is quantified using condition numbers and matrix norms.
 
 ---
 
 ## Absolute vs. Relative Perturbations
 
-To understand sensitivity, we compare the perturbation in the solution \( \delta x \) with that in the input \( \delta b \). A meaningful measure is the **relative change**:
+To understand sensitivity, we compare the perturbation in the solution $\delta x$ with that in the input $\delta b$. A meaningful measure is the **relative change**:
 
 $$
 \frac{\|\delta x\|}{\|x\|} \quad \text{vs.} \quad \frac{\|\delta b\|}{\|b\|}
@@ -18,10 +18,10 @@ The ratio of these two quantities describes how much the solution can change in 
 
 ## Symmetric Positive Definite Case
 
-For symmetric positive definite (SPD) matrices \( A \), the sensitivity is governed by the eigenvalues of \( A \).
+For symmetric positive definite (SPD) matrices $A$, the sensitivity is governed by the eigenvalues of $A$.
 
-- Best-case amplification: governed by the largest eigenvalue \( \lambda_{\max} \)
-- Worst-case amplification: governed by the smallest eigenvalue \( \lambda_{\min} \)
+- Best-case amplification: governed by the largest eigenvalue $\lambda_{\max}$
+- Worst-case amplification: governed by the smallest eigenvalue $\lambda_{\min}$
 
 The **condition number** is defined as:
 
@@ -29,7 +29,7 @@ $$
 \kappa(A) = \frac{\lambda_{\max}}{\lambda_{\min}}
 $$
 
-A large condition number indicates high sensitivity (ill-conditioning), meaning small changes in \( b \) can result in large changes in \( x \).
+A large condition number indicates high sensitivity (ill-conditioning), meaning small changes in $b$ can result in large changes in $x$.
 
 ---
 
@@ -39,7 +39,7 @@ Consider:
 
 $$
 A = \begin{bmatrix}
-1 & 1 \\\\
+1 & 1 \\
 1 & 1.0001
 \end{bmatrix}
 $$
@@ -54,25 +54,25 @@ Two right-hand sides:
 
 - Unperturbed:  
 
-$$
-  \begin{cases}
-  u + v = 2 \\\\
-  u + 1.0001v = 2
-  \end{cases}
-  \quad \Rightarrow \quad u = 2, \ v = 0
-$$
+    $$
+    \begin{cases}
+    u + v = 2 \\
+    u + 1.0001v = 2
+    \end{cases}
+    \quad \Rightarrow \quad u = 2, \ v = 0
+    $$
 
 - Perturbed:  
 
-$$
-  \begin{cases}
-  u + v = 2 \\\\
-  u + 1.0001v = 2.0001
-  \end{cases}
-  \quad \Rightarrow \quad u = 1, \ v = 1
-$$
+    $$
+    \begin{cases}
+    u + v = 2 \\
+    u + 1.0001v = 2.0001
+    \end{cases}
+    \quad \Rightarrow \quad u = 1, \ v = 1
+    $$
 
-Using the Euclidean norm, the relative change in \( b \) is:
+Using the Euclidean norm, the relative change in $b$ is:
 
 $$
 \frac{\|\delta b\|_2}{\|b\|_2}
@@ -83,7 +83,7 @@ $$
 \approx 3.54 \times 10^{-5}
 $$
 
-Relative change in \( x \):
+Relative change in $x$:
 
 $$
 \frac{\|\delta x\|_2}{\|x\|_2}
@@ -124,13 +124,13 @@ $$
 \|A\|^2 = \max_{x \ne 0} \frac{x^T A^T A x}{x^T x}
 $$
 
-This is a Rayleigh quotient, maximized by the eigenvector corresponding to the largest eigenvalue of \( A^T A \).
+This is a Rayleigh quotient, maximized by the eigenvector corresponding to the largest eigenvalue of $A^T A$.
 
 ---
 
 ## Singular Values and General Condition Number
 
-Let \( \sigma_{\max} \) and \( \sigma_{\min} \) denote the largest and smallest **singular values** of \( A \), respectively, defined as:
+Let $\sigma_{\max}$ and $\sigma_{\min}$ denote the largest and smallest **singular values** of $A$, respectively, defined as:
 
 $$
 \sigma_{\max} = \sqrt{\lambda_{\max}(A^T A)}, \quad
@@ -143,7 +143,7 @@ $$
 \kappa(A) = \|A\| \cdot \|A^{-1}\| = \frac{\sigma_{\max}}{\sigma_{\min}}
 $$
 
-This condition number governs the worst-case relative sensitivity of the system \( Ax = b \), valid for any invertible matrix \( A \).
+This condition number governs the worst-case relative sensitivity of the system $Ax = b$, valid for any invertible matrix $A$.
 
 ---
 

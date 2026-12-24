@@ -124,9 +124,9 @@ $$
 The two terms have different meanings:
 
 - $q''(s)\dot{s}^{2}$ is the path-coordinate second-derivative contribution
-  while moving along the path;
+    while moving along the path;
 - $q'(s)\ddot{s}$ is acceleration caused by changing the timing or playback
-  speed.
+    speed.
 
 If $v_0$ is constant, then
 
@@ -244,7 +244,7 @@ The important observations are:
 - the control period remains fixed;
 - the multiplier changes over several cycles instead of jumping to zero;
 - path progress continues during the ramp and stops only when the multiplier
-  reaches zero; and
+    reaches zero; and
 - the output acceleration stays within the displayed limit.
 
 ## 6. Curved paths and the path-coordinate second-derivative term
@@ -259,7 +259,7 @@ the acceleration is
 
 $$
 \ddot{q} = -Ak^2\sin(ks)\dot{s}^{2}
-           + Ak\cos(ks)\ddot{s}.
++ Ak\cos(ks)\ddot{s}.
 $$
 
 In this uniformly parameterized example, the first term represents the
@@ -469,7 +469,7 @@ For a streaming implementation, verify that it:
 - checks stopping distance and path endpoints;
 - handles pause, resume, and repeated stop requests consistently; and
 - tests position continuity, velocity behavior, acceleration limits, and
-  interpolation near waypoint boundaries.
+    interpolation near waypoint boundaries.
 
 The example script checks the scalar acceleration bound for its configured
 straight and sine paths. It does not replace multi-joint simulation or
@@ -484,10 +484,10 @@ $$
 $$
 
 - $q(s)$ is the path expressed in a chosen progress coordinate, which is not
-  necessarily arc length;
+    necessarily arc length;
 - $s(t)$ is the timing law;
 - the fixed-rate executor advances $s$ by a multiplier-scaled amount each
-  cycle;
+    cycle;
 - interpolation converts fractional progress into commands; and
 - the multiplier ramp must satisfy the path-dependent motion constraints.
 

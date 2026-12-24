@@ -2,16 +2,17 @@
 
 ## Core Statement
 
-For any square matrix \( A \in \mathbb{R}^{n \times n} \) or \( \mathbb{C}^{n \times n} \),
+For any square matrix $A \in \mathbb{R}^{n \times n}$ or $\mathbb{C}^{n \times n}$,
 
 $$
 \operatorname{tr}(A) = \lambda_1 + \lambda_2 + \cdots + \lambda_n,
 $$
 
-where \( \lambda_1, \ldots, \lambda_n \) are the eigenvalues of \( A \), counted with **algebraic multiplicity**.
+where $\lambda_1, \ldots, \lambda_n$ are the eigenvalues of $A$, counted with **algebraic multiplicity**.
 
 This result holds:
-- for all dimensions \( n \),
+
+- for all dimensions $n$,
 - even if eigenvalues are complex,
 - even if the matrix is **not diagonalizable**.
 
@@ -21,7 +22,7 @@ This result holds:
 
 ### Definition
 
-The characteristic polynomial of \( A \) is
+The characteristic polynomial of $A$ is
 
 $$
 p_A(\lambda) = \det(\lambda I - A).
@@ -33,7 +34,7 @@ It is a degree-$n$ polynomial.
 
 ### Expression via Eigenvalues
 
-Over \( \mathbb{C} \), the polynomial factors as
+Over $\mathbb{C}$, the polynomial factors as
 
 $$
 p_A(\lambda)
@@ -82,7 +83,7 @@ $$
 
 ## Diagonalizable Case (Intuition)
 
-If \( A \) is diagonalizable,
+If $A$ is diagonalizable,
 
 $$
 A = SDS^{-1}, \quad
@@ -106,9 +107,9 @@ The characteristic-polynomial proof shows this result remains true even when dia
 - Determinant is the **last symmetric polynomial** of the eigenvalues.
 - The trace–eigenvalue relationship is purely algebraic and does not rely on eigenvectors.
 - This fact underlies many results in:
-  - stability of differential equations,
-  - matrix exponentials,
-  - spectral analysis.
+    - stability of differential equations,
+    - matrix exponentials,
+    - spectral analysis.
 
 ---
 

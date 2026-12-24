@@ -33,9 +33,9 @@ Define the vector:
 $$
 X =
 \begin{bmatrix}
-X_1 \\\\
-X_2 \\\\
-\vdots \\\\
+X_1 \\
+X_2 \\
+\vdots \\
 X_n
 \end{bmatrix}
 \in \mathbb{R}^n
@@ -93,8 +93,8 @@ Define centered vector:
 $$
 U =
 \begin{bmatrix}
-X_1 - \bar X \\\\
-\vdots \\\\
+X_1 - \bar X \\
+\vdots \\
 X_n - \bar X
 \end{bmatrix}
 $$

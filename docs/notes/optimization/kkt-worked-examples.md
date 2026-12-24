@@ -237,7 +237,7 @@ $$
 \begin{aligned}
 \mathcal L(x,y,\tfrac12,7)
 &=(x-8)^2+(y-6)^2
-+\tfrac12(x^2+y^2-25)+7(x-3)\\\\
++\tfrac12(x^2+y^2-25)+7(x-3)\\
 &=29+\tfrac32\left[(x-3)^2+(y-4)^2\right].
 \end{aligned}
 $$

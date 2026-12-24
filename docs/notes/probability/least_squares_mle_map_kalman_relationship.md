@@ -272,12 +272,12 @@ is in [Kalman measurement update from MAP: Woodbury and Joseph forms](kalman_mea
 General estimation problem:
 
 $$
-\hat{x}
-=
-\arg\min
-\underbrace{(y-Hx)^T R^{-1} (y-Hx)}*{\text{measurement term}}
-+
-\underbrace{(x-x_0)^T P_0^{-1} (x-x_0)}*{\text{prior term}}
+\begin{aligned}
+\hat{x} = \arg\min \Big[
+&\underbrace{(y-Hx)^T R^{-1} (y-Hx)}_{\text{measurement term}} \\
+&+ \underbrace{(x-x_0)^T P_0^{-1} (x-x_0)}_{\text{prior term}}
+\Big]
+\end{aligned}
 $$
 
 Cases:
