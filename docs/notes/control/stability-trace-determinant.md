@@ -1,3 +1,7 @@
+---
+tags: [stability, determinant, trace, linear-dynamics]
+---
+
 # Stability via Trace and Determinant
 
 This note explains how the **trace** and **determinant** of a matrix can be used to determine the stability of a linear dynamical system, with a focus on **2 × 2 systems**, where these quantities give complete qualitative information.
@@ -128,3 +132,4 @@ $$
 Trace measures **overall growth vs decay**,  
 Determinant detects **directional instability**.
 
+## Related material

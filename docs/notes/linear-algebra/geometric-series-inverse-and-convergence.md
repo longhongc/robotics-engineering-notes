@@ -1,3 +1,7 @@
+---
+tags: [matrix-inverse, stability]
+---
+
 # Geometric Series and the Inverse $(I - A)^{-1}$
 
 ## 1. Scalar Geometric Series
@@ -143,3 +147,7 @@ It is valid because the infinite sum converges, not because of algebraic manipul
 
 Without convergence, the “sum” is not defined, and the inverse identity has no meaning.
 
+## Related material
+
+- [Solutions of Linear Difference and Differential Equations](../control/solutions-of-linear-difference-and-differential-equations.md)
+- [Optimal Constant Step Size for Gradient Descent on an SPD Quadratic](../optimization/gradient-descent-optimal-step-size-quadratic.md)

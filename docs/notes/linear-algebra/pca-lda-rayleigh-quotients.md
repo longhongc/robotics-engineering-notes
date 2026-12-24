@@ -1,3 +1,7 @@
+---
+tags: [dimensionality-reduction, classification, covariance, eigenvalues]
+---
+
 # PCA and LDA: Dimensionality Reduction through Rayleigh Quotients
 
 PCA and Fisher LDA both replace a high-dimensional vector with a small number
@@ -246,3 +250,5 @@ explaining why their eigenvalue problems are so closely related.
 
 Related notes: [spectral decomposition](eigendecomposition-vs-spectral-decomposition.md)
 and [covariance, centering and trace](../probability/centering-covariance-trace-n-minus-1.md).
+
+## Related material

@@ -1,3 +1,7 @@
+---
+tags: [diagonalization, similarity]
+---
+
 # Simultaneous Diagonalization and Commutativity
 
 ## Statement
@@ -97,3 +101,7 @@ $$
 
 Commutativity is exactly the condition that allows two diagonalizable linear transformations to be expressed independently in the same coordinate system.
 
+## Related material
+
+- [Eigendecomposition vs. Spectral Decomposition](eigendecomposition-vs-spectral-decomposition.md)
+- [Properties of the Matrix Exponential $e^{At}$](../control/matrix-exponential-properties.md)

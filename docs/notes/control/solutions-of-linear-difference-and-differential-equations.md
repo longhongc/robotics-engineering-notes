@@ -1,3 +1,7 @@
+---
+tags: [linear-dynamics, matrix-exponential, diagonalization]
+---
+
 # Solutions of Linear Difference and Differential Equations
 
 This note explains how solutions of linear **difference equations** and **differential equations** arise from eigenvalues and eigenvectors, with a detailed derivation for the differential case.
@@ -198,3 +202,4 @@ $$
     - Discrete time: $|\lambda_i| < 1$,
     - Continuous time: $\mathrm{Re}(\lambda_i) < 0$.
 
+## Related material

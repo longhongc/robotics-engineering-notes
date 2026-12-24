@@ -1,3 +1,7 @@
+---
+tags: [positive-definite, symmetric-matrices]
+---
+
 # Positive Definite Matrices — Summary Notes
 
 ## Definition
@@ -172,3 +176,9 @@ for that distinction.
 - Only the **symmetric part** of a matrix affects $x^\top A x$
 - Congruence preserves the inertia of a real symmetric matrix, while similarity
     preserves its exact eigenvalues
+
+## Related material
+
+- [Why Positive Definiteness Is Not Meaningful for Unsymmetric Matrices](positive-definite-unsymmetric-matrices.md)
+- [Positive Definite Matrices vs Entry-wise Positivity](positive-definite-vs-entrywise-positivity.md)
+- [Positive Definite and Local Optimization](../optimization/positive-definite-and-local-optimization.md)

@@ -1,3 +1,8 @@
+---
+tags: [conditioning, singular-values]
+moved_from: control/sensitivity-linear-systems-condition-number
+---
+
 # Sensitivity in Solving Linear Systems $Ax = b$
 
 This note covers how small changes in the right-hand side vector $b$ affect the solution $x$ in a linear system $Ax = b$, and how this sensitivity is quantified using condition numbers and matrix norms.
@@ -153,3 +158,8 @@ This condition number governs the worst-case relative sensitivity of the system 
 - For SPD matrices, sensitivity is governed by the ratio of eigenvalues.
 - For general matrices, use singular values to define the condition number.
 - A large condition number implies the system is ill-conditioned and numerically unstable.
+
+## Related material
+
+- [Positive Definite Matrices — Summary Notes](positive-definite-matrix.md)
+- [Decomposition of a Matrix into Rank-1 Matrices](rank-one-matrix-decomposition.md)

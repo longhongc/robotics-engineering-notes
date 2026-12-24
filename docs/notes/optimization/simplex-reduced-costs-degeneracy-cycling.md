@@ -1,3 +1,7 @@
+---
+tags: [linear-programming]
+---
+
 # Simplex Reduced Costs, Degeneracy, and Cycling
 
 This note summarizes the role of reduced costs in the simplex method, explains how degeneracy arises, and clarifies whether the simplex algorithm is guaranteed to converge.

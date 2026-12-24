@@ -1,3 +1,7 @@
+---
+tags: [matrix-decomposition, singular-values]
+---
+
 # Decomposition of a Matrix into Rank-1 Matrices
 
 ## Overview
@@ -171,3 +175,7 @@ $$
 - The **SVD** provides the most structured, orthogonal, and optimal rank-1 decomposition.
 - Different decompositions serve different purposes: theoretical clarity, computation, or approximation.
 
+## Related material
+
+- [Non-negative Matrix Factorization (NMF): Linear Algebra and Optimization Notes](../optimization/nmf_linear_algebra_and_optimization_notes.md)
+- [PCA and LDA: Dimensionality Reduction through Rayleigh Quotients](pca-lda-rayleigh-quotients.md)

@@ -1,3 +1,7 @@
+---
+tags: [projection]
+---
+
 # Projection Matrix onto a Line
 
 ## Goal
@@ -131,3 +135,4 @@ $$
 P = \frac{u u^T}{u^T u}.
 $$
 
+## Related material

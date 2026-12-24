@@ -1,3 +1,7 @@
+---
+tags: [determinant, matrix-inverse]
+---
+
 # Cofactors, Inverse, and the Adjugate Identity
 
 ## Overview
@@ -95,3 +99,7 @@ $$
 - Assuming the inverse formula works when $\det(A) = 0$.
 - Confusing minors with cofactors (the sign matters).
 
+## Related material
+
+- [Determinant: Linearity in Each Row](determinant-linearity-in-each-row.md)
+- [Inverse of a Transpose Identity](inverse-of-transpose-identity.md)

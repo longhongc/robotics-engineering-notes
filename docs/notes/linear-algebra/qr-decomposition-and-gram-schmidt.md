@@ -1,3 +1,7 @@
+---
+tags: [matrix-decomposition, orthogonality, projection, triangular-matrices]
+---
+
 # QR Decomposition and the Gram–Schmidt Process
 
 ## Overview
@@ -153,3 +157,8 @@ $$
 - $Q$ captures orthogonality; $R$ captures coordinates.
 - QR is fundamental in least squares, numerical linear algebra, and eigenvalue algorithms.
 
+## Related material
+
+- [Projection Matrix onto the Column Space](projection-matrix-column-space.md)
+- [Least Squares and Pseudoinverse — Geometric Interpretation](../optimization/least_squares_and_pseudoinverse_geometry.md)
+- [LU Decomposition with Pivoting](lu-decomposition-with-pivoting.md)

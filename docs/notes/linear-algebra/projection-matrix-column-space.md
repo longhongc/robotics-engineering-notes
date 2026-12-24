@@ -1,3 +1,7 @@
+---
+tags: [projection, subspaces, least-squares]
+---
+
 # Projection Matrix onto the Column Space
 
 ## Definition
@@ -119,3 +123,9 @@ provides a matrix formula for decomposing any vector $b \in \mathbb{R}^m$ into t
 - one in the column space $C(A)$,
 - one in the left nullspace $N(A^T)$.
 
+## Related material
+
+- [Projection Matrix onto a Line](projection-matrix-onto-a-line.md)
+- [Projection onto the Nullspace of a Matrix](projection-onto-nullspace-of-a-matrix.md)
+- [Least Squares and Pseudoinverse — Geometric Interpretation](../optimization/least_squares_and_pseudoinverse_geometry.md)
+- [Linear Regression, Residual Geometry, Covariance, and Degrees of Freedom](../probability/linear_regression_residuals_covariance_and_ddof.md)

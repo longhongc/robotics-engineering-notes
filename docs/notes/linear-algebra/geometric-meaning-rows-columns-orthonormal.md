@@ -1,3 +1,7 @@
+---
+tags: [orthogonality]
+---
+
 # Geometric Meaning of Orthonormal Rows and Columns
 
 ## Statement
@@ -123,3 +127,7 @@ For rectangular matrices, orthonormal columns do **not** imply orthonormal rows.
 
 ---
 
+## Related material
+
+- [Orthogonal Matrices: Rotations, Reflections, and Permutations](orthogonal-matrices-rotations-reflections-permutations.md)
+- [Spectral Decomposition of Symmetric Matrices](spectral-decomposition-orthogonality-clarification.md)

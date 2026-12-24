@@ -1,3 +1,7 @@
+---
+tags: [rotation, lie-groups, matrix-exponential]
+---
+
 # SO(3), Manifolds, Parameterization, and Lie Groups — Summary Notes
 
 ## 1. Manifolds
@@ -374,3 +378,6 @@ instead of minimal coordinate parameterizations.
 
 ---
 
+## Related material
+
+- [Orthogonal Matrices: Rotations, Reflections, and Permutations](../../linear-algebra/orthogonal-matrices-rotations-reflections-permutations.md)

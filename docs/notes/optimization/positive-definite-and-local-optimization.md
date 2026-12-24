@@ -1,3 +1,7 @@
+---
+tags: [positive-definite]
+---
+
 # Positive Definite and Local Optimization
 
 ## Stationary Points and Derivative Tests
@@ -83,3 +87,4 @@ This includes semidefinite cases, where the Hessian is not invertible and flat d
 - Analyzing the **quadratic part** of the function suffices for local analysis.
 - This bridges linear algebra (quadratic forms, definiteness) and multivariable calculus (optimization).
 
+## Related material

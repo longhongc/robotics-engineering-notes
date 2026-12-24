@@ -1,3 +1,7 @@
+---
+tags: [eigenvalues, similarity]
+---
+
 # Similarity Invariance of Eigenvalues and Multiplicities
 
 ## Overview
@@ -87,3 +91,5 @@ Since both multiplicities are similarity invariants:
 
 - Either **all** similar matrices are diagonalizable
 - Or **none**
+
+## Related material

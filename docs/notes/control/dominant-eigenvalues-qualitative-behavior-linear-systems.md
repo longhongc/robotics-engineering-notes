@@ -1,3 +1,7 @@
+---
+tags: [eigenvalues, perron-frobenius, stability, linear-dynamics]
+---
+
 # Dominant Eigenvalues and Qualitative Behavior of Linear Systems
 
 ## 1. Linear Systems and Spectral Decomposition
@@ -108,3 +112,4 @@ Both rely on the same spectral growth principle.
 - To understand **stability and long-term behavior**, only the eigenvalues with largest real part usually matter.
 - Perron–Frobenius theory is a structured, positivity-driven realization of this general idea.
 
+## Related material

@@ -1,3 +1,7 @@
+---
+tags: [symmetric-matrices, orthogonality]
+---
+
 # Spectral Decomposition of Symmetric Matrices  
 ## Clarifying Orthogonality vs Orthonormality
 
@@ -126,3 +130,5 @@ The scaling occurs in a rotated coordinate system, so after rotating back, the r
 > This equivalence holds only for orthonormal matrices like $Q$, not for matrices such as $DQ^\top$.
 
 Understanding this distinction resolves the apparent contradiction in spectral decomposition.
+
+## Related material

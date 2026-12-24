@@ -1,3 +1,7 @@
+---
+tags: [oscillation, linear-dynamics, jordan-form]
+---
+
 # Natural, Damped, and Resonant Frequencies in Second-Order Systems
 
 Second-order systems use several related frequency terms that describe
@@ -540,7 +544,7 @@ avoidance.
 - [Solutions of linear difference and differential equations](solutions-of-linear-difference-and-differential-equations.md)
 - [Diagonalization, Jordan form, and geometric meaning](../linear-algebra/diagonalization-jordan-form-geometry.md)
 - [Similarity transformations, the spectral theorem, and Jordan form](../linear-algebra/similarity-spectral-theorem-jordan-form.md)
-- [Complex exponentials and physical meaning](../modeling/dynamics/complex-exponential-derivative-physical-meaning.md)
+- [Complex exponentials and physical meaning](complex-exponential-derivative-physical-meaning.md)
 - [Learning issue #9](https://github.com/longhongc/robotics-engineering-notes/issues/9)
 - [Learning issue #13](https://github.com/longhongc/robotics-engineering-notes/issues/13)
 - [Learning issue #5](https://github.com/longhongc/robotics-engineering-notes/issues/5)

@@ -1,3 +1,7 @@
+---
+tags: [positive-definite, symmetric-matrices]
+---
+
 # Positive Definite Matrices vs Entry-wise Positivity
 
 ## Key Question
@@ -99,3 +103,4 @@ For a real symmetric matrix $A$, the following are equivalent:
 
 > Positive definite matrices are about **energy in all directions**, not about having all positive numbers.
 
+## Related material

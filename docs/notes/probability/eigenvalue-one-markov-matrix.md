@@ -1,3 +1,7 @@
+---
+tags: [markov, eigenvalues]
+---
+
 # Why $\lambda = 1$ Is Always an Eigenvalue of a Markov Matrix
 
 ## 1. Markov (Transition) Matrices
@@ -86,3 +90,7 @@ This explains why eigenvalue 1 plays a central role in the long-term behavior of
 
 > Probability conservation forces $A - I$ to be singular, so eigenvalue 1 must exist for every Markov matrix.
 
+## Related material
+
+- [Discrete and Continuous Markov Matrices](discrete-vs-continuous-markov-matrices.md)
+- [Perron–Frobenius Theorem: Dynamics and Diagonalizability](../linear-algebra/perron-frobenius-dynamics-and-diagonalizability.md)

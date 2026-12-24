@@ -9,7 +9,7 @@ The notes are organized by subject so that mathematical foundations and robotics
 - `docs/index.md`: the site's home page.
 - `examples/`: scripts that generate figures.
 - `check_formulas.mjs`: checks that every formula in the built site renders.
-- `mkdocs.yml`: MkDocs configuration.
+- `mkdocs.yml` and `hooks.py`: MkDocs configuration, tags, and the knowledge graph.
 
 ## Notes
 
@@ -17,8 +17,11 @@ The notes are organized by subject so that mathematical foundations and robotics
 - [Optimization](notes/optimization/index.md)
 - [Control](notes/control/index.md)
 - [Planning](notes/planning/index.md)
+- [Trajectory generation](notes/trajectory-generation/index.md)
 - [Probability](notes/probability/index.md)
 - [Modeling](notes/modeling/index.md)
+
+Tags connect notes across subjects. The [knowledge graph](graph.md) shows how the notes are linked.
 
 ## Resources
 ### Linear algebra

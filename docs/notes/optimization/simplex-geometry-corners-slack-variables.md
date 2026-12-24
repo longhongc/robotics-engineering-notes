@@ -1,3 +1,7 @@
+---
+tags: [linear-programming]
+---
+
 # Geometry of Corners in the Simplex Method (with Slack Variables)
 
 ## Big Picture

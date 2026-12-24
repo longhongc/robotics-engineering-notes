@@ -1,3 +1,7 @@
+---
+tags: [estimation, gaussian]
+---
+
 # Bayesian Updating: Prior, Likelihood, Evidence, and Posterior
 
 Bayesian inference updates uncertainty about an unknown parameter after

@@ -1,3 +1,7 @@
+---
+tags: [gaussian, classification, covariance]
+---
+
 # A Unified Gaussian View of Classification and Clustering
 
 K-means, Gaussian mixture models (GMMs), LDA and QDA are often introduced as

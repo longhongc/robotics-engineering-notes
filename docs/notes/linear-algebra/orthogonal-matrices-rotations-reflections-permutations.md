@@ -1,3 +1,7 @@
+---
+tags: [orthogonality, rotation]
+---
+
 # Orthogonal Matrices: Rotations, Reflections, and Permutations
 
 ## Definition
@@ -151,3 +155,4 @@ Orthogonal matrices are a broad class of transformations that:
 
 They describe **all rigid linear transformations** of Euclidean space.
 
+## Related material

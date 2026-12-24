@@ -1,3 +1,7 @@
+---
+tags: [similarity, diagonalization, jordan-form]
+---
+
 # From Similarity Transformations to the Spectral Theorem and Jordan Form
 
 ## 1. Similarity Transformations as the Unifying Framework
@@ -122,3 +126,8 @@ In summary:
 
 Together, they form a complete theory of linear operator classification.
 
+## Related material
+
+- [Similarity Invariance of Eigenvalues and Multiplicities](similarity-invariance-eigenvalues-multiplicities.md)
+- [Diagonalization, Jordan Form, and Geometric Meaning](diagonalization-jordan-form-geometry.md)
+- [Eigendecomposition vs. Spectral Decomposition](eigendecomposition-vs-spectral-decomposition.md)

@@ -1,3 +1,7 @@
+---
+tags: [diagonalization, symmetric-matrices]
+---
+
 # Eigendecomposition vs. Spectral Decomposition
 
 This note clarifies the relationship between **eigendecomposition** and **spectral decomposition**, highlighting their similarities, differences, and the precise meaning of each term in linear algebra.
@@ -92,3 +96,7 @@ In linear algebra, the term *spectral decomposition* usually refers specifically
 
 ---
 
+## Related material
+
+- [Real Spectral Theorem and Related Matrix Classes](real-spectral-theorem-matrix-classes.md)
+- [Spectral Decomposition of Symmetric Matrices](spectral-decomposition-orthogonality-clarification.md)

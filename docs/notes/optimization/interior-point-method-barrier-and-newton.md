@@ -1,3 +1,7 @@
+---
+tags: [iterative-optimization, linear-programming, duality]
+---
+
 # Interior Point Method with Log Barrier and Newton’s Method
 
 This note summarizes the core ideas behind the interior-point (barrier) method for linear programming, focusing on how the log barrier modifies the optimality conditions and how Newton’s method is applied in this context.

@@ -1,3 +1,7 @@
+---
+tags: [least-squares, projection, singular-values]
+---
+
 # Least Squares and Pseudoinverse — Geometric Interpretation
 
 ## Problem setup
@@ -240,3 +244,5 @@ Geometric meaning remains identical.
 Least squares + pseudoinverse =
 
 "Project first, then invert only what is invertible, and keep the smallest possible input vector."
+
+## Related material

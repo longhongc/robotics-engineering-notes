@@ -1,3 +1,7 @@
+---
+tags: [gaussian, least-squares, classification, covariance]
+---
+
 # From Geometric Optimization to Gaussian Probabilistic Models
 
 The relationship between Fisher LDA and Gaussian LDA resembles the relationship
@@ -183,3 +187,5 @@ That makes Euclidean or Mahalanobis geometry a natural language for
 estimation and classification. The next note,
 [Gaussian classification and clustering](gaussian-classification-clustering.md),
 uses the same idea to organize K-means, GMM, LDA and QDA.
+
+## Related material

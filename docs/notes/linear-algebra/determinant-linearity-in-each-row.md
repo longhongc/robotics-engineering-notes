@@ -1,3 +1,7 @@
+---
+tags: [determinant]
+---
+
 # Determinant: Linearity in Each Row
 
 ## Statement
@@ -91,3 +95,4 @@ The remaining terms correspond to permutations, yielding the Leibniz formula.
 
 The determinant is linear in each row because it models oriented volume, which depends linearly on one vector at a time when the others are fixed.
 
+## Related material

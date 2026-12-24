@@ -1,3 +1,7 @@
+---
+tags: [matrix-decomposition, dimensionality-reduction, least-squares, convexity]
+---
+
 # Non-negative Matrix Factorization (NMF): Linear Algebra and Optimization Notes
 
 ## 1. Basic Definition
@@ -332,3 +336,7 @@ Core properties:
 
 NMF compresses data into lower-dimensional non-negative coordinates that combine additively to reconstruct the original data.
 
+## Related material
+
+- [Least Squares and Pseudoinverse — Geometric Interpretation](least_squares_and_pseudoinverse_geometry.md)
+- [Convexity Basics: Sets, Functions, and Optimization](convexity-basics-sets-functions-and-optimization.md)

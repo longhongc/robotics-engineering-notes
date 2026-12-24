@@ -1,3 +1,7 @@
+---
+tags: [matrix-decomposition, triangular-matrices]
+---
+
 # LU Decomposition with Pivoting
 
 ## Overview
@@ -83,3 +87,4 @@ LU decomposition corresponds exactly to Gaussian elimination:
 
 This makes **LU with pivoting** one of the most fundamental and reliable matrix factorizations in numerical linear algebra.
 
+## Related material

@@ -1,3 +1,7 @@
+---
+tags: [eigenvalues, matrix-decomposition]
+---
+
 # Linear Algebra Matrix Cheat Sheet — Quick Review
 
 This note summarizes common matrix classes, their eigenvalue behavior, and standard decompositions. Use it as a fast conceptual reference.
@@ -144,3 +148,12 @@ This note summarizes common matrix classes, their eigenvalue behavior, and stand
 - **Similarity preserves eigenvalues**, not eigenvectors.
 - **SVD generalizes eigen-decomposition to all matrices**.
 
+## Related material
+
+- [Eigendecomposition vs. Spectral Decomposition](eigendecomposition-vs-spectral-decomposition.md)
+- [Orthogonal Matrices: Rotations, Reflections, and Permutations](orthogonal-matrices-rotations-reflections-permutations.md)
+- [Positive Definite Matrices — Summary Notes](positive-definite-matrix.md)
+- [Projection Matrix onto a Line](projection-matrix-onto-a-line.md)
+- [From Similarity Transformations to the Spectral Theorem and Jordan Form](similarity-spectral-theorem-jordan-form.md)
+- [Decomposition of a Matrix into Rank-1 Matrices](rank-one-matrix-decomposition.md)
+- [Why $\lambda = 1$ Is Always an Eigenvalue of a Markov Matrix](../probability/eigenvalue-one-markov-matrix.md)
