@@ -4,6 +4,15 @@ Personal notes on the mathematical foundations and engineering practice of robot
 
 **Read them at <https://longhongc.github.io/robotics-engineering-notes/>.**
 
+<a href="https://longhongc.github.io/robotics-engineering-notes/graph/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://longhongc.github.io/robotics-engineering-notes/graph-dark.svg">
+    <img src="https://longhongc.github.io/robotics-engineering-notes/graph-light.svg" alt="Knowledge graph: dots are notes, colored by subject, and lines are links between them" width="100%">
+  </picture>
+</a>
+
+Each colored dot is a note. Select the picture to explore the graph.
+
 ## Subjects
 
 - [Linear algebra](docs/notes/linear-algebra/index.md): vector spaces, matrices, decompositions, and geometry.

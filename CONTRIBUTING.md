@@ -97,6 +97,7 @@ Learning discussions can be saved as GitHub issues and turned into notes later. 
 - `mkdocs.yml`: MkDocs configuration.
 - `hooks.py`: collects tags and links for the menu, the “Linked from” lists and the knowledge graph (`docs/graph.md`, `theme/js/graph.js`), and forwards the old addresses of moved notes.
 - `theme/`: site design on top of the MkDocs `readthedocs` theme (layout, fonts, dark mode, hideable menu). `breadcrumbs.html`, `404.html` and `search.html` are adapted copies of the MkDocs 1.6.1 files; recheck them when upgrading MkDocs. Exceptions to dark-mode image inversion are in `theme/css/dark.css`.
+- `draw_graph.mjs`: draws the graph picture in the README. Every publish redraws it, so the README needs no change for a new note.
 - `check_formulas.mjs`: checks that every formula in the built site renders.
 - `.github/workflows/docs.yml`: builds and checks pull requests, and publishes `main`.
 
