@@ -8,6 +8,7 @@ on:
       - "theme/**"
       - "mkdocs.yml"
       - "hooks.py"
+      - "draw_graph.mjs"
       - "requirements.txt"
       - "check_formulas.mjs"
       - ".github/workflows/docs.yml"
@@ -17,6 +18,7 @@ on:
       - "theme/**"
       - "mkdocs.yml"
       - "hooks.py"
+      - "draw_graph.mjs"
       - "requirements.txt"
       - "check_formulas.mjs"
       - ".github/workflows/docs.yml"
@@ -52,10 +54,14 @@ jobs:
         run: |
           mkdocs build --strict --site-dir site
 
+      - name: Install checking and drawing tools
+        run: npm install --no-save katex@0.16.22 d3-force@3.0.0
+
       - name: Check formulas
-        run: |
-          npm install --no-save katex@0.16.22
-          node check_formulas.mjs site
+        run: node check_formulas.mjs site
+
+      - name: Draw the graph for the README
+        run: node draw_graph.mjs site
 
       - name: Configure Pages
         if: github.event_name != 'pull_request'

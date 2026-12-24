@@ -1,16 +1,13 @@
 // Knowledge graph, drawn with d3 from graph.json (written by hooks.py).
 // graph/?tag=least-squares opens with that tag selected.
 (async () => {
-  const COLORS = { 'linear-algebra': '#3b8fd0', optimization: '#e08a2c', control: '#3fa66b', probability: '#a06cd5', modeling: '#d0525f', 'trajectory-generation': '#1fa8a8' };
-  const SPARE = ['#b08d1e', '#c65fa8', '#7a8f2a', '#6b7fd7']; // for new subjects
   const base = new URL(document.currentScript.dataset.base.replace(/\/?$/, '/'), location.href);
   const box = document.getElementById('graph');
   const data = await (await fetch(new URL('graph.json', base))).json();
   const words = (s) => s.replaceAll('-', ' ');
 
-  const used = new Set(data.nodes.map((n) => n.subject));
-  const subjects = [...Object.keys(COLORS).filter((s) => used.has(s)), ...[...used].filter((s) => !COLORS[s]).sort()];
-  const color = (s) => COLORS[s] ?? SPARE[subjects.filter((x) => !COLORS[x]).indexOf(s) % SPARE.length];
+  const subjects = Object.keys(data.colors);
+  const color = (s) => data.colors[s];
   const tags = [...new Set(data.nodes.flatMap((n) => n.tags))].map((t) => ({ id: `#${t}`, title: words(t), tag: true }));
 
   box.innerHTML = `<div class="bar">${subjects.map((s) => `<span><i style="background:${color(s)}"></i>${words(s)}</span>`).join('')}<label><input type="checkbox" checked> show tags</label></div>`;

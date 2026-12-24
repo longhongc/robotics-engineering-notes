@@ -10,6 +10,12 @@ from collections import defaultdict
 from pathlib import Path
 
 log = logging.getLogger("mkdocs.hooks.notes")  # warnings fail the strict build
+# Dot colors in the knowledge graph. A new subject gets a spare color until it is added here.
+COLORS = {
+    "linear-algebra": "#3b8fd0", "optimization": "#e08a2c", "control": "#3fa66b",
+    "probability": "#a06cd5", "modeling": "#d0525f", "trajectory-generation": "#1fa8a8",
+}
+SPARE_COLORS = ["#b08d1e", "#c65fa8", "#7a8f2a", "#6b7fd7"]
 graph = {}
 moved = {}
 
@@ -67,7 +73,12 @@ def on_env(env, config, files):
     env.globals["linked_from"] = {
         uri: sorted((notes[u] for u in linked_from[uri] - links_to[uri]), key=title) for uri in notes
     }
+    used = {uri.split("/")[1] for uri in notes}
+    colors = {s: c for s, c in COLORS.items() if s in used}
+    for i, subject in enumerate(sorted(used - set(COLORS))):
+        colors[subject] = SPARE_COLORS[i % len(SPARE_COLORS)]
     graph.update(
+        colors=colors,
         nodes=[
             dict(id=uri, title=plain(p.title), url=p.url, subject=uri.split("/")[1], tags=note_tags(p))
             for uri, p in notes.items()
