@@ -11,5 +11,6 @@ The mathematical foundation for representing geometry, transformations, estimati
 - [Positive-definite matrices](positive-definite-matrix.md) and related characterizations
 - [Orthogonal matrices, rotations, reflections, and permutations](orthogonal-matrices-rotations-reflections-permutations.md)
 - [Fourier series as projection](fourier-series-as-projection-in-hilbert-space.md) and [convolution/Fourier diagonalization](hilbert-space-convolution-fourier-diagonalization.md)
+- [PCA and LDA: dimensionality reduction through Rayleigh quotients](pca-lda-rayleigh-quotients.md)
 
 The remaining notes in this folder cover determinants, rank, similarity, triangular matrices, spectral theorems, and related identities.
