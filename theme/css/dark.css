@@ -50,3 +50,6 @@
 [data-theme=dark] .rst-content .section img{background:#fff;filter:invert(.9) hue-rotate(180deg);border-radius:4px}
 [data-theme=dark] .rst-content .section img:is([src*=photo],[src*=bayesian-slicing]){filter:brightness(.85)}
 }
+@media screen{
+  [data-theme=dark] .rst-content .section details{--box:#20272e;--box-line:#6ab0de}
+}

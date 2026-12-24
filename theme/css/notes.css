@@ -106,3 +106,10 @@
 .rst-versions,.rst-versions .rst-current-version{background:var(--menu-hover);color:var(--menu-accent)}
 .rst-versions{border-top:1px solid var(--menu-line)}
 .rst-versions a,.rst-versions .rst-current-version a{color:var(--menu-accent)!important}
+
+/* Collapsible sections (??? note "Derivation: ...") */
+.rst-content .section details{--box:#eef5fa;--box-line:#2980b9;background:var(--box);border-left:3px solid var(--box-line);
+  border-radius:0 4px 4px 0;padding:10px 20px;margin:0 0 24px;font-size:inherit;line-height:inherit}
+.rst-content .section details>summary{cursor:pointer;font-weight:600}
+.rst-content .section details[open]>summary{margin-bottom:10px}
+.rst-content .section details>:last-child{margin-bottom:4px}
