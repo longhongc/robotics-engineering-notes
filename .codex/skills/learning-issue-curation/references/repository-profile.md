@@ -5,7 +5,7 @@ Reinspect this repository on every curation run. This is the setup-time baseline
 ## Authoring and rendering
 
 - Notes are Markdown under `docs/notes/<subject>/`. There is one copy and no generated notes.
-- Follow the formatting rules in `README.md`: `$...$` and `$$` formulas, 4-space list content, a blank line before lists.
+- Follow the formatting rules in `CONTRIBUTING.md`: `$...$` and `$$` formulas, 4-space list content, a blank line before lists.
 - Notes use descriptive stable filenames, heading-first Markdown, lists, fenced code, and LaTeX. No front matter convention was found.
 - Subject indexes such as `docs/notes/<subject>/index.md` are hand-maintained.
 
