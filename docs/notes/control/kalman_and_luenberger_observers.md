@@ -23,7 +23,7 @@ x_{k+1}=Ax_k+Bu_k+Gw_k,
 y_k=Cx_k+v_k,
 $$
 
-where (w_k) and (v_k) represent process and measurement disturbances.
+where $w_k$ and $v_k$ represent process and measurement disturbances.
 
 Both observer types use the innovation
 
@@ -61,8 +61,8 @@ $$
 e_{k+1}=(A-LC)e_k.
 $$
 
-The observer gain (L) is selected so that (A-LC) is stable. If the pair
-((A,C)) is observable, the observer poles can often be placed at chosen
+The observer gain $L$ is selected so that $A-LC$ is stable. If the pair
+$(A,C)$ is observable, the observer poles can often be placed at chosen
 locations. This gives direct control over convergence speed, damping, and
 transient behavior.
 
@@ -109,17 +109,17 @@ uncertainty that those dynamics create.
 | --- | --- | --- |
 | Main objective | Shape error dynamics | Minimize estimation-error covariance |
 | Gain selection | Pole placement, bandwidth, or another control criterion | Process and measurement uncertainty model |
-| Measurement noise | Usually handled by design choices outside pole placement | Enters directly through (R) |
-| Model uncertainty | May be treated through robust or ad hoc design | Enters covariance propagation through (Q) |
-| Transient behavior | Specified more directly through poles | Emerges from (A,C,Q,R) and covariance recursion |
-| Steady-state form | Fixed gain (L) | Fixed gain when the Riccati recursion converges |
+| Measurement noise | Usually handled by design choices outside pole placement | Enters directly through $R$ |
+| Model uncertainty | May be treated through robust or ad hoc design | Enters covariance propagation through $Q$ |
+| Transient behavior | Specified more directly through poles | Emerges from $A,C,Q,R$ and covariance recursion |
+| Steady-state form | Fixed gain $L$ | Fixed gain when the Riccati recursion converges |
 
 The two objectives can agree in a particular design, but they are not the same
 optimization problem. A gain that gives attractive poles need not minimize
 mean-square error, and a covariance-optimal gain need not give the desired
 settling time or bandwidth.
 
-## 5. Interpreting (Q) and (R)
+## 5. Interpreting $Q$ and $R$
 
 The scalar direct-measurement case makes the trust trade-off visible:
 
@@ -127,23 +127,23 @@ $$
 K=\frac{P^-}{P^-+R}.
 $$
 
-Larger measurement noise (R) generally reduces the response to the
-measurement innovation. Greater predicted uncertainty (P^-) generally makes
+Larger measurement noise $R$ generally reduces the response to the
+measurement innovation. Greater predicted uncertainty $P^-$ generally makes
 the filter rely more strongly on the new measurement.
 
 For a dynamic system, the same intuition is mediated by the full matrices:
 
-- (Q) describes uncertainty injected by the process model and affects the
+- $Q$ describes uncertainty injected by the process model and affects the
     next predicted covariance;
-- (R) describes measurement uncertainty and affects the innovation
+- $R$ describes measurement uncertainty and affects the innovation
     covariance;
-- (A) and (C) determine how uncertainty is propagated and observed.
+- $A$ and $C$ determine how uncertainty is propagated and observed.
 
-It is unsafe to interpret a (Q/R) ratio as a universal direct mapping to a
+It is unsafe to interpret a $Q/R$ ratio as a universal direct mapping to a
 particular observer pole speed. The resulting poles depend on the complete
 system and covariance matrices.
 
-In practice, engineers sometimes tune (Q) and (R) to obtain acceptable
+In practice, engineers sometimes tune $Q$ and $R$ to obtain acceptable
 transient behavior even when they are not literal physical noise covariances.
 That can be useful, but it should be described as observer tuning rather than
 as an unchanged statistical model.
