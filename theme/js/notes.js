@@ -132,6 +132,13 @@
     small.addEventListener('change', () => { applyWidth(); panes.nav.sync(); showCurrentNote(); });
     const listIsOver = () => small.matches && !isHidden('nav') && innerWidth > 768;
     document.addEventListener('click', (e) => { if (listIsOver() && !e.target.closest('.wy-nav-side, .rst-versions, .pane-tab')) panes.nav.set(true); });
+    // Phones: a tap on the strip of page beside the open menu closes it.
+    document.addEventListener('click', (e) => {
+      if (innerWidth > 768 || !document.querySelector('.wy-nav-side.shift') || !e.target.closest('.wy-nav-content-wrap') || e.target.closest('[data-toggle="wy-nav-top"]')) return;
+      e.preventDefault();
+      e.stopPropagation();
+      document.querySelector('.wy-nav-top [data-toggle="wy-nav-top"]').click();
+    }, true);
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && listIsOver()) { panes.nav.set(true); document.querySelector('.pane-tab-nav').focus(); return; }
       if (e.ctrlKey || e.metaKey || e.altKey || e.target.closest?.('input, textarea, select, [contenteditable]')) return;
