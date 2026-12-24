@@ -1,3 +1,8 @@
+---
+tags: [oscillation, rotation, linear-dynamics]
+moved_from: modeling/dynamics/complex-exponential-derivative-physical-meaning
+---
+
 # Derivative of a Complex Exponential and Its Physical Meaning
 
 ## Setup
@@ -140,3 +145,7 @@ A complex exponential represents a **rotating vector whose length changes expone
 - $\alpha$: radial (magnitude) velocity
 - $\beta$: angular (oscillatory) velocity
 
+## Related material
+
+- [Existence of Complex Eigenvalues and Their Meaning](../linear-algebra/existence-of-complex-eigenvalues-and-their-meaning.md)
+- [Linear Systems of Differential Equations and Eigenvalues](linear-systems-eigenvectors-and-exponential-solutions.md)

@@ -1,3 +1,7 @@
+---
+tags: [kalman-filter, estimation, gaussian, matrix-inverse]
+---
+
 # Kalman Measurement Update from MAP: Woodbury and Joseph Forms
 
 The Kalman measurement update can be derived as a Gaussian MAP problem and

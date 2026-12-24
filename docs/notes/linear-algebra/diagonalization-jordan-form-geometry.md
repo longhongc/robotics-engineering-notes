@@ -1,3 +1,7 @@
+---
+tags: [diagonalization, jordan-form, linear-dynamics]
+---
+
 # Diagonalization, Jordan Form, and Geometric Meaning
 
 This note summarizes the geometric and algebraic meaning of diagonalization, non-diagonalizability, Jordan form, rotation, and inner-product preservation.

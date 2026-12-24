@@ -1,3 +1,7 @@
+---
+tags: [positive-definite, symmetric-matrices]
+---
+
 # Why Positive Definiteness Is Not Meaningful for Unsymmetric Matrices
 
 Positive definiteness is a concept that is fundamentally tied to **symmetric (or Hermitian)** matrices. Extending this notion directly to unsymmetric matrices is generally not meaningful. This note explains why.
@@ -92,3 +96,4 @@ Thus, positive definiteness of the symmetric part gives a **one-way guarantee** 
 - Positive definiteness of the symmetric part implies positive real parts of eigenvalues, but not vice versa.
 - Therefore, checking positive definiteness for an unsymmetric matrix is not meaningful unless explicitly interpreted through its symmetric part.
 
+## Related material

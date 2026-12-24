@@ -1,3 +1,7 @@
+---
+tags: [eigenvalues, linear-dynamics]
+---
+
 # Linear Systems of Differential Equations and Eigenvalues
 
 ## Problem setup
@@ -156,3 +160,7 @@ Because of homogeneity and linearity:
 
 > A linear system evolves exponentially along its invariant directions, and those directions are exactly the eigenvectors of the system matrix.
 
+## Related material
+
+- [Solutions of Linear Difference and Differential Equations](solutions-of-linear-difference-and-differential-equations.md)
+- [Dominant Eigenvalues and Qualitative Behavior of Linear Systems](dominant-eigenvalues-qualitative-behavior-linear-systems.md)

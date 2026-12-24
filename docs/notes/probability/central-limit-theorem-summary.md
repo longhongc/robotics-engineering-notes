@@ -1,4 +1,8 @@
-## Central Limit Theorem (CLT) — Clear Review Notes
+---
+tags: [gaussian]
+---
+
+# Central Limit Theorem (CLT) — Clear Review Notes
 
 ---
 
@@ -226,3 +230,7 @@ Randomness accumulates through addition, and the natural stable shape of accumul
 
 ---
 
+## Related material
+
+- [Relationship Between Least Squares, MLE, MAP, and Kalman Filter](least_squares_mle_map_kalman_relationship.md)
+- [Covariance, Centering, Trace, and the (n−1) Variance Correction](centering-covariance-trace-n-minus-1.md)

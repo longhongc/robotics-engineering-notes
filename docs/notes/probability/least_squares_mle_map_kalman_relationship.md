@@ -1,3 +1,7 @@
+---
+tags: [least-squares, estimation, kalman-filter, gaussian]
+---
+
 # Relationship Between Least Squares, MLE, MAP, and Kalman Filter
 
 ## 1. Linear Measurement Model
@@ -311,3 +315,5 @@ Kalman Filter
 # 10. One-Sentence Summary
 
 All these methods estimate parameters by minimizing uncertainty-weighted squared error; they differ only in whether a prior is included and whether estimation is done in batch or recursively.
+
+## Related material

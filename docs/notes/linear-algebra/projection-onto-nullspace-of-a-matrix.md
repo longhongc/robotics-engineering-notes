@@ -1,3 +1,7 @@
+---
+tags: [projection, subspaces, singular-values, least-squares]
+---
+
 # Projection onto the Nullspace of a Matrix
 
 This note explains how to orthogonally project a vector onto the nullspace of a matrix. The focus is on conceptual understanding first, followed by concrete formulas and computational viewpoints.
@@ -186,3 +190,4 @@ $$
 
 with simpler expressions available when a nullspace basis or SVD is known.
 
+## Related material

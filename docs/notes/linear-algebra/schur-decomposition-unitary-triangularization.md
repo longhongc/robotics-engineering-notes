@@ -1,3 +1,7 @@
+---
+tags: [matrix-decomposition, triangular-matrices, similarity]
+---
+
 # Schur Decomposition and Unitary Triangularization
 
 ## Statement of the Result
@@ -141,3 +145,6 @@ where $\lambda_1, \dots, \lambda_n$ are the eigenvalues of $A$.
 Every complex square matrix can be transformed via a unitary similarity into an upper triangular matrix.  
 This is achieved by repeatedly isolating eigenvectors and reducing the problem to smaller-dimensional subspaces, ensuring that the eigenvalues appear along the diagonal.
 
+## Related material
+
+- [From Similarity Transformations to the Spectral Theorem and Jordan Form](similarity-spectral-theorem-jordan-form.md)

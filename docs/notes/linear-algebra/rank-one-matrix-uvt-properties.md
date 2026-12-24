@@ -1,3 +1,7 @@
+---
+tags: [subspaces, projection]
+---
+
 # Rank-1 Matrices of the Form $A = u v^T$
 
 This note summarizes the key algebraic and geometric properties of rank-1 matrices of the form
@@ -154,3 +158,7 @@ $$
 
 ---
 
+## Related material
+
+- [Projection Matrix onto a Line](projection-matrix-onto-a-line.md)
+- [Decomposition of a Matrix into Rank-1 Matrices](rank-one-matrix-decomposition.md)

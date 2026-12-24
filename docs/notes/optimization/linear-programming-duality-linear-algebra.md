@@ -1,3 +1,7 @@
+---
+tags: [linear-programming, duality]
+---
+
 # Linear Programming and Duality (Linear Algebra Viewpoint)
 
 These notes summarize linear programming from a linear algebra perspective, emphasizing geometry, matrix structure, and duality.

@@ -1,3 +1,8 @@
+---
+tags: [oscillation, rotation, linear-dynamics]
+moved_from: modeling/dynamics/euler-formula-rotation-differential-equation
+---
+
 # Euler’s Formula via Rotation
 
 ## Goal
@@ -118,3 +123,6 @@ It reflects the deep principle that:
 - Real exponentials describe growth and decay.
 - Imaginary exponentials describe rotation.
 
+## Related material
+
+- [Derivative of a Complex Exponential and Its Physical Meaning](complex-exponential-derivative-physical-meaning.md)

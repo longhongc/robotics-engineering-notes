@@ -1,3 +1,7 @@
+---
+tags: [eigenvalues, oscillation]
+---
+
 # Existence of Complex Eigenvalues and Their Meaning
 
 ## 1. Do eigenvalues always exist?
@@ -164,3 +168,4 @@ Interpretation:
 - Eigenvalues existing does not imply diagonalizability
 - Complex eigenvectors encode real rotational behavior through their real and imaginary parts
 
+## Related material

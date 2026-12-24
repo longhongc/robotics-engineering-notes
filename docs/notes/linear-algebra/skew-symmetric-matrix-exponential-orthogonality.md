@@ -1,3 +1,7 @@
+---
+tags: [matrix-exponential, orthogonality, rotation, lie-groups]
+---
+
 # Skew-Symmetric Matrices and Orthogonality of the Matrix Exponential
 
 ## Statement
@@ -125,3 +129,8 @@ Thus, $e^{At}$ is orthogonal.
 - Exponentiation turns infinitesimal rotations into finite rotations.
 - This explains why such systems conserve energy and norms.
 
+## Related material
+
+- [Properties of the Matrix Exponential $e^{At}$](../control/matrix-exponential-properties.md)
+- [SO(3), Manifolds, Parameterization, and Lie Groups — Summary Notes](../modeling/dynamics/so3_manifold_lie_group_quaternion_notes.md)
+- [Euler’s Formula via Rotation](../control/euler-formula-rotation-differential-equation.md)

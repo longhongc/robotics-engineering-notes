@@ -1,3 +1,7 @@
+---
+tags: [positive-definite, symmetric-matrices, subspaces]
+---
+
 # Properties of $A^T A$: Symmetry and Positive (Semi-)Definiteness
 
 This note summarizes key structural properties of matrices of the form $A^T A$ for real matrices $A$, focusing on symmetry, positive semidefiniteness, and the condition for positive definiteness.
@@ -83,3 +87,8 @@ Hence:
 
 - The condition for positive definiteness depends on the **column space** of $A$, not the row space.
 - Row rank equals column rank in dimension, but positive definiteness of $A^T A$ is governed specifically by the null space of $A$.
+
+## Related material
+
+- [Least Squares and Pseudoinverse — Geometric Interpretation](../optimization/least_squares_and_pseudoinverse_geometry.md)
+- [Positive Definite Matrices — Summary Notes](positive-definite-matrix.md)

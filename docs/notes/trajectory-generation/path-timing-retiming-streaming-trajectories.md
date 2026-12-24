@@ -1,3 +1,7 @@
+---
+tags: [trajectory-timing]
+---
+
 # Path–Timing Retiming for Streaming Robot Trajectories
 
 This note explains how a streaming trajectory executor can slow down,

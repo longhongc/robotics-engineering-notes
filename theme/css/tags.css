@@ -1,0 +1,31 @@
+/* Article menu: Subjects | Tags | Graph. */
+.nav-views{display:flex;gap:4px;margin:10px 20px 6px}
+.nav-views>*{flex:1;padding:5px 0;border:1px solid var(--menu-line);border-radius:4px;background:none;font:600 13px "IBM Plex Sans",sans-serif;text-align:center;cursor:pointer}
+.nav-views>*,.wy-menu-vertical .nav-views a{color:var(--menu-accent)}
+.wy-menu-vertical .nav-views a{display:block;padding:5px 0;width:auto;font-weight:600;font-size:13px}
+.nav-views>:hover{background:var(--menu-hover)}
+.nav-views:not(:has([aria-current])) [aria-pressed=true],.wy-menu-vertical .nav-views [aria-current]{background:#2980b9;border-color:#2980b9;color:#fff}
+[data-menu=subjects] .view-tags,[data-menu=tags] .view-subjects{display:none}
+.nav-group small{opacity:.65;font-weight:400}
+.wy-menu-vertical a.here{font-weight:600;background:var(--menu-current)}
+
+/* Tags below a note's title, and the notes that link to it. */
+.note-tags{display:flex;flex-wrap:wrap;gap:6px;margin:-10px 0 24px}
+.note-tags a{padding:1px 10px;border-radius:12px;background:#e4eff7;font:500 14px/22px "IBM Plex Sans",sans-serif}
+[data-theme=dark] .note-tags a{background:#263440}
+.linked-from{margin-top:40px;padding-top:8px;border-top:1px solid #8884}
+
+/* Knowledge graph. */
+#graph{display:flex;flex-direction:column;height:calc(100vh - 250px);min-height:440px;border:1px solid #8884;border-radius:6px;overflow:hidden}
+#graph .bar{display:flex;flex-wrap:wrap;gap:2px 18px;padding:8px 14px;border-bottom:1px solid #8884;font:13px/22px "IBM Plex Sans",sans-serif}
+#graph .bar i{display:inline-block;width:10px;height:10px;border-radius:5px;margin-right:7px}
+#graph .bar label{display:block;margin:0 0 0 auto;font:inherit;color:inherit;cursor:pointer}
+#graph .bar input{margin:0 4px 0 0;vertical-align:-2px}
+#graph svg{width:100%;flex:1;min-height:0;display:block;cursor:grab}
+#graph line{stroke:currentColor;stroke-opacity:.5;stroke-width:1.6}
+#graph .to-tag{stroke-opacity:.14;stroke-width:1}
+#graph :is(.note,.tag){cursor:pointer}
+#graph text{font:13px "IBM Plex Sans",sans-serif;fill:currentColor;pointer-events:none}
+#graph .tag text{font-weight:600;opacity:.8}
+#graph .dim{opacity:.08}
+@media (min-width:1430px){.rst-content:has(#graph){display:block}.rst-content:has(#graph) .page-toc{display:none}}

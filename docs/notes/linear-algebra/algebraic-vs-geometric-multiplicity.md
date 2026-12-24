@@ -1,3 +1,7 @@
+---
+tags: [eigenvalues, diagonalization]
+---
+
 # Algebraic vs Geometric Multiplicity of Eigenvalues
 
 ## 1. Eigenvalues and Eigenspaces
@@ -152,3 +156,8 @@ If geometric multiplicity is smaller for some eigenvalue, the matrix is **defect
 - Infinite vectors can span a finite-dimensional space  
 - Geometry is about directions, not quantity
 
+## Related material
+
+- [Similarity Invariance of Eigenvalues and Multiplicities](similarity-invariance-eigenvalues-multiplicities.md)
+- [Diagonalizable vs Invertible Matrices](diagonalizable-vs-invertible-matrices.md)
+- [Existence of Complex Eigenvalues and Their Meaning](existence-of-complex-eigenvalues-and-their-meaning.md)

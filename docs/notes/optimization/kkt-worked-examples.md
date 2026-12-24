@@ -1,3 +1,7 @@
+---
+tags: [duality, convexity]
+---
+
 # Solving Optimization Problems with KKT Conditions: Worked Examples
 
 This note is a companion to [Lagrangian Duality and KKT Conditions: A Geometric Understanding](lagrangian-duality-and-kkt.md). The goal is to understand how to actually solve a constrained optimization problem using KKT, not just memorize the four conditions.

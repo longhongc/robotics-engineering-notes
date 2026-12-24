@@ -1,3 +1,7 @@
+---
+tags: [fourier, projection]
+---
+
 # Fourier Series as Projection in Hilbert Space
 
 ## 1. Hilbert Space Setting
@@ -129,3 +133,7 @@ Both are manifestations of the same Hilbert-space principle:
 
 This interpretation generalizes naturally to abstract Hilbert spaces.
 
+## Related material
+
+- [Hilbert Space View of Convolution and Fourier Transform](hilbert-space-convolution-fourier-diagonalization.md)
+- [Projection Matrix onto a Line](projection-matrix-onto-a-line.md)

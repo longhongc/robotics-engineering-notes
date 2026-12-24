@@ -1,3 +1,7 @@
+---
+tags: [trace, eigenvalues]
+---
+
 # Trace Equals the Sum of Eigenvalues
 
 ## Core Statement
@@ -130,3 +134,7 @@ $$
 }
 $$
 
+## Related material
+
+- [Stability via Trace and Determinant](../control/stability-trace-determinant.md)
+- [Similarity Invariance of Eigenvalues and Multiplicities](similarity-invariance-eigenvalues-multiplicities.md)

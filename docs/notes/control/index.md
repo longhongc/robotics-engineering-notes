@@ -11,5 +11,6 @@ Notes on linear systems, stability, sensitivity, and the behavior of dynamical s
 - [Linear systems, eigenvectors, and exponential solutions](linear-systems-eigenvectors-and-exponential-solutions.md)
 - [Linear difference and differential equations](solutions-of-linear-difference-and-differential-equations.md)
 - [Matrix exponential properties](matrix-exponential-properties.md)
-- [Sensitivity of linear systems and condition numbers](sensitivity-linear-systems-condition-number.md)
 - [Kalman and Luenberger observers: dynamics versus uncertainty](kalman_and_luenberger_observers.md)
+- [Derivative of a Complex Exponential and Its Physical Meaning](complex-exponential-derivative-physical-meaning.md)
+- [Euler’s Formula via Rotation](euler-formula-rotation-differential-equation.md)

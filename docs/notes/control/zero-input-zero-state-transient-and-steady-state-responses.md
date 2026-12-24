@@ -1,3 +1,7 @@
+---
+tags: [linear-dynamics, matrix-exponential]
+---
+
 # Zero-Input, Zero-State, Transient, and Steady-State Responses
 
 Several response terms appear together in control and dynamics, but they

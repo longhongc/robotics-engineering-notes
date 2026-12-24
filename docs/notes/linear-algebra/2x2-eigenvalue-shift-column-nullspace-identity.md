@@ -1,3 +1,7 @@
+---
+tags: [eigenvalues, subspaces]
+---
+
 # The 2×2 Eigenvalue-Shift Identity and Column–Nullspace Relation
 
 ## Overview
@@ -185,3 +189,7 @@ $$
 forces the column space of one eigenvalue shift to coincide with the eigenspace of the other.  
 This dimensional constraint explains why eigenvectors appear directly in the columns when computing them.
 
+## Related material
+
+- [Trace Equals the Sum of Eigenvalues](trace-equals-sum-of-eigenvalues.md)
+- [Algebraic vs Geometric Multiplicity of Eigenvalues](algebraic-vs-geometric-multiplicity.md)

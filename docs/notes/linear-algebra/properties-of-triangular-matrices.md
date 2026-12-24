@@ -1,3 +1,7 @@
+---
+tags: [triangular-matrices, determinant]
+---
+
 # Properties of Triangular Matrices
 
 ## Definition
@@ -41,7 +45,7 @@ This holds even if the matrix is not diagonalizable.
 ---
 
 ## Solving Linear Systems
-Triangular systems can be solved efficiently.
+When all diagonal entries are nonzero, a triangular system has a unique solution that can be computed efficiently.
 
 - Upper triangular systems are solved by **back substitution**
 - Lower triangular systems are solved by **forward substitution**
@@ -51,7 +55,17 @@ This is why Gaussian elimination aims to transform matrices into triangular form
 ---
 
 ## Rank
-The rank of a triangular matrix equals the **number of nonzero diagonal entries**.
+The rank of a triangular matrix is **at least the number of nonzero diagonal entries**.
+
+To see why, keep only the rows and columns whose diagonal entries are nonzero. The result is a smaller triangular matrix with a nonzero determinant.
+
+The rank can be higher, because entries off the diagonal also count. For example,
+
+$$
+\begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}
+$$
+
+has no nonzero diagonal entries, but its rank is 1. The two numbers are equal when the matrix is diagonalizable, and in particular when it is diagonal.
 
 ---
 
@@ -59,7 +73,7 @@ The rank of a triangular matrix equals the **number of nonzero diagonal entries*
 
 - The product of two upper triangular matrices is upper triangular.
 - The product of two lower triangular matrices is lower triangular.
-- The diagonal entries of the product are the products of the diagonal entries.
+- In both cases, the diagonal entries of the product are the products of the diagonal entries.
 
 ---
 
@@ -84,8 +98,13 @@ Diagonal matrices are a special case of triangular matrices.
 
 ## Summary
 
-- Triangular matrices are easy to analyze because key properties depend only on the diagonal.
+- Triangular matrices are easy to analyze because many key properties depend only on the diagonal.
 - A triangular matrix is invertible **if and only if** all diagonal entries are nonzero.
-- Determinant, eigenvalues, rank, and powers can be read directly from the diagonal.
+- The determinant, the eigenvalues, and the diagonal entries of powers can be read directly from the diagonal. The rank cannot.
 - Triangular form is fundamental in numerical linear algebra and matrix factorizations.
 
+## Related material
+
+- [LU Decomposition with Pivoting](lu-decomposition-with-pivoting.md)
+- [Schur Decomposition and Unitary Triangularization](schur-decomposition-unitary-triangularization.md)
+- [Determinant: Linearity in Each Row](determinant-linearity-in-each-row.md)

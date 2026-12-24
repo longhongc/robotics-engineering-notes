@@ -1,3 +1,7 @@
+---
+tags: [convexity]
+---
+
 # Convexity Basics: Sets, Functions, and Optimization
 
 Convexity is a geometric property that makes many optimization problems
@@ -393,4 +397,3 @@ local search, or additional relaxations.
 - [Linear programming duality](linear-programming-duality-linear-algebra.md)
 - [Lagrangian duality and the interior-point KKT view (learning issue #31)](https://github.com/longhongc/robotics-engineering-notes/issues/31)
 - [Learning issue #32](https://github.com/longhongc/robotics-engineering-notes/issues/32)
-

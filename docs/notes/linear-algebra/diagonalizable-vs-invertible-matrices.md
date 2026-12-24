@@ -1,3 +1,7 @@
+---
+tags: [diagonalization, matrix-inverse]
+---
+
 # Diagonalizable vs Invertible Matrices
 
 This note clarifies the relationship between **diagonalizability** and **invertibility** for square matrices, correcting common misconceptions.
@@ -90,3 +94,6 @@ $$
 - **Invertibility** is about eigenvalues being nonzero.
 - These are logically independent properties, though they may coincide in many important cases.
 
+## Related material
+
+- [Diagonalization, Jordan Form, and Geometric Meaning](diagonalization-jordan-form-geometry.md)

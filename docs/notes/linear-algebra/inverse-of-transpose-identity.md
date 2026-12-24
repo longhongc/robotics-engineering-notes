@@ -1,3 +1,7 @@
+---
+tags: [matrix-inverse]
+---
+
 # Inverse of a Transpose Identity
 
 ## Statement of the Identity
@@ -142,3 +146,4 @@ Special case:
 - It follows directly from the definition of the inverse and basic transpose rules.
 - This result is frequently used in proofs involving orthogonal matrices, least squares, and matrix factorizations.
 
+## Related material

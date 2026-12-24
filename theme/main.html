@@ -5,12 +5,38 @@
 <link rel="stylesheet" href="{{ 'css/fonts.css'|url }}">
 <link rel="stylesheet" href="{{ 'css/notes.css'|url }}">
 <link rel="stylesheet" href="{{ 'css/dark.css'|url }}">
+<link rel="stylesheet" href="{{ 'css/tags.css'|url }}">
 <script src="{{ 'js/notes.js'|url }}"></script>
+<script src="{{ 'js/tags.js'|url }}"></script>
+{% if page and page.file.src_uri == 'graph.md' %}
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js" defer></script>
+<script src="{{ 'js/graph.js'|url }}" data-base="{{ '.'|url }}" defer></script>
+{% endif %}
 {% endblock %}
 
 {# Article list: one collapsible group per subject, only the current one open.
-   Everything under docs/notes/ is lifted one level so subjects come first. #}
+   Everything under docs/notes/ is lifted one level so subjects come first.
+   The switch on top shows the same notes by tag, or opens the graph. #}
 {% block site_nav %}
+{%- set on_graph = page and page.file.src_uri == 'graph.md' %}
+<div class="nav-views">
+  <button type="button" data-view="subjects">Subjects</button>
+  <button type="button" data-view="tags">Tags</button>
+  <a href="{{ 'graph/'|url }}"{% if on_graph %} aria-current="page"{% endif %}>Graph</a>
+</div>
+<div class="view-tags">
+{%- for tag, notes in tag_list %}
+  <details class="nav-group"{% if page and tag in (page.meta.tags or []) %} open{% endif %}>
+    <summary>{{ tag|replace('-', ' ') }} <small>{{ notes|length }}</small></summary>
+    <ul>
+      {%- for note in notes %}
+      <li class="toctree-l1"><a class="reference internal{% if note is sameas page %} here{% endif %}" href="{{ note.url|url }}">{{ note.title }}</a></li>
+      {%- endfor %}
+    </ul>
+  </details>
+{%- endfor %}
+</div>
+<div class="view-subjects">
 {%- set navlevel = 1 %}
 {%- for top in nav if top.is_section %}
   {%- for nav_item in top.children %}
@@ -28,7 +54,21 @@
   {%- endif %}
   {%- endfor %}
 {%- endfor %}
-{%- for nav_item in nav if not nav_item.is_section and nav_item != nav.homepage %}
+{%- for nav_item in nav if not nav_item.is_section and nav_item != nav.homepage and nav_item.file.src_uri != 'graph.md' %}
   <ul><li class="toctree-l{{ navlevel }}{% if nav_item.active %} current{% endif %}">{% include 'nav.html' %}</li></ul>
 {%- endfor %}
+</div>
+{% endblock %}
+
+{# Tags below the title, and the notes that link here at the end. #}
+{% block content %}
+{%- set tags %}{% if page and page.meta.tags %}<div class="note-tags">{% for tag in page.meta.tags %}<a href="{{ 'graph/'|url }}?tag={{ tag }}">{{ tag|replace('-', ' ') }}</a>{% endfor %}</div>{% endif %}{% endset %}
+{{ page.content|replace('</h1>', '</h1>' ~ tags, 1) }}
+{%- set notes = linked_from.get(page.file.src_uri) %}
+{%- if notes %}
+<div class="linked-from">
+  <h2>Linked from</h2>
+  <ul>{% for note in notes %}<li><a href="{{ note.url|url }}">{{ note.title }}</a></li>{% endfor %}</ul>
+</div>
+{%- endif %}
 {% endblock %}

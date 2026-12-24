@@ -1,3 +1,7 @@
+---
+tags: [linear-programming]
+---
+
 # Phase I Simplex: Feasibility Search with Artificial Variables
 
 The simplex method needs a feasible basic solution before it can optimize the

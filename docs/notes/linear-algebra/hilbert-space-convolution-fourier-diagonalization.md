@@ -1,3 +1,7 @@
+---
+tags: [fourier, diagonalization]
+---
+
 # Hilbert Space View of Convolution and Fourier Transform
 
 ## 1. Hilbert Spaces and Inner Products
@@ -112,3 +116,7 @@ Convolution becomes pointwise multiplication because the Fourier basis consists 
 - In this basis, convolution becomes simple multiplication.
 - This mirrors matrix diagonalization in finite-dimensional linear algebra and explains why Fourier methods simplify convolution-heavy problems.
 
+## Related material
+
+- [Diagonalization, Jordan Form, and Geometric Meaning](diagonalization-jordan-form-geometry.md)
+- [Zero-Input, Zero-State, Transient, and Steady-State Responses](../control/zero-input-zero-state-transient-and-steady-state-responses.md)

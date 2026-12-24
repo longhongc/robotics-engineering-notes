@@ -1,3 +1,7 @@
+---
+tags: [iterative-optimization, positive-definite]
+---
+
 # Newton’s Method: Root Finding vs Optimization
 
 This note clarifies the two closely related but conceptually distinct methods that are both commonly called **Newton’s method**:

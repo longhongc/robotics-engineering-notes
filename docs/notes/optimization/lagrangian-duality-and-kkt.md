@@ -1,3 +1,7 @@
+---
+tags: [duality, convexity]
+---
+
 # Lagrangian Duality and KKT Conditions: A Geometric Understanding
 
 ## Bending the objective landscape

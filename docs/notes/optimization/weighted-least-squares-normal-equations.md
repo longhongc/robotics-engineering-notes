@@ -1,3 +1,7 @@
+---
+tags: [least-squares]
+---
+
 # Weighted Least Squares (WLS)
 
 ## 1. Review: Ordinary Least Squares
@@ -103,3 +107,8 @@ $$
 - The solution changes from $x_b$ to $x_{bW}$.
 - The key result is the weighted normal equations involving $A^T W^T W A$.
 
+## Related material
+
+- [Least Squares and Pseudoinverse — Geometric Interpretation](least_squares_and_pseudoinverse_geometry.md)
+- [Relationship Between Least Squares, MLE, MAP, and Kalman Filter](../probability/least_squares_mle_map_kalman_relationship.md)
+- [From Geometric Optimization to Gaussian Probabilistic Models](../probability/geometric-optimization-gaussian-models.md)

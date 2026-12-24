@@ -1,3 +1,7 @@
+---
+tags: [symmetric-matrices, diagonalization, orthogonality]
+---
+
 # Real Spectral Theorem and Related Matrix Classes
 
 This note summarizes which real matrices satisfy the **real spectral theorem**, and clarifies the roles of symmetric, skew-symmetric, and orthogonal matrices.
@@ -142,3 +146,7 @@ Normality guarantees diagonalization only over $\mathbb{C}$; symmetry is require
 
 ---
 
+## Related material
+
+- [Orthogonal Matrices: Rotations, Reflections, and Permutations](orthogonal-matrices-rotations-reflections-permutations.md)
+- [Skew-Symmetric Matrices and Orthogonality of the Matrix Exponential](skew-symmetric-matrix-exponential-orthogonality.md)

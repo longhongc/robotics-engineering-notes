@@ -1,3 +1,8 @@
+---
+tags: [perron-frobenius, jordan-form, linear-dynamics]
+moved_from: modeling/dynamics/perron-frobenius-dynamics-and-diagonalizability
+---
+
 # Perron–Frobenius Theorem: Dynamics and Diagonalizability
 
 ## Core question
@@ -256,6 +261,6 @@ single direction.
 
 ## Related material
 
-- [Dominant eigenvalues and qualitative behavior of linear systems](../../control/dominant-eigenvalues-qualitative-behavior-linear-systems.md)
-- [Eigendecomposition vs. spectral decomposition](../../linear-algebra/eigendecomposition-vs-spectral-decomposition.md)
-- [Diagonalization, Jordan form, and geometric meaning](../../linear-algebra/diagonalization-jordan-form-geometry.md)
+- [Dominant eigenvalues and qualitative behavior of linear systems](../control/dominant-eigenvalues-qualitative-behavior-linear-systems.md)
+- [Eigendecomposition vs. spectral decomposition](eigendecomposition-vs-spectral-decomposition.md)
+- [Diagonalization, Jordan form, and geometric meaning](diagonalization-jordan-form-geometry.md)

@@ -1,3 +1,7 @@
+---
+tags: [matrix-exponential, linear-dynamics]
+---
+
 # Properties of the Matrix Exponential $e^{At}$
 
 Let $A \in \mathbb{R}^{n \times n}$ (or $\mathbb{C}^{n \times n}$) and $t \in \mathbb{R}$.
@@ -139,3 +143,4 @@ Thus, $e^{At}$ acts as the **state transition matrix**, describing how the syste
 
 ---
 
+## Related material

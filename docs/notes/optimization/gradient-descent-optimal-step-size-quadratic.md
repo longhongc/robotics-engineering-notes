@@ -1,3 +1,7 @@
+---
+tags: [iterative-optimization, conditioning, positive-definite]
+---
+
 # Optimal Constant Step Size for Gradient Descent on an SPD Quadratic
 
 Consider the quadratic objective
@@ -323,6 +327,5 @@ taking more iterations.
 - [Positive definiteness and local optimization](positive-definite-and-local-optimization.md)
 - [Convexity basics: sets, functions, and optimization](convexity-basics-sets-functions-and-optimization.md)
 - [Newton's method: root finding vs. optimization](newtons-method-root-finding-vs-optimization.md)
-- [Sensitivity of linear systems and condition numbers](../control/sensitivity-linear-systems-condition-number.md)
+- [Sensitivity of linear systems and condition numbers](../linear-algebra/sensitivity-linear-systems-condition-number.md)
 - [Dominant eigenvalues and qualitative behavior of linear systems](../control/dominant-eigenvalues-qualitative-behavior-linear-systems.md)
-

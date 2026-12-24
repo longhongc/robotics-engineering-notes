@@ -1,3 +1,7 @@
+---
+tags: [covariance, projection, trace]
+---
+
 # Covariance, Centering, Trace, and the (n−1) Variance Correction
 
 ## Overview
@@ -301,3 +305,5 @@ This removes exactly one independent variance direction.
 Total variance decreases from $n\sigma^2$ to $(n-1)\sigma^2$.
 
 Variance is preserved only in directions orthogonal to the mean direction.
+
+## Related material

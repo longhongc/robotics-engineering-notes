@@ -1,3 +1,7 @@
+---
+tags: [least-squares, projection, covariance, trace]
+---
+
 # Linear Regression, Residual Geometry, Covariance, and Degrees of Freedom
 
 ## 1. Model Setup
@@ -334,3 +338,7 @@ This same projection principle explains:
 
 All arise from projecting random vectors into lower-dimensional subspaces.
 
+## Related material
+
+- [Covariance, Centering, Trace, and the (n−1) Variance Correction](centering-covariance-trace-n-minus-1.md)
+- [Relationship Between Least Squares, MLE, MAP, and Kalman Filter](least_squares_mle_map_kalman_relationship.md)
